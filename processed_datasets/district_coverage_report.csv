@@ -1,0 +1,816 @@
+district_key,state_name,lgd_state_code,district_name,norm_dist,lgd_district_code,map_dt_code,latitude,longitude,has_shc,has_crop,has_groundwater,has_weather_coords,completeness_status,shc_total_samples,crop_record_count,gw_station_count,gw_mean_depth_m,top_crop
+Andaman and Nicobar Islands::nicobars,Andaman and Nicobar Islands,35,Nicobars,nicobars,603,638,7.6486,93.5143,1,1,0,1,partial,9588,259,0,,Coconut
+Andaman and Nicobar Islands::north and middle andaman,Andaman and Nicobar Islands,35,North and Middle Andaman,north and middle andaman,632,639,12.7405,92.8696,1,1,0,1,partial,78550,342,0,,Rice
+Andaman and Nicobar Islands::south andaman,Andaman and Nicobar Islands,35,South Andaman,south andaman,,640,11.5077,92.6271,0,0,0,1,minimal,0,0,0,,
+Andaman and Nicobar Islands::south andamans,Andaman and Nicobar Islands,35,South Andamans,south andamans,602,,10.6323,93.0037,1,1,0,1,partial,39095,314,0,,Coconut
+Andhra Pradesh::alluri sitharama raju,Andhra Pradesh,28,Alluri Sitharama Raju,alluri sitharama raju,745,,16.1565,80.5,1,1,0,1,partial,195641,103,0,,Rice
+Andhra Pradesh::anakapalli,Andhra Pradesh,28,Anakapalli,anakapalli,744,,16.1565,80.5,1,1,0,1,partial,339955,91,0,,Rice
+Andhra Pradesh::ananthapuramu,Andhra Pradesh,28,Anantapur,ananthapuramu,502,553,14.3473,77.4881,1,1,1,1,complete,350185,1728,386,8.79,Groundnut
+Andhra Pradesh::annamayya,Andhra Pradesh,28,Annamayya,annamayya,753,,16.1565,80.5,1,1,0,1,partial,318345,131,0,,Groundnut
+Andhra Pradesh::bapatla,Andhra Pradesh,28,Bapatla,bapatla,750,,16.1565,80.5,1,1,0,1,partial,328654,119,0,,Rice
+Andhra Pradesh::chittoor,Andhra Pradesh,28,Chittoor,chittoor,503,554,13.3924,78.9155,1,1,1,1,complete,372399,1634,117,8.98,Groundnut
+Andhra Pradesh::dr b r ambedkar konaseema,Andhra Pradesh,28,Dr. B.R. Ambedkar Konaseema,dr b r ambedkar konaseema,747,,16.1565,80.5,1,1,0,1,partial,346061,39,0,,Rice
+Andhra Pradesh::east godavari,Andhra Pradesh,28,East Godavari,east godavari,505,545,17.2626,81.8148,1,1,1,1,complete,318526,1508,132,4.6,Rice
+Andhra Pradesh::eluru,Andhra Pradesh,28,Eluru,eluru,748,,16.1565,80.5,1,1,0,1,partial,392861,95,0,,Rice
+Andhra Pradesh::guntur,Andhra Pradesh,28,Guntur,guntur,506,548,16.2536,79.9928,1,1,1,1,complete,252201,1449,128,4.4,Rice
+Andhra Pradesh::kakinada,Andhra Pradesh,28,Kakinada,kakinada,746,,16.1565,80.5,1,1,0,1,partial,335970,75,0,,Rice
+Andhra Pradesh::krishna,Andhra Pradesh,28,Krishna,krishna,510,547,16.596,80.7616,1,1,1,1,complete,316521,1231,106,9.26,Rice
+Andhra Pradesh::kurnool,Andhra Pradesh,28,Kurnool,kurnool,511,552,15.5185,77.9836,1,1,1,1,complete,360975,1744,79,6.14,Cotton(Lint)
+Andhra Pradesh::nandyal,Andhra Pradesh,28,Nandyal,nandyal,755,,16.1565,80.5,1,1,0,1,partial,331895,134,0,,Rice
+Andhra Pradesh::ntr,Andhra Pradesh,28,Ntr,ntr,749,,16.1565,80.5,1,1,0,1,partial,262573,89,0,,Rice
+Andhra Pradesh::palnadu,Andhra Pradesh,28,Palnadu,palnadu,751,,16.1565,80.5,1,1,0,1,partial,345446,116,0,,Cotton
+Andhra Pradesh::parvathipuram manyam,Andhra Pradesh,28,Parvathipuram Manyam,parvathipuram manyam,743,,16.1565,80.5,1,1,0,1,partial,283400,96,0,,Rice
+Andhra Pradesh::prakasam,Andhra Pradesh,28,Prakasam,prakasam,517,549,15.7135,79.5562,1,1,1,1,complete,427573,1790,164,9.71,Arhar/Tur
+Andhra Pradesh::s p s nellore,Andhra Pradesh,28,S.P.S. Nellore,s p s nellore,,550,14.302,79.7345,0,0,0,1,minimal,0,0,0,,
+Andhra Pradesh::spsr nellore,Andhra Pradesh,28,Sri Potti Sriramulu Nellore,spsr nellore,515,,16.1565,80.5,1,1,1,1,complete,372365,1466,92,4.85,Rice
+Andhra Pradesh::sri sathya sai,Andhra Pradesh,28,Sri Sathya Sai,sri sathya sai,754,,16.1565,80.5,1,1,0,1,partial,313444,138,0,,Groundnut
+Andhra Pradesh::srikakulam,Andhra Pradesh,28,Srikakulam,srikakulam,519,542,18.7286,84.0754,1,1,1,1,complete,435831,1343,83,3.38,Rice
+Andhra Pradesh::tirupati,Andhra Pradesh,28,Tirupati,tirupati,752,,16.1565,80.5,1,1,0,1,partial,331788,100,0,,Rice
+Andhra Pradesh::visakhapatnam,Andhra Pradesh,28,Visakhapatnam,visakhapatnam,520,544,17.9494,82.6901,1,1,1,1,complete,53838,1618,132,4.71,Rice
+Andhra Pradesh::vizianagaram,Andhra Pradesh,28,Vizianagaram,vizianagaram,521,543,18.4697,83.3928,1,1,1,1,complete,372718,1449,93,4.12,Rice
+Andhra Pradesh::west godavari,Andhra Pradesh,28,West Godavari,west godavari,523,546,17.0069,81.3125,1,1,1,1,complete,315234,1152,84,7.59,Rice
+Andhra Pradesh::y s r kadapa,Andhra Pradesh,28,Y.S.R. Kadapa,y s r kadapa,504,551,14.4943,78.782,1,1,0,1,partial,351498,1822,0,,Gram
+Arunachal Pradesh::anjaw,Arunachal Pradesh,12,Anjaw,anjaw,628,260,28.0801,96.8034,1,1,0,1,partial,23091,318,0,,Rice
+Arunachal Pradesh::changlang,Arunachal Pradesh,12,Changlang,changlang,229,253,27.328,96.2831,1,1,1,1,complete,91950,438,4,3.57,Rice
+Arunachal Pradesh::dibang valley,Arunachal Pradesh,12,Dibang Valley,dibang valley,230,,27.8521,94.5676,1,1,0,1,partial,26768,381,0,,Maize
+Arunachal Pradesh::east kameng,Arunachal Pradesh,12,East Kameng,east kameng,231,247,27.5699,92.8934,1,1,0,1,partial,54632,371,0,,Rice
+Arunachal Pradesh::east siang,Arunachal Pradesh,12,East Siang,east siang,232,251,28.0364,95.3501,1,1,1,1,complete,48651,463,6,4.43,Rice
+Arunachal Pradesh::kamle,Arunachal Pradesh,12,Kamle,kamle,718,778,27.6885,94.1198,1,1,0,1,partial,30210,167,0,,Rice
+Arunachal Pradesh::kra daadi,Arunachal Pradesh,12,Kra Daadi,kra daadi,677,763,27.9379,93.673,1,1,0,1,partial,42859,202,0,,Rice
+Arunachal Pradesh::kurung kumey,Arunachal Pradesh,12,Kurung Kumey,kurung kumey,233,256,27.9762,93.1973,1,1,0,1,partial,44120,300,0,,Rice
+Arunachal Pradesh::lepa rada,Arunachal Pradesh,12,Lepa Rada,lepa rada,,784,27.9389,94.7239,0,0,0,1,minimal,0,0,0,,
+Arunachal Pradesh::leparada,Arunachal Pradesh,12,Leparada,leparada,724,,27.8521,94.5676,1,1,0,1,partial,30694,157,0,,Rice
+Arunachal Pradesh::lohit,Arunachal Pradesh,12,Lohit,lohit,234,259,27.8895,96.2919,1,1,1,1,complete,46287,455,2,2.52,Rice
+Arunachal Pradesh::longding,Arunachal Pradesh,12,Longding,longding,666,761,26.9102,95.3206,1,1,0,1,partial,44868,212,0,,Rice
+Arunachal Pradesh::lower dibang valley,Arunachal Pradesh,12,Lower Dibang Valley,lower dibang valley,235,258,28.2932,95.8301,1,1,0,1,partial,77073,413,0,,Rice
+Arunachal Pradesh::lower siang,Arunachal Pradesh,12,Lower Siang,lower siang,719,779,27.8158,94.6721,1,1,0,1,partial,30511,191,0,,Rice
+Arunachal Pradesh::lower subansiri,Arunachal Pradesh,12,Lower Subansiri,lower subansiri,236,255,27.5743,93.7813,1,1,0,1,partial,42939,417,0,,Rice
+Arunachal Pradesh::namsai,Arunachal Pradesh,12,Namsai,namsai,678,762,27.6626,96.053,1,1,0,1,partial,66400,269,0,,Rice
+Arunachal Pradesh::pakke kessang,Arunachal Pradesh,12,Pakke Kessang,pakke kessang,723,783,27.1269,93.0383,1,1,0,1,partial,42842,132,0,,Rice
+Arunachal Pradesh::papum pare,Arunachal Pradesh,12,Papum Pare,papum pare,237,248,27.3313,93.5958,1,1,0,1,partial,85296,457,0,,Rice
+Arunachal Pradesh::shi yomi,Arunachal Pradesh,12,Shi Yomi,shi yomi,725,785,28.6625,94.2765,1,1,0,1,partial,30830,112,0,,Rice
+Arunachal Pradesh::siang,Arunachal Pradesh,12,Siang,siang,679,764,28.4181,94.8054,1,1,0,1,partial,42607,271,0,,Rice
+Arunachal Pradesh::tawang,Arunachal Pradesh,12,Tawang,tawang,238,245,27.6914,92.0479,1,1,0,1,partial,28156,278,0,,Wheat
+Arunachal Pradesh::tirap,Arunachal Pradesh,12,Tirap,tirap,239,254,27.0535,95.5456,1,1,1,1,complete,50706,372,3,4.87,Maize
+Arunachal Pradesh::upper dibang valley,Arunachal Pradesh,12,Upper Dibang Valley,upper dibang valley,,257,28.8496,95.9396,0,0,0,1,minimal,0,0,0,,
+Arunachal Pradesh::upper siang,Arunachal Pradesh,12,Upper Siang,upper siang,240,252,28.779,94.9309,1,1,0,1,partial,30862,364,0,,Rice
+Arunachal Pradesh::upper subansiri,Arunachal Pradesh,12,Upper Subansiri,upper subansiri,241,249,28.2594,93.9469,1,1,0,1,partial,61044,410,0,,Rice
+Arunachal Pradesh::west kameng,Arunachal Pradesh,12,West Kameng,west kameng,242,246,27.2745,92.4164,1,1,0,1,partial,72936,302,0,,Maize
+Arunachal Pradesh::west siang,Arunachal Pradesh,12,West Siang,west siang,243,250,28.1538,94.6543,1,1,0,1,partial,43296,455,0,,Rice
+Assam::bajali,Assam,18,Bajali,bajali,739,,26.3464,92.5948,1,0,0,1,partial,119808,0,0,,
+Assam::baksa,Assam,18,Baksa,baksa,616,324,26.636,91.3695,1,1,0,1,partial,169692,801,0,,Rice
+Assam::barpeta,Assam,18,Barpeta,barpeta,280,303,26.3777,90.9964,1,1,1,1,complete,869558,1034,13,1.97,Rice
+Assam::biswanath,Assam,18,Biswanath,biswanath,705,756,26.8282,93.4467,1,1,0,1,partial,482676,185,0,,Rice
+Assam::bongaigaon,Assam,18,Bongaigaon,bongaigaon,281,319,26.3523,90.5845,1,1,1,1,complete,835672,1006,10,2.64,Rice
+Assam::cachar,Assam,18,Cachar,cachar,282,316,24.8041,92.8607,1,1,1,1,complete,665723,1031,23,2.0,Rice
+Assam::charaideo,Assam,18,Charaideo,charaideo,708,755,27.0617,95.0727,1,1,0,1,partial,63840,147,0,,Rice
+Assam::chirang,Assam,18,Chirang,chirang,612,320,26.6357,90.6292,1,1,0,1,partial,178128,786,0,,Rice
+Assam::darrang,Assam,18,Darrang,darrang,283,325,26.4454,92.0188,1,1,1,1,complete,363036,1017,18,2.74,Rice
+Assam::dhemaji,Assam,18,Dhemaji,dhemaji,284,308,27.5963,94.7884,1,1,1,1,complete,343451,1039,10,2.65,Rice
+Assam::dhubri,Assam,18,Dhubri,dhubri,285,301,26.1927,90.0616,1,1,1,1,complete,725804,990,10,6.36,Rice
+Assam::dibrugarh,Assam,18,Dibrugarh,dibrugarh,286,310,27.3017,95.0645,1,1,1,1,complete,334620,912,9,2.6,Rice
+Assam::dima hasao,Assam,18,Dima Hasao,dima hasao,299,315,25.3501,92.9761,1,1,0,1,partial,60432,988,0,,Rice
+Assam::goalpara,Assam,18,Goalpara,goalpara,287,302,26.0553,90.5523,1,1,1,1,complete,910596,1018,16,3.42,Rice
+Assam::golaghat,Assam,18,Golaghat,golaghat,288,313,26.4837,93.7882,1,1,1,1,complete,1261415,994,10,4.23,Rice
+Assam::hailakandi,Assam,18,Hailakandi,hailakandi,289,318,24.4355,92.5715,1,1,1,1,complete,460304,934,10,1.5,Rice
+Assam::hojai,Assam,18,Hojai,hojai,709,757,25.9578,92.9705,1,1,0,1,partial,358740,164,0,,Rice
+Assam::jorhat,Assam,18,Jorhat,jorhat,290,312,26.6813,94.2792,1,1,1,1,complete,714276,993,18,1.99,Rice
+Assam::kamrup,Assam,18,Kamrup,kamrup,291,321,26.1235,91.413,1,1,1,1,complete,562198,1025,26,1.99,Rice
+Assam::kamrup metro,Assam,18,Kamrup Metro,kamrup metro,618,,26.3464,92.5948,1,1,0,1,partial,65160,742,0,,Rice
+Assam::kamrup metropolitan,Assam,18,Kamrup Metropolitan,kamrup metropolitan,,322,26.1387,91.8948,0,0,0,1,minimal,0,0,0,,
+Assam::karbi anglong,Assam,18,Karbi Anglong,karbi anglong,292,314,26.0687,93.3327,1,1,1,1,complete,181356,1044,35,4.71,Rice
+Assam::karimganj,Assam,18,Karimganj,karimganj,,317,24.583,92.374,0,0,1,1,partial,0,0,10,1.26,
+Assam::kokrajhar,Assam,18,Kokrajhar,kokrajhar,294,300,26.4921,90.1035,1,1,1,1,complete,728111,1049,16,3.32,Rice
+Assam::lakhimpur,Assam,18,Lakhimpur,lakhimpur,295,307,27.1783,94.1731,1,1,1,1,complete,539987,1044,20,2.25,Rice
+Assam::majuli,Assam,18,Majuli,majuli,706,760,27.0189,94.3138,0,1,0,1,partial,0,195,0,,Rice
+Assam::morigaon,Assam,18,Morigaon,morigaon,296,304,26.2771,92.2923,1,1,1,1,complete,594886,1036,19,2.77,Rice
+Assam::nagaon,Assam,18,Nagaon,nagaon,297,305,26.3503,92.7719,1,1,1,1,complete,1012306,1035,24,2.54,Rice
+Assam::nalbari,Assam,18,Nalbari,nalbari,298,323,26.3836,91.3576,1,1,1,1,complete,358776,1025,8,2.16,Rice
+Assam::sivasagar,Assam,18,Sivasagar,sivasagar,300,311,26.9595,94.6894,1,1,0,1,partial,412055,951,0,,Rice
+Assam::sonitpur,Assam,18,Sonitpur,sonitpur,301,306,26.7502,92.6802,1,1,1,1,complete,646919,1038,20,3.03,Rice
+Assam::south salmara mancachar,Assam,18,South Salmara Mancachar,south salmara mancachar,707,,26.3464,92.5948,1,1,0,1,partial,44232,168,0,,Rice
+Assam::south salmara mankachar,Assam,18,South Salmara Mankachar,south salmara mankachar,,758,25.7641,89.9739,0,0,0,1,minimal,0,0,0,,
+Assam::sribhumi,Assam,18,Sribhumi,sribhumi,293,,26.3464,92.5948,1,1,0,1,partial,415548,921,0,,Rice
+Assam::tamulpur,Assam,18,Tamulpur,tamulpur,756,,26.3464,92.5948,1,0,0,1,partial,24096,0,0,,
+Assam::tinsukia,Assam,18,Tinsukia,tinsukia,302,309,27.5609,95.624,1,1,1,1,complete,402201,982,16,2.96,Rice
+Assam::udalguri,Assam,18,Udalguri,udalguri,617,326,26.73,92.04,1,1,0,1,partial,545723,749,0,,Rice
+Assam::west karbi anglong,Assam,18,West Karbi Anglong,west karbi anglong,710,759,25.8568,92.5647,1,1,0,1,partial,118740,190,0,,Rice
+Bihar::araria,Bihar,10,Araria,araria,188,209,26.2213,87.3368,1,1,1,1,complete,142143,870,10,2.98,Rice
+Bihar::arwal,Bihar,10,Arwal,arwal,611,240,25.1673,84.6831,1,1,0,1,partial,83345,666,0,,Rice
+Bihar::aurangabad,Bihar,10,Aurangabad,aurangabad,189,235,24.7809,84.4419,1,1,1,1,complete,172625,766,22,4.66,Rice
+Bihar::banka,Bihar,10,Banka,banka,190,225,24.8382,86.8386,1,1,1,1,complete,177029,855,17,4.34,Rice
+Bihar::begusarai,Bihar,10,Begusarai,begusarai,191,222,25.5008,86.121,1,1,1,1,complete,311374,1074,25,4.76,Maize
+Bihar::bhagalpur,Bihar,10,Bhagalpur,bhagalpur,192,224,25.2997,87.0955,1,1,1,1,complete,256857,1155,17,5.9,Maize
+Bihar::bhojpur,Bihar,10,Bhojpur,bhojpur,193,231,25.4848,84.5254,1,1,1,1,complete,243685,882,40,4.93,Rice
+Bihar::buxar,Bihar,10,Buxar,buxar,194,232,25.4988,84.0936,1,1,1,1,complete,194059,749,36,6.46,Rice
+Bihar::darbhanga,Bihar,10,Darbhanga,darbhanga,195,215,26.0835,86.0557,1,1,1,1,complete,296374,928,20,2.96,Rice
+Bihar::east champaran,Bihar,10,East Champaran,east champaran,,204,26.6151,84.9571,0,0,1,1,partial,0,0,35,2.99,
+Bihar::gaya,Bihar,10,Gaya,gaya,196,236,24.6809,84.9051,1,1,1,1,complete,391378,981,36,6.71,Rice
+Bihar::gopalganj,Bihar,10,Gopalganj,gopalganj,197,217,26.4289,84.4407,1,1,1,1,complete,245005,910,29,2.85,Rice
+Bihar::jamui,Bihar,10,Jamui,jamui,198,238,24.7893,86.2479,1,1,1,1,complete,156792,709,21,6.83,Rice
+Bihar::jehanabad,Bihar,10,Jehanabad,jehanabad,199,239,25.1554,85.0206,1,1,1,1,complete,143334,870,22,3.67,Rice
+Bihar::kaimur,Bihar,10,Kaimur,kaimur,200,233,24.9887,83.6534,1,1,1,1,complete,183194,729,14,6.85,Rice
+Bihar::katihar,Bihar,10,Katihar,katihar,201,212,25.5191,87.6954,1,1,1,1,complete,268018,1057,19,3.69,Rice
+Bihar::khagaria,Bihar,10,Khagaria,khagaria,202,223,25.5299,86.5725,1,1,1,1,complete,126077,1104,18,4.26,Maize
+Bihar::kishanganj,Bihar,10,Kishanganj,kishanganj,203,210,26.2923,87.9369,1,1,1,1,complete,114431,1017,13,3.01,Rice
+Bihar::lakhisarai,Bihar,10,Lakhisarai,lakhisarai,204,227,25.1956,86.0952,1,1,1,1,complete,114972,534,10,4.38,Rice
+Bihar::madhepura,Bihar,10,Madhepura,madhepura,205,213,25.7652,86.919,1,1,1,1,complete,222731,1060,16,3.3,Rice
+Bihar::madhubani,Bihar,10,Madhubani,madhubani,206,207,26.3644,86.1746,1,1,1,1,complete,356983,1091,30,2.47,Rice
+Bihar::munger,Bihar,10,Munger,munger,207,226,25.2023,86.523,1,1,1,1,complete,154925,810,12,3.72,Rice
+Bihar::muzaffarpur,Bihar,10,Muzaffarpur,muzaffarpur,208,216,26.1719,85.3159,1,1,1,1,complete,253119,976,31,3.59,Rice
+Bihar::nalanda,Bihar,10,Nalanda,nalanda,209,229,25.2172,85.5351,1,1,1,1,complete,363660,888,38,4.87,Rice
+Bihar::nawada,Bihar,10,Nawada,nawada,210,237,24.8252,85.6713,1,1,1,1,complete,239613,952,16,4.73,Rice
+Bihar::patna,Bihar,10,Patna,patna,212,230,25.4386,85.3639,1,1,1,1,complete,365945,874,62,5.6,Rice
+Bihar::purbi champaran,Bihar,10,Purbi Champaran,purbi champaran,213,,25.6492,85.6967,1,1,0,1,partial,461527,940,0,,Rice
+Bihar::purnia,Bihar,10,Purnia,purnia,214,211,25.8389,87.4564,1,1,1,1,complete,278025,966,21,3.63,Rice
+Bihar::rohtas,Bihar,10,Rohtas,rohtas,215,234,24.9176,83.9742,1,1,1,1,complete,301886,806,22,10.44,Rice
+Bihar::saharsa,Bihar,10,Saharsa,saharsa,216,214,25.8482,86.5632,1,1,1,1,complete,155470,905,22,2.8,Rice
+Bihar::samastipur,Bihar,10,Samastipur,samastipur,217,221,25.7611,85.8811,1,1,1,1,complete,324806,1121,27,4.65,Rice
+Bihar::saran,Bihar,10,Saran,saran,218,219,25.8817,84.8483,1,1,1,1,complete,355114,911,37,4.02,Rice
+Bihar::sheikhpura,Bihar,10,Sheikhpura,sheikhpura,219,228,25.1108,85.8258,1,1,1,1,complete,99062,617,11,4.99,Rice
+Bihar::sheohar,Bihar,10,Sheohar,sheohar,220,205,26.4942,85.3076,1,1,1,1,complete,94056,826,5,2.95,Rice
+Bihar::sitamarhi,Bihar,10,Sitamarhi,sitamarhi,221,206,26.5594,85.5383,1,1,1,1,complete,291563,898,21,2.29,Rice
+Bihar::siwan,Bihar,10,Siwan,siwan,222,218,26.1432,84.3875,1,1,1,1,complete,288036,1063,26,3.86,Rice
+Bihar::supaul,Bihar,10,Supaul,supaul,223,208,26.2346,86.7965,1,1,1,1,complete,173128,1005,23,2.54,Rice
+Bihar::vaishali,Bihar,10,Vaishali,vaishali,224,220,25.7756,85.3659,1,1,1,1,complete,255769,1007,29,3.77,Rice
+Bihar::west champaran,Bihar,10,West Champaran,west champaran,211,203,27.0475,84.3101,1,1,1,1,complete,285480,1045,17,3.17,Rice
+Chandigarh::chandigarh,Chandigarh,04,Chandigarh,chandigarh,44,055,30.7207,76.7967,0,1,0,1,partial,0,139,0,,Wheat
+Chhattisgarh::balod,Chhattisgarh,22,Balod,balod,646,719,20.7316,81.191,1,1,1,1,complete,130375,550,59,4.08,Rice
+Chhattisgarh::baloda bazar,Chhattisgarh,22,Baloda Bazar,baloda bazar,,721,21.6128,82.3465,0,0,0,1,minimal,0,0,0,,
+Chhattisgarh::balodabazar bhatapara,Chhattisgarh,22,Balodabazar-Bhatapara,balodabazar bhatapara,644,,21.2373,82.0036,1,1,0,1,partial,131974,616,0,,Rice
+Chhattisgarh::balrampur,Chhattisgarh,22,Balrampur,balrampur,,716,23.5827,83.4239,0,0,1,1,partial,0,0,28,5.31,
+Chhattisgarh::balrampur ramanujganj,Chhattisgarh,22,Balrampur-Ramanujganj,balrampur ramanujganj,649,,21.2373,82.0036,1,1,0,1,partial,152917,687,0,,Rice
+Chhattisgarh::bametara,Chhattisgarh,22,Bametara,bametara,650,718,21.6648,81.5329,1,1,1,1,complete,144297,589,31,6.43,Rice
+Chhattisgarh::bastar,Chhattisgarh,22,Bastar,bastar,374,414,19.0834,81.8095,1,1,1,1,complete,203209,1163,58,4.56,Rice
+Chhattisgarh::vijayapura,Chhattisgarh,22,Bijapur,vijayapura,636,417,18.7722,80.7782,1,1,1,1,complete,115174,618,17,5.05,Rice
+Chhattisgarh::bilaspur,Chhattisgarh,22,Bilaspur,bilaspur,375,406,22.422,82.0914,1,1,1,1,complete,72574,1156,54,4.77,Rice
+Chhattisgarh::dantewada,Chhattisgarh,22,Dakshin Bastar Dantewada,dantewada,376,416,18.9344,81.4037,1,1,1,1,complete,128480,970,16,4.71,Rice
+Chhattisgarh::dhamtari,Chhattisgarh,22,Dhamtari,dhamtari,377,412,20.5334,81.7708,1,1,1,1,complete,168030,1079,53,4.48,Rice
+Chhattisgarh::durg,Chhattisgarh,22,Durg,durg,378,409,21.1862,81.4002,1,1,1,1,complete,95998,1098,151,6.1,Rice
+Chhattisgarh::gariaband,Chhattisgarh,22,Gariaband,gariaband,,720,20.3625,82.2626,0,0,1,1,partial,0,0,19,5.1,
+Chhattisgarh::gariyaband,Chhattisgarh,22,Gariyaband,gariyaband,645,,21.2373,82.0036,1,1,0,1,partial,95288,627,0,,Rice
+Chhattisgarh::gaurela pendra marwahi,Chhattisgarh,22,Gaurela-Pendra-Marwahi,gaurela pendra marwahi,734,,21.2373,82.0036,1,1,0,1,partial,63386,242,0,,Rice
+Chhattisgarh::janjgir champa,Chhattisgarh,22,Janjgir Champa,janjgir champa,379,405,21.9542,82.7549,1,1,1,1,complete,143850,1056,48,4.99,Rice
+Chhattisgarh::jashpur,Chhattisgarh,22,Jashpur,jashpur,380,402,22.7725,83.8672,1,1,1,1,complete,162491,1054,89,5.18,Rice
+Chhattisgarh::kabeerdham,Chhattisgarh,22,Kabeerdham,kabeerdham,382,407,22.1069,81.2035,1,1,0,1,partial,106836,923,0,,Rice
+Chhattisgarh::khairagarh chhuikhadan gandai,Chhattisgarh,22,Khairagarh-Chhuikhadan-Gandai,khairagarh chhuikhadan gandai,759,,21.2373,82.0036,1,1,0,1,partial,71885,94,0,,Rice
+Chhattisgarh::kondagaon,Chhattisgarh,22,Kondagaon,kondagaon,643,722,19.7183,81.6464,1,1,1,1,complete,135516,628,50,4.2,Rice
+Chhattisgarh::korba,Chhattisgarh,22,Korba,korba,383,404,22.5531,82.6113,1,1,1,1,complete,157123,1054,92,6.01,Rice
+Chhattisgarh::korea,Chhattisgarh,22,Koriya,korea,384,400,23.4795,82.1583,1,1,1,1,complete,59165,954,53,5.24,Rice
+Chhattisgarh::mahasamund,Chhattisgarh,22,Mahasamund,mahasamund,385,411,21.2021,82.5691,1,1,1,1,complete,157960,1055,49,6.42,Rice
+Chhattisgarh::manendragarh chirmiri bharatpur,Chhattisgarh,22,Manendragarh-Chirmiri-Bharatpur(M C B),manendragarh chirmiri bharatpur,760,,21.2373,82.0036,1,1,0,1,partial,60620,91,0,,Rice
+Chhattisgarh::mohla manpur ambagarh chouki,Chhattisgarh,22,Mohla-Manpur-Ambagarh Chouki,mohla manpur ambagarh chouki,761,,21.2373,82.0036,1,1,0,1,partial,71924,90,0,,Rice
+Chhattisgarh::mungeli,Chhattisgarh,22,Mungeli,mungeli,647,717,22.2499,81.7318,1,1,1,1,complete,90890,554,16,5.6,Rice
+Chhattisgarh::narayanpur,Chhattisgarh,22,Narayanpur,narayanpur,637,415,19.5725,81.0918,1,1,0,1,partial,59556,594,0,,Rice
+Chhattisgarh::raigarh,Chhattisgarh,22,Raigarh,raigarh,386,403,21.999,83.2723,1,1,1,1,complete,217879,1103,167,5.98,Rice
+Chhattisgarh::raipur,Chhattisgarh,22,Raipur,raipur,387,410,21.2675,81.799,1,1,1,1,complete,143948,1101,143,4.37,Rice
+Chhattisgarh::rajnandgaon,Chhattisgarh,22,Rajnandgaon,rajnandgaon,388,408,20.9432,80.8107,1,1,1,1,complete,71965,1214,83,5.17,Rice
+Chhattisgarh::sakti,Chhattisgarh,22,Sakti,sakti,762,,21.2373,82.0036,1,1,0,1,partial,94908,88,0,,Rice
+Chhattisgarh::sarangarh bilaigarh,Chhattisgarh,22,Sarangarh-Bilaigarh,sarangarh bilaigarh,763,,21.2373,82.0036,1,1,0,1,partial,83871,80,0,,Rice
+Chhattisgarh::sukma,Chhattisgarh,22,Sukma,sukma,642,723,18.2952,81.3805,1,1,0,1,partial,77787,499,0,,Rice
+Chhattisgarh::surajpur,Chhattisgarh,22,Surajpur,surajpur,648,715,23.3693,82.83,1,1,0,1,partial,153640,633,0,,Rice
+Chhattisgarh::surguja,Chhattisgarh,22,Surguja,surguja,389,401,22.9218,83.2487,1,1,1,1,complete,168010,1132,123,5.92,Rice
+Chhattisgarh::kanker,Chhattisgarh,22,Uttar Bastar Kanker,kanker,381,413,20.1159,81.1123,1,1,1,1,complete,211163,1074,32,4.88,Rice
+Dadra and Nagar Haveli and Daman and Diu::dadra and nagar haveli,Dadra and Nagar Haveli and Daman and Diu,38,Dadra and Nagar Haveli,dadra and nagar haveli,465,496,20.1977,73.0731,0,1,0,1,partial,0,429,0,,Rice
+Dadra and Nagar Haveli and Daman and Diu::daman,Dadra and Nagar Haveli and Daman and Diu,38,Daman,daman,463,495,20.4227,72.8531,0,1,0,1,partial,0,10,0,,Rice
+Dadra and Nagar Haveli and Daman and Diu::diu,Dadra and Nagar Haveli and Daman and Diu,38,Diu,diu,464,494,20.7331,70.9639,0,1,0,1,partial,0,10,0,,Bajra
+Delhi::delhi,Delhi,07,Delhi,delhi,,,28.6466,77.1322,0,0,0,1,minimal,0,0,0,,
+Goa::north goa,Goa,30,North Goa,north goa,551,585,15.5671,74.0298,1,1,1,1,complete,95402,287,65,6.29,Cashewnut
+Goa::south goa,Goa,30,South Goa,south goa,552,586,15.2727,74.1451,1,1,1,1,complete,115571,249,56,5.57,Rice
+Gujarat::ahmedabad,Gujarat,24,Ahmedabad,ahmedabad,438,474,22.8016,72.2258,1,1,1,1,complete,256810,826,41,28.11,Rice
+Gujarat::amreli,Gujarat,24,Amreli,amreli,439,480,21.3905,71.2374,1,1,1,1,complete,333344,819,53,12.58,Cotton
+Gujarat::anand,Gujarat,24,Anand,anand,440,482,22.4969,72.7587,1,1,1,1,complete,194400,704,25,12.37,Rice
+Gujarat::aravalli,Gujarat,24,Aravalli,aravalli,,725,23.4521,73.3109,0,0,1,1,partial,0,0,35,14.59,
+Gujarat::arvalli,Gujarat,24,Arvalli,arvalli,672,,22.3868,72.2495,1,1,0,1,partial,372060,421,0,,Groundnut
+Gujarat::banaskantha,Gujarat,24,Banaskantha,banaskantha,441,469,24.2468,72.1048,1,1,1,1,complete,649343,879,52,48.47,Bajra
+Gujarat::broach,Gujarat,24,Bharuch,broach,442,488,21.7867,72.9434,1,1,1,1,complete,330384,900,36,5.07,Sugarcane
+Gujarat::bhavanagar,Gujarat,24,Bhavnagar,bhavanagar,443,481,21.6671,71.9552,1,1,1,1,complete,376435,841,51,10.66,Cotton
+Gujarat::botad,Gujarat,24,Botad,botad,676,726,22.0784,71.6943,1,1,0,1,partial,104460,357,0,,Cotton
+Gujarat::chhota udaipur,Gujarat,24,Chhota Udaipur,chhota udaipur,,731,22.2472,73.8892,0,0,1,1,partial,0,0,17,9.84,
+Gujarat::chhotaudepur,Gujarat,24,Chhotaudepur,chhotaudepur,668,,22.3868,72.2495,1,1,0,1,partial,479592,390,0,,Cotton
+Gujarat::dahod,Gujarat,24,Dahod,dahod,445,485,22.8828,74.1169,1,1,1,1,complete,374312,607,25,5.6,Maize
+Gujarat::dang,Gujarat,24,Dang,dang,,489,20.8479,73.7442,0,0,1,1,partial,0,0,28,3.92,
+Gujarat::dangs,Gujarat,24,Dangs,dangs,444,,22.3868,72.2495,1,1,0,1,partial,166104,493,0,,Rice
+Gujarat::devbhumi dwarka,Gujarat,24,Devbhumi Dwarka,devbhumi dwarka,674,728,22.1093,69.5114,1,1,1,1,complete,135648,275,34,12.27,Groundnut
+Gujarat::gandhinagar,Gujarat,24,Gandhinagar,gandhinagar,446,473,23.2236,72.7252,1,1,1,1,complete,155530,788,23,89.21,Wheat
+Gujarat::gir somnath,Gujarat,24,Gir Somnath,gir somnath,675,729,20.9576,70.8436,1,1,0,1,partial,189584,323,0,,Groundnut
+Gujarat::jamnagar,Gujarat,24,Jamnagar,jamnagar,447,477,22.3251,70.2259,1,1,1,1,complete,182726,817,54,5.69,Groundnut
+Gujarat::junagadh,Gujarat,24,Junagadh,junagadh,448,479,21.3928,70.4775,1,1,1,1,complete,280201,849,60,9.08,Groundnut
+Gujarat::kheda,Gujarat,24,Kheda,kheda,450,483,22.8368,73.0023,1,1,1,1,complete,280279,1081,23,10.39,Rice
+Gujarat::kutch,Gujarat,24,Kutch,kutch,449,468,23.8206,70.3302,1,1,1,1,complete,480911,761,76,14.37,Castorseed
+Gujarat::mahisagar,Gujarat,24,Mahisagar,mahisagar,669,730,23.1885,73.6417,1,1,0,1,partial,327533,441,0,,Maize
+Gujarat::mehsana,Gujarat,24,Mehsana,mehsana,451,471,23.6182,72.4308,1,1,1,1,complete,324432,953,38,55.01,Castorseed
+Gujarat::morbi,Gujarat,24,Morbi,morbi,673,727,22.8133,70.8992,1,1,0,1,partial,186996,363,0,,Groundnut
+Gujarat::narmada,Gujarat,24,Narmada,narmada,452,487,21.7159,73.6832,1,1,1,1,complete,275256,689,25,8.78,Cotton
+Gujarat::navsari,Gujarat,24,Navsari,navsari,453,490,20.819,73.1495,1,1,1,1,complete,202616,576,29,4.94,Rice
+Gujarat::panchmahal,Gujarat,24,Panchmahal,panchmahal,454,484,22.7385,73.631,1,1,0,1,partial,321789,1076,0,,Maize
+Gujarat::patan,Gujarat,24,Patan,patan,455,470,23.7956,71.8262,1,1,1,1,complete,281948,588,32,55.88,Castorseed
+Gujarat::porbandar,Gujarat,24,Porbandar,porbandar,456,478,21.6949,69.8224,1,1,1,1,complete,83472,475,29,7.26,Groundnut
+Gujarat::rajkot,Gujarat,24,Rajkot,rajkot,457,476,22.0469,70.7494,1,1,1,1,complete,334221,850,53,7.1,Groundnut
+Gujarat::sabarkantha,Gujarat,24,Sabarkantha,sabarkantha,458,472,23.915,73.0495,1,1,1,1,complete,347141,885,58,10.72,Groundnut
+Gujarat::surat,Gujarat,24,Surat,surat,459,492,21.2413,73.1122,1,1,1,1,complete,365938,1031,54,5.25,Sugarcane
+Gujarat::surendra nagar,Gujarat,24,Surendranagar,surendra nagar,460,475,22.8864,71.6286,1,1,1,1,complete,311572,786,48,8.21,Cotton
+Gujarat::tapi,Gujarat,24,Tapi,tapi,641,493,21.1691,73.7361,1,1,0,1,partial,221515,577,0,,Rice
+Gujarat::baroda,Gujarat,24,Vadodara,baroda,461,486,22.2877,73.242,1,1,1,1,complete,360600,1082,54,11.3,Cotton
+Gujarat::valsad,Gujarat,24,Valsad,valsad,462,491,20.3873,73.0752,1,1,1,1,complete,247820,578,19,4.47,Rice
+Gujarat::vav tharad,Gujarat,24,Vav-Tharad,vav tharad,,746,24.2708,71.7084,0,0,0,1,minimal,0,0,0,,
+Haryana::ambala,Haryana,06,Ambala,ambala,58,070,30.3387,76.9256,1,1,1,1,complete,523319,541,49,15.84,Rice
+Haryana::bhiwani,Haryana,06,Bhiwani,bhiwani,59,081,28.757,75.8976,1,1,1,1,complete,580951,581,46,15.17,Rapeseed & Mustard
+Haryana::charkhi dadri,Haryana,06,Charkhi Dadri,charkhi dadri,701,765,28.5831,76.1852,1,1,1,1,complete,124623,156,13,13.98,Bajra
+Haryana::faridabad,Haryana,06,Faridabad,faridabad,60,088,28.3596,77.3098,1,1,1,1,complete,45000,486,17,23.49,Wheat
+Haryana::fatehabad,Haryana,06,Fatehabad,fatehabad,61,078,29.5465,75.558,1,1,1,1,complete,377132,573,38,21.31,Wheat
+Haryana::gurugram,Haryana,06,Gurugram,gurugram,62,086,28.3557,76.9889,1,1,1,1,complete,70780,493,35,27.62,Bajra
+Haryana::hissar,Haryana,06,Hisar,hissar,63,080,29.2026,75.8401,1,1,1,1,complete,524624,597,54,7.38,Wheat
+Haryana::jhajjar,Haryana,06,Jhajjar,jhajjar,64,083,28.6241,76.6851,1,1,1,1,complete,706755,523,31,3.63,Wheat
+Haryana::jind,Haryana,06,Jind,jind,65,077,29.4566,76.3482,1,1,1,1,complete,382651,496,69,15.59,Wheat
+Haryana::kaithal,Haryana,06,Kaithal,kaithal,66,073,29.8178,76.4284,1,1,1,1,complete,604985,508,55,25.39,Wheat
+Haryana::karnal,Haryana,06,Karnal,karnal,67,074,29.7033,76.9157,1,1,1,1,complete,324617,579,81,20.27,Wheat
+Haryana::kurukshetra,Haryana,06,Kurukshetra,kurukshetra,68,072,30.0397,76.7754,1,1,1,1,complete,555566,514,92,39.27,Rice
+Haryana::mahendragarh,Haryana,06,Mahendragarh,mahendragarh,69,084,28.1294,76.1102,1,1,1,1,complete,314529,474,23,34.88,Bajra
+Haryana::nuh,Haryana,06,Nuh,nuh,604,087,28.0045,77.0513,1,1,1,1,complete,687385,384,25,11.21,Wheat
+Haryana::palwal,Haryana,06,Palwal,palwal,619,089,28.0615,77.3607,1,1,1,1,complete,261211,304,30,10.43,Wheat
+Haryana::panchkula,Haryana,06,Panchkula,panchkula,70,069,30.7067,76.9385,1,1,1,1,complete,172930,571,38,17.42,Wheat
+Haryana::panipat,Haryana,06,Panipat,panipat,71,075,29.3349,76.9241,1,1,1,1,complete,176357,548,40,19.44,Wheat
+Haryana::rewari,Haryana,06,Rewari,rewari,72,085,28.2534,76.5721,1,1,1,1,complete,582589,526,31,20.27,Bajra
+Haryana::rohtak,Haryana,06,Rohtak,rohtak,73,082,28.889,76.4786,1,1,1,1,complete,147751,495,36,3.69,Wheat
+Haryana::sirsa,Haryana,06,Sirsa,sirsa,74,079,29.6361,74.8961,1,1,1,1,complete,907152,593,69,14.77,Wheat
+Haryana::sonipat,Haryana,06,Sonipat,sonipat,75,076,29.0514,76.8669,1,1,1,1,complete,254099,536,70,10.68,Wheat
+Haryana::yamunanagar,Haryana,06,Yamunanagar,yamunanagar,76,071,30.2453,77.2823,1,1,1,1,complete,359793,559,34,14.35,Wheat
+Himachal Pradesh::bilaspur,Himachal Pradesh,02,Bilaspur,bilaspur,15,030,31.3761,76.6455,1,1,0,1,partial,65273,575,0,,Maize
+Himachal Pradesh::chamba,Himachal Pradesh,02,Chamba,chamba,16,023,32.7032,76.3638,1,1,0,1,partial,35418,602,0,,Maize
+Himachal Pradesh::hamirpur,Himachal Pradesh,02,Hamirpur,hamirpur,17,028,31.6753,76.5361,1,1,1,1,complete,72873,473,6,5.53,Maize
+Himachal Pradesh::kangra,Himachal Pradesh,02,Kangra,kangra,18,024,32.1298,76.3175,1,1,1,1,complete,174859,710,49,3.5,Wheat
+Himachal Pradesh::kinnaur,Himachal Pradesh,02,Kinnaur,kinnaur,19,034,31.5373,78.4521,1,1,0,1,partial,16806,275,0,,Peas & Beans (Pulses)
+Himachal Pradesh::kullu,Himachal Pradesh,02,Kullu,kullu,20,026,31.8658,77.4306,1,1,1,1,complete,80687,613,3,2.62,Maize
+Himachal Pradesh::lahaul and spiti,Himachal Pradesh,02,Lahaul and Spiti,lahaul and spiti,21,025,32.5666,77.5314,1,1,0,1,partial,18464,202,0,,Potato
+Himachal Pradesh::mandi,Himachal Pradesh,02,Mandi,mandi,22,027,31.6394,76.9598,1,1,1,1,complete,124046,726,9,3.12,Wheat
+Himachal Pradesh::shimla,Himachal Pradesh,02,Shimla,shimla,23,033,31.2329,77.6852,1,1,0,1,partial,85457,726,0,,Wheat
+Himachal Pradesh::sirmaur,Himachal Pradesh,02,Sirmaur,sirmaur,24,032,30.6396,77.401,1,1,1,1,complete,44740,725,17,9.39,Wheat
+Himachal Pradesh::solan,Himachal Pradesh,02,Solan,solan,25,031,31.0545,76.8973,1,1,1,1,complete,59595,638,16,10.79,Wheat
+Himachal Pradesh::una,Himachal Pradesh,02,Una,una,26,029,31.5918,76.2175,1,1,1,1,complete,43789,567,38,7.33,Wheat
+Jammu and Kashmir::anantnag,Jammu and Kashmir,01,Anantnag,anantnag,1,014,33.8691,75.2966,1,1,1,1,complete,119697,289,1,12.8,Rice
+Jammu and Kashmir::bandipora,Jammu and Kashmir,01,Bandipora,bandipora,623,009,34.4286,74.8388,1,1,1,1,complete,101219,222,1,2.57,Rice
+Jammu and Kashmir::baramulla,Jammu and Kashmir,01,Baramulla,baramulla,3,008,34.1785,74.3223,1,1,1,1,complete,220670,277,20,2.31,Rice
+Jammu and Kashmir::budgam,Jammu and Kashmir,01,Budgam,budgam,2,002,33.8891,74.6295,1,1,0,1,partial,109860,360,0,,Rice
+Jammu and Kashmir::doda,Jammu and Kashmir,01,Doda,doda,4,016,33.0864,75.7174,1,1,0,1,partial,60504,364,0,,Maize
+Jammu and Kashmir::ganderbal,Jammu and Kashmir,01,Ganderbal,ganderbal,626,011,34.2769,75.0871,1,1,0,1,partial,58104,129,0,,Rice
+Jammu and Kashmir::jammu,Jammu and Kashmir,01,Jammu,jammu,5,021,32.7911,74.7522,1,1,1,1,complete,85291,549,117,6.1,Wheat
+Jammu and Kashmir::kathua,Jammu and Kashmir,01,Kathua,kathua,7,007,32.5882,75.5679,1,1,1,1,complete,75040,568,57,4.93,Wheat
+Jammu and Kashmir::kishtwar,Jammu and Kashmir,01,Kishtwar,kishtwar,620,018,33.5269,76.0166,1,1,0,1,partial,22848,241,0,,Maize
+Jammu and Kashmir::kulgam,Jammu and Kashmir,01,Kulgam,kulgam,622,015,33.6227,74.8242,1,1,0,1,partial,105603,211,0,,Rice
+Jammu and Kashmir::kupwara,Jammu and Kashmir,01,Kupwara,kupwara,8,001,34.5082,74.1984,1,1,1,1,complete,140638,111,23,3.23,Rice
+Jammu and Kashmir::mirpur,Jammu and Kashmir,01,Mirpur,mirpur,,991,33.2277,74.0037,0,0,0,1,minimal,0,0,0,,
+Jammu and Kashmir::muzaffarabad,Jammu and Kashmir,01,Muzaffarabad,muzaffarabad,,992,34.5658,73.9745,0,0,0,1,minimal,0,0,0,,
+Jammu and Kashmir::poonch,Jammu and Kashmir,01,Poonch,poonch,10,,33.6108,74.8558,1,1,0,1,partial,44781,217,0,,Wheat
+Jammu and Kashmir::pulwama,Jammu and Kashmir,01,Pulwama,pulwama,11,012,33.9393,75.0029,1,1,1,1,complete,83064,311,6,5.09,Rapeseed & Mustard
+Jammu and Kashmir::punch,Jammu and Kashmir,01,Punch,punch,,005,33.7634,74.0391,0,0,0,1,minimal,0,0,0,,
+Jammu and Kashmir::rajouri,Jammu and Kashmir,01,Rajouri,rajouri,12,006,33.2955,74.3667,1,1,1,1,complete,93315,316,34,2.64,Wheat
+Jammu and Kashmir::ramban,Jammu and Kashmir,01,Ramban,ramban,621,017,33.3021,75.1902,1,1,0,1,partial,30166,94,0,,Maize
+Jammu and Kashmir::reasi,Jammu and Kashmir,01,Reasi,reasi,627,020,33.2194,74.8685,1,1,1,1,complete,37179,236,6,2.43,Wheat
+Jammu and Kashmir::samba,Jammu and Kashmir,01,Samba,samba,624,022,32.5788,75.0842,1,1,0,1,partial,28550,252,0,,Wheat
+Jammu and Kashmir::shopian,Jammu and Kashmir,01,Shopian,shopian,625,,33.6108,74.8558,1,1,0,1,partial,88456,97,0,,Maize
+Jammu and Kashmir::shopiyan,Jammu and Kashmir,01,Shopiyan,shopiyan,,013,33.7471,74.8508,0,0,0,1,minimal,0,0,0,,
+Jammu and Kashmir::srinagar,Jammu and Kashmir,01,Srinagar,srinagar,13,010,34.1346,74.8976,1,1,1,1,complete,45056,316,5,5.81,Rice
+Jammu and Kashmir::udhampur,Jammu and Kashmir,01,Udhampur,udhampur,14,019,32.8991,75.2994,1,1,1,1,complete,46690,496,26,3.11,Wheat
+Jharkhand::bokaro,Jharkhand,20,Bokaro,bokaro,322,355,23.7256,86.0071,1,1,1,1,complete,64552,447,16,4.41,Rice
+Jharkhand::chatra,Jharkhand,20,Chatra,chatra,323,347,24.1143,84.9189,1,1,1,1,complete,261523,488,15,5.85,Rice
+Jharkhand::deoghar,Jharkhand,20,Deoghar,deoghar,324,350,24.329,86.7472,1,1,1,1,complete,258534,445,11,5.48,Rice
+Jharkhand::dhanbad,Jharkhand,20,Dhanbad,dhanbad,325,354,23.8261,86.4832,1,1,1,1,complete,119988,340,22,4.68,Rice
+Jharkhand::dumka,Jharkhand,20,Dumka,dumka,326,362,24.3262,87.2035,1,1,1,1,complete,283924,527,29,4.57,Rice
+Jharkhand::east singhbhum,Jharkhand,20,East Singhbhum,east singhbhum,,357,22.5901,86.4573,0,0,1,1,partial,0,0,17,5.08,
+Jharkhand::east singhbum,Jharkhand,20,East Singhbum,east singhbum,327,,23.7742,85.7632,1,1,0,1,partial,267737,475,0,,Rice
+Jharkhand::garhwa,Jharkhand,20,Garhwa,garhwa,328,346,24.0849,83.7054,1,1,1,1,complete,196454,489,11,4.68,Rice
+Jharkhand::giridih,Jharkhand,20,Giridih,giridih,329,349,24.29,86.1185,1,1,1,1,complete,269270,505,18,5.02,Rice
+Jharkhand::godda,Jharkhand,20,Godda,godda,330,351,24.8466,87.3222,1,1,1,1,complete,213901,496,19,4.8,Rice
+Jharkhand::gumla,Jharkhand,20,Gumla,gumla,331,366,23.1263,84.5062,1,1,1,1,complete,212579,503,30,3.63,Rice
+Jharkhand::hazaribagh,Jharkhand,20,Hazaribagh,hazaribagh,332,360,24.0803,85.415,1,1,1,1,complete,129330,528,33,5.02,Rice
+Jharkhand::jamtara,Jharkhand,20,Jamtara,jamtara,333,363,23.9918,86.9239,1,1,0,1,partial,113514,361,0,,Rice
+Jharkhand::khunti,Jharkhand,20,Khunti,khunti,606,365,22.9394,85.2436,1,1,0,1,partial,74578,364,0,,Rice
+Jharkhand::koderma,Jharkhand,20,Koderma,koderma,334,348,24.5311,85.63,1,1,0,1,partial,43747,477,0,,Rice
+Jharkhand::latehar,Jharkhand,20,Latehar,latehar,335,359,23.6699,84.4711,1,1,0,1,partial,163689,412,0,,Rice
+Jharkhand::lohardaga,Jharkhand,20,Lohardaga,lohardaga,336,356,23.4822,84.6723,1,1,1,1,complete,167246,492,14,5.72,Rice
+Jharkhand::pakur,Jharkhand,20,Pakur,pakur,337,353,24.5616,87.6628,1,1,1,1,complete,121113,461,11,4.01,Rice
+Jharkhand::palamu,Jharkhand,20,Palamu,palamu,338,358,24.223,84.2283,1,1,0,1,partial,144278,540,0,,Maize
+Jharkhand::ramgarh,Jharkhand,20,Ramgarh,ramgarh,607,361,23.64,85.5617,1,1,0,1,partial,29346,341,0,,Rice
+Jharkhand::ranchi,Jharkhand,20,Ranchi,ranchi,339,364,23.3341,85.3207,1,1,1,1,complete,103329,511,95,5.15,Rice
+Jharkhand::sahebganj,Jharkhand,20,Sahebganj,sahebganj,340,,23.7742,85.7632,1,1,1,1,complete,173767,427,18,4.28,Rice
+Jharkhand::sahibganj,Jharkhand,20,Sahibganj,sahibganj,,352,25.0409,87.6854,0,0,0,1,minimal,0,0,0,,
+Jharkhand::saraikela kharsawan,Jharkhand,20,Saraikela-Kharsawan,saraikela kharsawan,341,369,22.8159,85.8996,1,1,0,1,partial,235147,417,0,,Rice
+Jharkhand::simdega,Jharkhand,20,Simdega,simdega,342,367,22.6107,84.5735,1,1,0,1,partial,163502,435,0,,Rice
+Jharkhand::west singhbhum,Jharkhand,20,West Singhbhum,west singhbhum,343,368,22.4009,85.5597,1,1,1,1,complete,259453,472,21,3.92,Rice
+Karnataka::bagalkote,Karnataka,29,Bagalkote,bagalkote,524,556,16.1911,75.6532,1,1,1,1,complete,399397,1532,39,8.69,Sugarcane
+Karnataka::bellary,Karnataka,29,Ballari,bellary,528,565,15.1284,76.5229,1,1,1,1,complete,254643,1879,52,7.15,Rice
+Karnataka::belgaum,Karnataka,29,Belagavi,belgaum,527,555,16.1615,74.853,1,1,0,1,partial,310907,1927,0,,Sugarcane
+Karnataka::bengaluru rural,Karnataka,29,Bengaluru Rural,bengaluru rural,526,583,13.1706,77.5898,1,1,1,1,complete,172745,1584,62,8.3,Ragi
+Karnataka::bengaluru south,Karnataka,29,Bengaluru South,bengaluru south,631,,14.4028,76.3131,1,1,0,1,partial,212566,956,0,,Ragi
+Karnataka::bengaluru urban,Karnataka,29,Bengaluru Urban,bengaluru urban,525,572,12.9084,77.5946,1,1,1,1,complete,82343,1385,53,11.01,Ragi
+Karnataka::bidar,Karnataka,29,Bidar,bidar,529,558,18.0057,77.2146,1,1,1,1,complete,356790,1561,45,7.85,Soybean
+Karnataka::chamarajanagar,Karnataka,29,Chamarajanagara,chamarajanagar,531,578,11.9681,77.1083,1,1,1,1,complete,291985,1754,34,7.74,Maize
+Karnataka::chikballapur,Karnataka,29,Chikkaballapura,chikballapur,630,582,13.5803,77.8652,1,1,0,1,partial,288318,1110,0,,Maize
+Karnataka::chikmagalur,Karnataka,29,Chikkamagaluru,chikmagalur,532,570,13.4358,75.7248,1,1,1,1,complete,246959,1650,86,5.61,Ragi
+Karnataka::chitradurga,Karnataka,29,Chitradurga,chitradurga,533,566,14.2536,76.5701,1,1,1,1,complete,459773,1749,53,8.53,Groundnut
+Karnataka::dakshin kannad,Karnataka,29,Dakshina Kannada,dakshin kannad,534,575,12.8653,75.284,1,1,0,1,partial,146479,655,0,,Arecanut
+Karnataka::davangere,Karnataka,29,Davanagere,davangere,535,567,14.3782,75.949,1,1,1,1,complete,300939,1859,71,4.88,Maize
+Karnataka::dharwad,Karnataka,29,Dharwad,dharwad,536,562,15.4093,75.1704,1,1,0,1,partial,223799,1741,0,,Gram
+Karnataka::gadag,Karnataka,29,Gadag,gadag,537,561,15.487,75.6376,1,1,1,1,complete,236015,1629,25,8.48,Maize
+Karnataka::hassan,Karnataka,29,Hassan,hassan,539,574,12.9831,76.1088,1,1,1,1,complete,261420,1830,109,7.75,Maize
+Karnataka::haveri,Karnataka,29,Haveri,haveri,540,564,14.7316,75.4599,1,1,1,1,complete,300470,1857,38,7.51,Maize
+Karnataka::kalaburagi,Karnataka,29,Kalaburagi,kalaburagi,538,579,17.2564,76.8798,1,1,1,1,complete,407120,1651,116,5.59,Tur
+Karnataka::coorg,Karnataka,29,Kodagu,coorg,541,576,12.3489,75.7751,1,1,1,1,complete,137244,716,73,7.27,Black Pepper
+Karnataka::kolar,Karnataka,29,Kolar,kolar,542,581,13.1412,78.1703,1,1,1,1,complete,261726,1362,80,10.75,Ragi
+Karnataka::koppal,Karnataka,29,Koppal,koppal,543,560,15.626,76.2023,1,1,1,1,complete,407820,1560,42,6.02,Maize
+Karnataka::mandya,Karnataka,29,Mandya,mandya,544,573,12.5888,76.857,1,1,1,1,complete,264748,1646,65,4.59,Rice
+Karnataka::mysore,Karnataka,29,Mysuru,mysore,545,577,12.2267,76.4795,1,1,1,1,complete,244399,1701,73,6.16,Rice
+Karnataka::raichur,Karnataka,29,Raichur,raichur,546,559,16.0701,76.8801,1,1,1,1,complete,324294,1485,73,4.79,Rice
+Karnataka::ramanagara,Karnataka,29,Ramanagara,ramanagara,,584,12.7087,77.3254,0,0,0,1,minimal,0,0,0,,
+Karnataka::shimoga,Karnataka,29,Shivamogga,shimoga,547,568,14.0458,75.1754,1,1,1,1,complete,194915,1702,84,5.81,Rice
+Karnataka::tumkur,Karnataka,29,Tumakuru,tumkur,548,571,13.6189,77.0196,1,1,1,1,complete,328789,1831,92,11.0,Ragi
+Karnataka::udupi,Karnataka,29,Udupi,udupi,549,569,13.4999,74.9036,1,1,1,1,complete,163513,793,78,6.51,Rice
+Karnataka::uttar kannad,Karnataka,29,Uttara Kannada,uttar kannad,550,563,14.8468,74.5748,1,1,1,1,complete,189053,1340,86,5.47,Rice
+Karnataka::vijayanagara,Karnataka,29,Vijayanagara,vijayanagara,738,,14.4028,76.3131,1,1,0,1,partial,210922,161,0,,Maize
+Karnataka::vijayapura,Karnataka,29,Vijayapura,vijayapura,530,557,16.8512,75.9204,1,1,1,1,complete,324806,1478,80,6.3,Tur
+Karnataka::yadgiri,Karnataka,29,Yadgir,yadgiri,635,580,16.5974,76.9222,1,1,0,1,partial,300499,921,0,,Cotton(Lint)
+Kerala::alappuzha,Kerala,32,Alappuzha,alappuzha,554,598,9.4431,76.463,1,1,1,1,complete,82754,517,80,3.1,Rice
+Kerala::ernakulam,Kerala,32,Ernakulam,ernakulam,555,595,10.0878,76.6312,1,1,1,1,complete,87065,492,117,4.32,Coconut
+Kerala::idukki,Kerala,32,Idukki,idukki,556,596,9.821,77.1131,1,1,1,1,complete,92949,610,78,4.45,Black Pepper
+Kerala::kannur,Kerala,32,Kannur,kannur,557,589,11.9281,75.5568,1,1,1,1,complete,86520,525,113,6.29,Coconut
+Kerala::kasargod,Kerala,32,Kasaragod,kasargod,558,588,12.4375,75.1971,1,1,1,1,complete,82865,541,121,8.01,Coconut
+Kerala::kollam,Kerala,32,Kollam,kollam,559,600,8.9577,76.9005,1,1,1,1,complete,84983,501,112,6.45,Coconut
+Kerala::kottayam,Kerala,32,Kottayam,kottayam,560,597,9.6275,76.6596,1,1,1,1,complete,81396,479,108,4.26,Rice
+Kerala::calicut,Kerala,32,Kozhikode,calicut,561,591,11.5194,75.836,1,1,1,1,complete,71127,481,88,4.48,Coconut
+Kerala::malappuram,Kerala,32,Malappuram,malappuram,562,592,11.106,76.1768,1,1,1,1,complete,72608,512,130,7.05,Coconut
+Kerala::palakkad,Kerala,32,Palakkad,palakkad,563,593,10.8243,76.5013,1,1,1,1,complete,83980,801,138,6.05,Rice
+Kerala::pathanamthitta,Kerala,32,Pathanamthitta,pathanamthitta,564,599,9.2891,76.9061,1,1,1,1,complete,69350,491,79,4.7,Coconut
+Kerala::thiruvananthapuram,Kerala,32,Thiruvananthapuram,thiruvananthapuram,565,601,8.6633,77.01,1,1,1,1,complete,80796,483,113,8.31,Coconut
+Kerala::thrissur,Kerala,32,Thrissur,thrissur,566,594,10.4531,76.405,1,1,1,1,complete,80858,468,32,3.78,Coconut
+Kerala::wayanad,Kerala,32,Wayanad,wayanad,567,590,11.7388,76.1007,1,1,1,1,complete,87600,499,74,5.9,Rice
+Ladakh::kargil,Ladakh,37,Kargil,kargil,6,004,33.8316,76.5022,1,1,0,1,partial,9795,139,0,,Barley
+Ladakh::leh ladakh,Ladakh,37,Leh,leh ladakh,9,003,34.8345,76.7253,1,1,0,1,partial,2903,254,0,,Barley
+Lakshadweep::lakshadweep,Lakshadweep,31,Lakshadweep,lakshadweep,,587,8.2714,73.0418,0,0,0,1,minimal,0,0,0,,
+Madhya Pradesh::agar malwa,Madhya Pradesh,23,Agar Malwa,agar malwa,667,724,23.8278,76.1032,1,1,1,1,complete,314625,331,15,7.41,Soybean
+Madhya Pradesh::alirajpur,Madhya Pradesh,23,Alirajpur,alirajpur,639,465,22.3083,74.3306,1,1,1,1,complete,419901,532,15,6.43,Urad
+Madhya Pradesh::anuppur,Madhya Pradesh,23,Anuppur,anuppur,390,461,23.0722,81.6306,1,1,1,1,complete,207777,736,21,5.29,Rice
+Madhya Pradesh::ashoknagar,Madhya Pradesh,23,Ashoknagar,ashoknagar,391,459,24.6157,77.8543,1,1,1,1,complete,264408,625,20,5.59,Soybean
+Madhya Pradesh::balaghat,Madhya Pradesh,23,Balaghat,balaghat,392,457,21.8624,80.3415,1,1,1,1,complete,666424,973,39,4.56,Rice
+Madhya Pradesh::barwani,Madhya Pradesh,23,Barwani,barwani,393,441,21.7563,75.0399,1,1,1,1,complete,501721,888,8,7.74,Wheat
+Madhya Pradesh::betul,Madhya Pradesh,23,Betul,betul,394,447,21.881,77.7613,1,1,1,1,complete,678209,927,32,7.74,Wheat
+Madhya Pradesh::bhind,Madhya Pradesh,23,Bhind,bhind,395,420,26.3307,78.7276,1,1,1,1,complete,212896,707,15,14.7,Rapeseed & Mustard
+Madhya Pradesh::bhopal,Madhya Pradesh,23,Bhopal,bhopal,396,444,23.5427,77.3673,1,1,1,1,complete,84604,717,23,5.24,Wheat
+Madhya Pradesh::burhanpur,Madhya Pradesh,23,Burhanpur,burhanpur,397,467,21.3763,76.3679,1,1,1,1,complete,92233,687,16,10.7,Cotton
+Madhya Pradesh::chhattarpur,Madhya Pradesh,23,Chhatarpur,chhattarpur,398,425,24.8308,79.5814,1,1,1,1,complete,304228,908,34,6.99,Urad
+Madhya Pradesh::chhindwara,Madhya Pradesh,23,Chhindwara,chhindwara,399,455,22.1287,78.7826,1,1,1,1,complete,617172,1026,45,9.89,Maize
+Madhya Pradesh::damoh,Madhya Pradesh,23,Damoh,damoh,400,428,23.7774,79.5176,1,1,1,1,complete,458436,870,24,7.71,Urad
+Madhya Pradesh::datia,Madhya Pradesh,23,Datia,datia,401,422,25.6829,78.546,1,1,1,1,complete,107804,764,12,9.82,Wheat
+Madhya Pradesh::dewas,Madhya Pradesh,23,Dewas,dewas,402,437,22.765,76.4315,1,1,1,1,complete,451416,812,38,8.24,Soybean
+Madhya Pradesh::dhar,Madhya Pradesh,23,Dhar,dhar,403,438,22.5721,75.1267,1,1,1,1,complete,911551,974,28,8.03,Wheat
+Madhya Pradesh::dindori,Madhya Pradesh,23,Dindori,dindori,404,453,22.8956,81.1053,1,1,1,1,complete,364335,716,12,3.68,Rice
+Madhya Pradesh::guna,Madhya Pradesh,23,Guna,guna,406,458,24.5066,77.1927,1,1,1,1,complete,400216,771,22,10.19,Soybean
+Madhya Pradesh::gwalior,Madhya Pradesh,23,Gwalior,gwalior,407,421,26.0523,78.1522,1,1,1,1,complete,153730,723,23,12.44,Wheat
+Madhya Pradesh::harda,Madhya Pradesh,23,Harda,harda,408,448,22.2421,77.1177,1,1,1,1,complete,232153,820,14,6.2,Soybean
+Madhya Pradesh::hoshangabad,Madhya Pradesh,23,Hoshangabad,hoshangabad,,449,22.5982,78.0458,0,0,1,1,partial,0,0,20,6.23,
+Madhya Pradesh::indore,Madhya Pradesh,23,Indore,indore,410,439,22.7045,75.7652,1,1,1,1,complete,222639,720,43,7.81,Soybean
+Madhya Pradesh::jabalpur,Madhya Pradesh,23,Jabalpur,jabalpur,411,451,23.2172,80.0283,1,1,1,1,complete,364072,887,32,5.68,Wheat
+Madhya Pradesh::jhabua,Madhya Pradesh,23,Jhabua,jhabua,412,464,22.8695,74.6193,1,1,1,1,complete,360030,845,14,5.45,Soybean
+Madhya Pradesh::katni,Madhya Pradesh,23,Katni,katni,413,450,23.7681,80.4092,1,1,1,1,complete,166559,847,17,7.37,Wheat
+Madhya Pradesh::khandwa,Madhya Pradesh,23,Khandwa,khandwa,405,466,21.9063,76.6376,1,1,1,1,complete,499420,987,30,4.99,Soybean
+Madhya Pradesh::khargone,Madhya Pradesh,23,Khargone,khargone,414,440,21.9514,75.7845,1,1,1,1,complete,626717,893,26,6.06,Wheat
+Madhya Pradesh::maihar,Madhya Pradesh,23,Maihar,maihar,784,,23.6353,78.1546,1,1,0,1,partial,138517,23,0,,Rice
+Madhya Pradesh::mandla,Madhya Pradesh,23,Mandla,mandla,415,454,22.639,80.5472,1,1,1,1,complete,293221,866,31,3.63,Rice
+Madhya Pradesh::mandsaur,Madhya Pradesh,23,Mandsaur,mandsaur,416,433,24.2637,75.4466,1,1,1,1,complete,317683,778,42,10.81,Soybean
+Madhya Pradesh::mauganj,Madhya Pradesh,23,Mauganj,mauganj,766,,23.6353,78.1546,1,1,0,1,partial,185124,23,0,,Rice
+Madhya Pradesh::morena,Madhya Pradesh,23,Morena,morena,417,419,26.3781,77.8638,1,1,1,1,complete,451664,693,15,15.55,Bajra
+Madhya Pradesh::narmadapuram,Madhya Pradesh,23,Narmadapuram,narmadapuram,409,,23.6353,78.1546,1,1,0,1,partial,288488,936,0,,Wheat
+Madhya Pradesh::narsinghpur,Madhya Pradesh,23,Narsinghpur,narsinghpur,418,452,22.9404,79.0784,1,1,1,1,complete,283857,880,22,8.31,Wheat
+Madhya Pradesh::neemuch,Madhya Pradesh,23,Neemuch,neemuch,419,432,24.6423,75.0724,1,1,1,1,complete,217052,730,31,7.2,Soybean
+Madhya Pradesh::niwari,Madhya Pradesh,23,Niwari,niwari,722,782,25.273,78.7637,1,1,0,1,partial,42503,118,0,,Wheat
+Madhya Pradesh::pandhurna,Madhya Pradesh,23,Pandhurna,pandhurna,785,,23.6353,78.1546,1,1,0,1,partial,118005,24,0,,Cotton
+Madhya Pradesh::panna,Madhya Pradesh,23,Panna,panna,420,426,24.4595,80.184,1,1,1,1,complete,203257,838,27,7.07,Wheat
+Madhya Pradesh::raisen,Madhya Pradesh,23,Raisen,raisen,421,446,23.2533,78.0879,1,1,1,1,complete,492153,849,27,6.46,Wheat
+Madhya Pradesh::rajgarh,Madhya Pradesh,23,Rajgarh,rajgarh,422,442,23.8692,76.7469,1,1,1,1,complete,372397,753,26,7.45,Soybean
+Madhya Pradesh::ratlam,Madhya Pradesh,23,Ratlam,ratlam,423,434,23.5085,75.1605,1,1,1,1,complete,501588,872,44,10.86,Soybean
+Madhya Pradesh::rewa,Madhya Pradesh,23,Rewa,rewa,424,430,24.7929,81.6485,1,1,1,1,complete,396284,867,29,7.91,Wheat
+Madhya Pradesh::sagar,Madhya Pradesh,23,Sagar,sagar,425,427,23.9381,78.715,1,1,1,1,complete,317157,921,45,7.21,Wheat
+Madhya Pradesh::satna,Madhya Pradesh,23,Satna,satna,426,429,24.5421,80.8409,1,1,1,1,complete,288812,874,48,6.86,Wheat
+Madhya Pradesh::sehore,Madhya Pradesh,23,Sehore,sehore,427,445,23.0107,77.208,1,1,1,1,complete,398623,783,25,9.22,Soybean
+Madhya Pradesh::seoni,Madhya Pradesh,23,Seoni,seoni,428,456,22.3073,79.7117,1,1,1,1,complete,392318,974,39,4.55,Maize
+Madhya Pradesh::shahdol,Madhya Pradesh,23,Shahdol,shahdol,429,460,23.6723,81.4546,1,1,1,1,complete,300561,892,28,6.79,Rice
+Madhya Pradesh::shajapur,Madhya Pradesh,23,Shajapur,shajapur,430,436,23.3891,76.542,1,1,1,1,complete,309864,750,64,5.92,Soybean
+Madhya Pradesh::sheopur,Madhya Pradesh,23,Sheopur,sheopur,431,418,25.7749,77.0312,1,1,1,1,complete,238076,676,18,10.6,Wheat
+Madhya Pradesh::shivpuri,Madhya Pradesh,23,Shivpuri,shivpuri,432,423,25.3327,77.8669,1,1,1,1,complete,613726,847,36,7.1,Wheat
+Madhya Pradesh::sidhi,Madhya Pradesh,23,Sidhi,sidhi,433,462,24.1513,81.8369,1,1,1,1,complete,334773,840,32,7.64,Wheat
+Madhya Pradesh::singrauli,Madhya Pradesh,23,Singrauli,singrauli,638,463,24.2629,82.4443,1,1,1,1,complete,238877,531,21,7.35,Rice
+Madhya Pradesh::tikamgarh,Madhya Pradesh,23,Tikamgarh,tikamgarh,434,424,24.8535,78.9896,1,1,1,1,complete,106640,834,23,6.43,Urad
+Madhya Pradesh::ujjain,Madhya Pradesh,23,Ujjain,ujjain,435,435,23.2867,75.6955,1,1,1,1,complete,460452,790,42,7.39,Soybean
+Madhya Pradesh::umaria,Madhya Pradesh,23,Umaria,umaria,436,431,23.5669,80.9627,1,1,1,1,complete,157993,804,22,6.97,Rice
+Madhya Pradesh::vidisha,Madhya Pradesh,23,Vidisha,vidisha,437,443,23.8829,77.7732,1,1,1,1,complete,501761,787,31,5.9,Soybean
+Maharashtra::ahilyanagar,Maharashtra,27,Ahilyanagar,ahilyanagar,466,,19.4572,76.0161,1,1,0,1,partial,343330,1111,0,,Jowar
+Maharashtra::ahmednagar,Maharashtra,27,Ahmednagar,ahmednagar,,522,19.1674,74.7178,0,0,0,1,minimal,0,0,0,,
+Maharashtra::akola,Maharashtra,27,Akola,akola,467,501,20.7314,77.0762,1,1,0,1,partial,217869,712,0,,Soybean
+Maharashtra::amravati,Maharashtra,27,Amravati,amravati,468,503,21.2541,77.5881,1,1,1,1,complete,270430,835,106,8.37,Cotton
+Maharashtra::aurangabad,Maharashtra,27,Aurangabad,aurangabad,,515,20.1089,75.3762,0,0,1,1,partial,0,0,50,7.46,
+Maharashtra::beed,Maharashtra,27,Beed,beed,470,523,18.984,75.7721,1,1,1,1,complete,242123,1021,58,6.75,Cotton
+Maharashtra::bhandara,Maharashtra,27,Bhandara,bhandara,471,506,21.0837,79.7555,1,1,1,1,complete,259548,624,40,5.13,Rice
+Maharashtra::buldhana,Maharashtra,27,Buldhana,buldhana,472,500,20.5385,76.4327,1,1,0,1,partial,334146,947,0,,Soyabean
+Maharashtra::chandrapur,Maharashtra,27,Chandrapur,chandrapur,473,509,20.0935,79.3873,1,1,1,1,complete,388264,786,76,4.88,Rice
+Maharashtra::chhatrapati sambhajinagar,Maharashtra,27,Chhatrapati Sambhajinagar,chhatrapati sambhajinagar,469,,19.4572,76.0161,1,1,0,1,partial,252281,973,0,,Cotton
+Maharashtra::dharashiv,Maharashtra,27,Dharashiv,dharashiv,488,,19.4572,76.0161,1,1,0,1,partial,247455,1039,0,,Soybean
+Maharashtra::dhule,Maharashtra,27,Dhule,dhule,474,498,21.0967,74.5848,1,1,1,1,complete,236994,932,45,7.13,Cotton
+Maharashtra::gadchiroli,Maharashtra,27,Gadchiroli,gadchiroli,475,508,19.7925,80.2459,1,1,1,1,complete,295084,731,66,4.58,Rice
+Maharashtra::gondia,Maharashtra,27,Gondia,gondia,476,507,21.1244,80.2317,1,1,1,1,complete,181733,544,34,5.09,Rice
+Maharashtra::hingoli,Maharashtra,27,Hingoli,hingoli,477,512,19.6492,76.9953,1,1,1,1,complete,180648,869,33,6.47,Soybean
+Maharashtra::jalgaon,Maharashtra,27,Jalgaon,jalgaon,478,499,20.8633,75.4675,1,1,1,1,complete,339476,902,47,8.73,Cotton
+Maharashtra::jalna,Maharashtra,27,Jalna,jalna,479,514,19.8476,76.0595,1,1,1,1,complete,249995,951,56,6.27,Cotton
+Maharashtra::kolhapur,Maharashtra,27,Kolhapur,kolhapur,480,530,16.4644,74.1564,1,1,1,1,complete,275238,960,47,3.83,Sugarcane
+Maharashtra::latur,Maharashtra,27,Latur,latur,481,524,18.3692,76.8058,1,1,1,1,complete,267559,1046,46,7.54,Soybean
+Maharashtra::mumbai,Maharashtra,27,Mumbai,mumbai,483,519,19.0499,72.8672,0,1,1,1,partial,0,3,18,3.38,Linseed
+Maharashtra::nagpur,Maharashtra,27,Nagpur,nagpur,484,505,21.2165,79.0701,1,1,1,1,complete,279225,849,87,5.6,Cotton
+Maharashtra::nanded,Maharashtra,27,Nanded,nanded,485,511,19.121,77.6861,1,1,1,1,complete,341093,1042,65,5.91,Soybean
+Maharashtra::nandurbar,Maharashtra,27,Nandurbar,nandurbar,486,497,21.4897,74.1368,1,1,1,1,complete,238509,958,28,8.11,Cotton
+Maharashtra::nashik,Maharashtra,27,Nashik,nashik,487,516,20.2646,74.0288,1,1,1,1,complete,460024,1015,78,6.19,Maize
+Maharashtra::osmanabad,Maharashtra,27,Osmanabad,osmanabad,,525,18.116,76.0966,0,0,1,1,partial,0,0,46,6.05,
+Maharashtra::palghar,Maharashtra,27,Palghar,palghar,665,732,19.8597,73.0245,1,1,1,1,complete,111130,240,30,3.16,Rice
+Maharashtra::parbhani,Maharashtra,27,Parbhani,parbhani,489,513,19.2856,76.641,1,1,1,1,complete,254689,1029,41,7.33,Soybean
+Maharashtra::pune,Maharashtra,27,Pune,pune,490,521,18.5183,74.1331,1,1,1,1,complete,330187,1093,55,4.99,Sugarcane
+Maharashtra::raigad,Maharashtra,27,Raigad,raigad,491,520,18.5217,73.2427,1,1,1,1,complete,268108,481,36,2.18,Rice
+Maharashtra::ratnagiri,Maharashtra,27,Ratnagiri,ratnagiri,492,528,17.2384,73.4983,1,1,1,1,complete,151515,497,75,5.84,Rice
+Maharashtra::sangli,Maharashtra,27,Sangli,sangli,493,531,17.1511,74.7756,1,1,1,1,complete,269856,963,55,5.25,Jowar
+Maharashtra::satara,Maharashtra,27,Satara,satara,494,527,17.6526,74.2007,1,1,1,1,complete,341133,1033,65,5.0,Jowar
+Maharashtra::sindhudurg,Maharashtra,27,Sindhudurg,sindhudurg,495,529,16.1242,73.8258,1,1,0,1,partial,141318,500,0,,Rice
+Maharashtra::solapur,Maharashtra,27,Solapur,solapur,496,526,17.8255,75.4748,1,1,1,1,complete,297951,1044,62,6.24,Jowar
+Maharashtra::thane,Maharashtra,27,Thane,thane,497,517,19.3178,73.266,1,1,1,1,complete,137176,548,40,2.96,Rice
+Maharashtra::wardha,Maharashtra,27,Wardha,wardha,498,504,20.7846,78.5959,1,1,1,1,complete,178267,664,77,5.28,Cotton
+Maharashtra::washim,Maharashtra,27,Washim,washim,499,502,20.244,77.2135,1,1,1,1,complete,219840,732,52,5.7,Soyabean
+Maharashtra::yavatmal,Maharashtra,27,Yavatmal,yavatmal,500,510,20.0534,78.1328,1,1,1,1,complete,154109,731,96,5.48,Cotton
+Manipur::bishnupur,Manipur,14,Bishnupur,bishnupur,252,275,24.5291,93.7894,0,1,0,1,partial,0,497,0,,Rice
+Manipur::chandel,Manipur,14,Chandel,chandel,253,280,24.1576,94.0159,0,1,0,1,partial,0,497,0,,Rice
+Manipur::churachandpur,Manipur,14,Churachandpur,churachandpur,254,274,24.2928,93.6294,1,1,0,1,partial,3852,499,0,,Rice
+Manipur::imphal east,Manipur,14,Imphal East,imphal east,255,278,24.7961,94.0008,0,1,0,1,partial,0,475,0,,Rice
+Manipur::imphal west,Manipur,14,Imphal West,imphal west,256,277,24.7199,93.8763,0,1,0,1,partial,0,469,0,,Rice
+Manipur::jiribam,Manipur,14,Jiribam,jiribam,,766,24.6655,93.1565,0,0,0,1,minimal,0,0,0,,
+Manipur::kakching,Manipur,14,Kakching,kakching,,768,24.3991,93.917,0,0,0,1,minimal,0,0,0,,
+Manipur::kamjong,Manipur,14,Kamjong,kamjong,,770,24.8265,94.4357,0,0,0,1,minimal,0,0,0,,
+Manipur::kangpokpi,Manipur,14,Kangpokpi,kangpokpi,,767,24.9278,93.975,0,0,0,1,minimal,0,0,0,,
+Manipur::noney,Manipur,14,Noney,noney,,771,24.6418,93.4712,0,0,0,1,minimal,0,0,0,,
+Manipur::pherzawl,Manipur,14,Pherzawl,pherzawl,,772,24.3246,93.2304,0,0,0,1,minimal,0,0,0,,
+Manipur::senapati,Manipur,14,Senapati,senapati,257,272,25.4356,94.1136,0,1,0,1,partial,0,510,0,,Rice
+Manipur::tamenglong,Manipur,14,Tamenglong,tamenglong,258,273,25.0662,93.5331,0,1,0,1,partial,0,447,0,,Rice
+Manipur::tengnoupal,Manipur,14,Tengnoupal,tengnoupal,,769,24.4272,94.1866,0,0,0,1,minimal,0,0,0,,
+Manipur::thoubal,Manipur,14,Thoubal,thoubal,259,276,24.6185,94.0073,0,1,0,1,partial,0,475,0,,Rice
+Manipur::ukhrul,Manipur,14,Ukhrul,ukhrul,260,279,25.2631,94.4353,0,1,0,1,partial,0,479,0,,Rice
+Meghalaya::east garo hills,Meghalaya,17,East Garo Hills,east garo hills,273,294,25.6486,90.62,1,1,1,1,complete,26490,843,13,2.7,Rice
+Meghalaya::east jaintia hills,Meghalaya,17,East Jaintia Hills,east jaintia hills,657,714,25.2306,92.4695,1,1,1,1,complete,33830,567,2,0.56,Rice
+Meghalaya::east khasi hills,Meghalaya,17,East Khasi Hills,east khasi hills,274,298,25.3764,91.7419,1,1,0,1,partial,70646,554,0,,Rice
+Meghalaya::eastern west khasi hills,Meghalaya,17,Eastern West Khasi Hills,eastern west khasi hills,740,,25.5163,91.1728,1,1,0,1,partial,22299,1,0,,Rapeseed & Mustard
+Meghalaya::north garo hills,Meghalaya,17,North Garo Hills,north garo hills,656,712,25.8399,90.7095,1,1,0,1,partial,29967,416,0,,Rice
+Meghalaya::ribhoi,Meghalaya,17,Ribhoi,ribhoi,276,297,25.8806,91.8888,1,1,1,1,complete,43037,564,10,5.85,Rice
+Meghalaya::south garo hills,Meghalaya,17,South Garo Hills,south garo hills,277,295,25.3089,90.6096,1,1,1,1,complete,31134,787,1,3.24,Rice
+Meghalaya::south west garo hills,Meghalaya,17,South West Garo Hills,south west garo hills,663,711,25.4388,89.9682,1,1,0,1,partial,26204,427,0,,Rice
+Meghalaya::south west khasi hills,Meghalaya,17,South West Khasi Hills,south west khasi hills,658,713,25.3225,91.2034,1,1,0,1,partial,15911,258,0,,Rice
+Meghalaya::west garo hills,Meghalaya,17,West Garo Hills,west garo hills,278,293,25.5922,90.2071,1,1,1,1,complete,61484,867,20,2.83,Rice
+Meghalaya::west jaintia hills,Meghalaya,17,West Jaintia Hills,west jaintia hills,275,299,25.4394,92.2715,1,1,0,1,partial,55261,279,0,,Rice
+Meghalaya::west khasi hills,Meghalaya,17,West Khasi Hills,west khasi hills,279,296,25.6012,91.2112,1,1,1,1,complete,27808,610,1,0.71,Rice
+Mizoram::aizawl,Mizoram,15,Aizawl,aizawl,261,261,23.826,92.8805,1,1,0,1,partial,17502,499,0,,Rice
+Mizoram::champhai,Mizoram,15,Champhai,champhai,262,262,23.516,93.235,1,1,0,1,partial,15692,438,0,,Rice
+Mizoram::hnahthial,Mizoram,15,Hnahthial,hnahthial,726,994,22.9508,92.9855,1,1,0,1,partial,13996,75,0,,Rice
+Mizoram::khawzawl,Mizoram,15,Khawzawl,khawzawl,728,996,23.4743,93.2074,1,1,0,1,partial,14702,69,0,,Rice
+Mizoram::kolasib,Mizoram,15,Kolasib,kolasib,263,263,24.2437,92.7056,1,1,0,1,partial,26713,564,0,,Rice
+Mizoram::lawngtlai,Mizoram,15,Lawngtlai,lawngtlai,264,264,22.3888,92.7286,1,1,0,1,partial,15626,397,0,,Rice
+Mizoram::lunglei,Mizoram,15,Lunglei,lunglei,265,265,23.0017,92.6697,1,1,0,1,partial,16077,574,0,,Rice
+Mizoram::mamit,Mizoram,15,Mamit,mamit,266,266,23.8018,92.4666,1,1,0,1,partial,19241,434,0,,Rice
+Mizoram::saiha,Mizoram,15,Saiha,saiha,,267,22.4473,93.0115,0,0,0,1,minimal,0,0,0,,
+Mizoram::saitual,Mizoram,15,Saitual,saitual,727,,23.2891,92.8849,1,1,0,1,partial,15982,74,0,,Rice
+Mizoram::serchhip,Mizoram,15,Serchhip,serchhip,268,268,23.241,92.9589,1,1,0,1,partial,16268,275,0,,Rice
+Mizoram::siaha,Mizoram,15,Siaha,siaha,267,,23.2891,92.8849,1,1,0,1,partial,16125,281,0,,Rice
+Nagaland::chumoukedima,Nagaland,13,Chumoukedima,chumoukedima,758,,26.0588,94.4374,1,1,0,1,partial,60143,90,0,,Rice
+Nagaland::dimapur,Nagaland,13,Dimapur,dimapur,244,265,25.8359,93.8262,1,1,1,1,complete,792,864,16,5.67,Rice
+Nagaland::kiphire,Nagaland,13,Kiphire,kiphire,614,269,25.8147,94.826,1,1,1,1,complete,101447,526,1,0.9,Rice
+Nagaland::kohima,Nagaland,13,Kohima,kohima,245,270,25.7565,94.0999,1,1,1,1,complete,101894,821,3,0.0,Rice
+Nagaland::longleng,Nagaland,13,Longleng,longleng,615,268,26.5773,94.7886,1,1,0,1,partial,59420,473,0,,Rice
+Nagaland::meluri,Nagaland,13,Meluri,meluri,788,,26.0588,94.4374,1,0,0,1,partial,37199,0,0,,
+Nagaland::mokokchung,Nagaland,13,Mokokchung,mokokchung,246,262,26.464,94.5478,1,1,1,1,complete,183407,875,1,0.0,Rice
+Nagaland::mon,Nagaland,13,Mon,mon,247,261,26.693,95.0104,1,1,1,1,complete,155543,899,1,0.0,Rice
+Nagaland::niuland,Nagaland,13,Niuland,niuland,764,,26.0588,94.4374,1,1,0,1,partial,57070,88,0,,Rice
+Nagaland::noklak,Nagaland,13,Noklak,noklak,736,,26.0588,94.4374,1,1,0,1,partial,50286,85,0,,Rice
+Nagaland::peren,Nagaland,13,Peren,peren,613,271,25.4968,93.6338,1,1,1,1,complete,80857,566,1,0.28,Rice
+Nagaland::phek,Nagaland,13,Phek,phek,248,266,25.6251,94.5331,1,1,0,1,partial,119374,875,0,,Rice
+Nagaland::shamator,Nagaland,13,Shamator,shamator,765,,26.0588,94.4374,1,1,0,1,partial,37048,67,0,,Rice
+Nagaland::tseminyu,Nagaland,13,Tseminyu,tseminyu,757,,26.0588,94.4374,1,1,0,1,partial,40850,71,0,,Rice
+Nagaland::tuensang,Nagaland,13,Tuensang,tuensang,249,267,26.1997,94.8581,1,1,1,1,complete,81428,774,2,0.72,Rice
+Nagaland::wokha,Nagaland,13,Wokha,wokha,250,264,26.2067,94.2027,1,1,1,1,complete,142774,904,2,0.0,Rice
+Nagaland::zunheboto,Nagaland,13,Zunheboto,zunheboto,251,263,25.9768,94.4851,1,1,0,1,partial,163198,814,0,,Rice
+Odisha::angul,Odisha,21,Angul,angul,344,384,21.0654,84.9172,1,1,0,1,partial,168588,812,0,,Rice
+Odisha::anugola,Odisha,21,Anugola,anugola,344,,20.5186,84.6118,0,1,0,1,partial,0,242,0,,Rice
+Odisha::balangir,Odisha,21,Balangir,balangir,345,393,20.5643,83.2591,1,1,1,1,complete,326363,1029,96,3.09,Rice
+Odisha::balasore,Odisha,21,Balasore,balasore,346,377,21.5411,86.9508,1,1,1,1,complete,278985,642,57,3.19,Rice
+Odisha::baragada,Odisha,21,Baragada,baragada,347,,20.5186,84.6118,0,1,0,1,partial,0,244,0,,Rice
+Odisha::bargarh,Odisha,21,Bargarh,bargarh,347,370,21.2012,83.3377,1,1,1,1,complete,340448,779,94,2.5,Rice
+Odisha::bhadrak,Odisha,21,Bhadrak,bhadrak,348,378,20.9745,86.6383,1,1,1,1,complete,164561,601,38,2.22,Rice
+Odisha::boudh,Odisha,21,Boudh,boudh,349,391,20.6296,84.125,1,1,0,1,partial,124147,927,0,,Rice
+Odisha::cuttack,Odisha,21,Cuttack,cuttack,350,381,20.4271,85.7398,1,1,1,1,complete,282027,741,106,2.29,Rice
+Odisha::debagada,Odisha,21,Debagada,debagada,351,,20.5186,84.6118,0,1,0,1,partial,0,206,0,,Rice
+Odisha::deogarh,Odisha,21,Deogarh,deogarh,351,373,21.462,84.8081,1,1,1,1,complete,62602,755,12,3.2,Rice
+Odisha::dhenkanal,Odisha,21,Dhenkanal,dhenkanal,352,383,20.8352,85.5651,1,1,1,1,complete,169680,984,46,3.47,Rice
+Odisha::gajapati,Odisha,21,Gajapati,gajapati,353,389,19.2193,84.17,1,1,1,1,complete,53841,864,41,3.33,Rice
+Odisha::ganjam,Odisha,21,Ganjam,ganjam,354,388,19.5954,84.6068,1,1,1,1,complete,517489,1026,104,2.44,Rice
+Odisha::jagatsinghpur,Odisha,21,Jagatsinghpur,jagatsinghpur,355,380,20.2269,86.3764,1,1,1,1,complete,151631,631,32,1.83,Rice
+Odisha::jajpur,Odisha,21,Jajpur,jajpur,356,382,20.8613,86.1624,1,1,1,1,complete,109756,762,65,3.24,Rice
+Odisha::jharsuguda,Odisha,21,Jharsuguda,jharsuguda,357,371,21.7985,83.9086,1,1,1,1,complete,52461,785,22,2.97,Rice
+Odisha::kalahandi,Odisha,21,Kalahandi,kalahandi,358,395,19.8679,83.1395,1,1,1,1,complete,393287,999,50,3.1,Rice
+Odisha::kandhamal,Odisha,21,Kandhamal,kandhamal,359,390,20.0828,84.0425,1,1,1,1,complete,105842,681,30,5.2,Rice
+Odisha::kandhamala,Odisha,21,Kandhamala,kandhamala,359,,20.5186,84.6118,0,1,0,1,partial,0,177,0,,Rice
+Odisha::kataka,Odisha,21,Kataka,kataka,350,,20.5186,84.6118,0,1,0,1,partial,0,176,0,,Rice
+Odisha::kendrapada,Odisha,21,Kendrapada,kendrapada,360,,20.5186,84.6118,0,1,0,1,partial,0,151,0,,Rice
+Odisha::kendrapara,Odisha,21,Kendrapara,kendrapara,360,379,20.5628,86.5888,1,1,1,1,complete,166164,509,44,2.22,Rice
+Odisha::keonjhar,Odisha,21,Kendujhar,keonjhar,361,375,21.4999,85.7371,1,1,1,1,complete,219602,1047,93,3.53,Rice
+Odisha::khurda,Odisha,21,Khordha,khurda,362,386,20.0481,85.4454,1,1,1,1,complete,107311,829,94,3.43,Rice
+Odisha::koraput,Odisha,21,Koraput,koraput,363,398,18.8171,82.7376,1,1,1,1,complete,298155,1007,66,3.96,Rice
+Odisha::malkangiri,Odisha,21,Malkangiri,malkangiri,364,399,18.2592,81.9612,1,1,1,1,complete,159708,778,41,2.51,Rice
+Odisha::mayurbhanj,Odisha,21,Mayurbhanj,mayurbhanj,365,376,21.9306,86.3071,1,1,1,1,complete,271972,1039,99,3.62,Rice
+Odisha::nabarangpur,Odisha,21,Nabarangapur,nabarangpur,366,397,19.6102,82.2922,1,1,1,1,complete,145784,846,32,3.25,Rice
+Odisha::nayagada,Odisha,21,Nayagada,nayagada,367,,20.5186,84.6118,0,1,0,1,partial,0,191,0,,Rice
+Odisha::nayagarh,Odisha,21,Nayagarh,nayagarh,367,385,20.2189,84.9866,1,1,1,1,complete,155030,723,58,2.74,Rice
+Odisha::nuapada,Odisha,21,Nuapada,nuapada,368,394,20.5494,82.5806,1,1,1,1,complete,111866,937,38,3.19,Rice
+Odisha::puri,Odisha,21,Puri,puri,369,387,19.898,85.7525,1,1,1,1,complete,215398,592,104,2.51,Rice
+Odisha::rayagada,Odisha,21,Rayagada,rayagada,370,396,19.3551,83.5251,1,1,1,1,complete,101080,1039,23,2.97,Rice
+Odisha::sambalpur,Odisha,21,Sambalpur,sambalpur,371,372,21.4811,84.3226,1,1,1,1,complete,255200,925,91,2.92,Rice
+Odisha::sonepur,Odisha,21,Sonepur,sonepur,372,,20.5186,84.6118,1,1,0,1,partial,237437,643,0,,Rice
+Odisha::sonapur,Odisha,21,Subarnapur,sonapur,372,392,20.9169,83.8411,0,1,0,1,partial,0,152,0,,Rice
+Odisha::sundaragada,Odisha,21,Sundaragada,sundaragada,373,,20.5186,84.6118,0,1,0,1,partial,0,266,0,,Rice
+Odisha::sundargarh,Odisha,21,Sundargarh,sundargarh,373,374,22.0567,84.5288,1,1,1,1,complete,299650,870,91,3.43,Rice
+Puducherry::karaikal,Puducherry,34,Karaikal,karaikal,598,637,10.9284,79.796,1,1,0,1,partial,18430,347,0,,Rice
+Puducherry::mahe,Puducherry,34,Mahe,mahe,,636,11.7257,75.5468,0,1,0,1,partial,0,2,0,,Urad
+Puducherry::puducherry,Puducherry,34,Puducherry,puducherry,600,635,11.9028,79.7784,1,1,0,1,partial,28002,1054,0,,Rice
+Puducherry::yanam,Puducherry,34,Yanam,yanam,,634,16.7214,82.2251,0,1,0,1,partial,0,52,0,,Rice
+Punjab::amritsar,Punjab,03,Amritsar,amritsar,27,049,31.711,74.9203,1,1,1,1,complete,90450,351,46,14.44,Wheat
+Punjab::barnala,Punjab,03,Barnala,barnala,605,054,30.3978,75.4739,1,1,1,1,complete,78577,208,23,31.42,Rice
+Punjab::bathinda,Punjab,03,Bathinda,bathinda,28,046,30.2136,75.0882,1,1,1,1,complete,226475,330,82,17.66,Wheat
+Punjab::faridkot,Punjab,03,Faridkot,faridkot,29,045,30.5855,74.7845,1,1,1,1,complete,101905,243,39,9.06,Rice
+Punjab::fatehgarh sahib,Punjab,03,Fatehgarh Sahib,fatehgarh sahib,30,040,30.6746,76.3467,1,1,1,1,complete,54743,205,43,22.96,Rice
+Punjab::fazilka,Punjab,03,Fazilka,fazilka,651,701,30.274,74.1803,1,1,1,1,complete,82506,189,60,6.25,Wheat
+Punjab::ferozepur,Punjab,03,Ferozepur,ferozepur,31,043,30.9069,74.7426,1,1,1,1,complete,161108,307,27,12.35,Wheat
+Punjab::gurdaspur,Punjab,03,Gurdaspur,gurdaspur,32,035,31.9377,75.3132,1,1,1,1,complete,18386,286,62,8.62,Wheat
+Punjab::hoshiarpur,Punjab,03,Hoshiarpur,hoshiarpur,33,038,31.5459,75.8884,1,1,1,1,complete,4740,353,84,17.74,Wheat
+Punjab::jalandhar,Punjab,03,Jalandhar,jalandhar,34,037,31.2432,75.5486,1,1,1,1,complete,34177,301,59,24.65,Rice
+Punjab::kapurthala,Punjab,03,Kapurthala,kapurthala,35,036,31.3493,75.4496,1,1,1,1,complete,22254,219,35,18.37,Rice
+Punjab::ludhiana,Punjab,03,Ludhiana,ludhiana,36,041,30.7832,75.8647,1,1,1,1,complete,60173,340,78,19.53,Rice
+Punjab::malerkotla,Punjab,03,Malerkotla,malerkotla,737,,30.8873,75.4903,1,1,0,1,partial,55511,41,0,,Rice
+Punjab::mansa,Punjab,03,Mansa,mansa,37,047,29.9124,75.423,1,1,1,1,complete,56980,327,43,15.7,Wheat
+Punjab::moga,Punjab,03,Moga,moga,38,042,30.7267,75.1717,1,1,1,1,complete,119619,277,35,27.54,Rice
+Punjab::pathankot,Punjab,03,Pathankot,pathankot,662,773,32.2962,75.6215,1,1,1,1,complete,8416,131,29,6.42,Wheat
+Punjab::patiala,Punjab,03,Patiala,patiala,41,048,30.2415,76.3556,1,1,1,1,complete,103250,305,8,35.93,Rice
+Punjab::rupnagar,Punjab,03,Rupnagar,rupnagar,42,051,31.076,76.4645,1,1,0,1,partial,19285,290,0,,Wheat
+Punjab::s a s nagar,Punjab,03,S.A.S. Nagar,s a s nagar,608,052,30.6753,76.7564,1,1,0,1,partial,6282,221,0,,Wheat
+Punjab::sangrur,Punjab,03,Sangrur,sangrur,43,053,30.2088,75.8951,1,1,1,1,complete,257035,388,53,35.13,Wheat
+Punjab::shahid bhagat singh nagar,Punjab,03,Shahid Bhagat Singh Nagar,shahid bhagat singh nagar,40,039,31.1314,76.1081,1,1,0,1,partial,60992,227,0,,Wheat
+Punjab::sri muktsar sahib,Punjab,03,Sri Muktsar Sahib,sri muktsar sahib,39,044,30.2974,74.5572,1,1,0,1,partial,44438,318,0,,Wheat
+Punjab::tarn taran,Punjab,03,Tarn Taran,tarn taran,609,050,31.3324,74.8323,1,1,1,1,complete,92659,218,54,18.78,Wheat
+Rajasthan::ajmer,Rajasthan,08,Ajmer,ajmer,86,119,26.1338,74.615,1,1,1,1,complete,163921,904,278,10.56,Gram
+Rajasthan::alwar,Rajasthan,08,Alwar,alwar,87,104,27.6258,76.6026,1,1,1,1,complete,174209,899,58,35.22,Bajra
+Rajasthan::balotra,Rajasthan,08,Balotra,balotra,775,,26.1965,74.7926,1,1,0,1,partial,22184,15,0,,Bajra
+Rajasthan::banswara,Rajasthan,08,Banswara,banswara,88,125,23.4698,74.3615,1,1,1,1,complete,167807,900,50,4.21,Maize
+Rajasthan::baran,Rajasthan,08,Baran,baran,89,128,24.9886,76.8455,1,1,1,1,complete,115606,873,28,6.41,Soybean
+Rajasthan::barmer,Rajasthan,08,Barmer,barmer,90,115,25.7678,71.558,1,1,1,1,complete,53657,599,90,32.82,Bajra
+Rajasthan::beawar,Rajasthan,08,Beawar,beawar,774,,26.1965,74.7926,1,1,0,1,partial,53793,18,0,,Moong
+Rajasthan::bharatpur,Rajasthan,08,Bharatpur,bharatpur,91,105,27.2157,77.251,1,1,1,1,complete,138862,905,50,13.44,Rapeseed & Mustard
+Rajasthan::bhilwara,Rajasthan,08,Bhilwara,bhilwara,92,122,25.4904,74.8267,1,1,1,1,complete,154439,1002,74,9.98,Maize
+Rajasthan::bikaner,Rajasthan,08,Bikaner,bikaner,93,101,28.1273,73.2965,1,1,1,1,complete,165661,731,82,44.95,Guarseed
+Rajasthan::bundi,Rajasthan,08,Bundi,bundi,94,121,25.4753,75.7647,1,1,1,1,complete,132433,919,255,9.73,Wheat
+Rajasthan::chittorgarh,Rajasthan,08,Chittorgarh,chittorgarh,95,126,24.8264,74.9099,1,1,1,1,complete,157695,991,30,9.01,Maize
+Rajasthan::churu,Rajasthan,08,Churu,churu,96,102,28.2263,74.6193,1,1,1,1,complete,197426,609,222,25.22,Moong
+Rajasthan::dausa,Rajasthan,08,Dausa,dausa,97,109,26.8484,76.5489,1,1,1,1,complete,254318,765,37,27.14,Bajra
+Rajasthan::deeg,Rajasthan,08,Deeg,deeg,767,,26.1965,74.7926,1,1,0,1,partial,99396,15,0,,Rapeseed & Mustard
+Rajasthan::dholpur,Rajasthan,08,Dholpur,dholpur,98,106,26.6784,77.7099,1,1,1,1,complete,115312,838,27,14.38,Bajra
+Rajasthan::didwana kuchaman,Rajasthan,08,Didwana-Kuchaman,didwana kuchaman,768,,26.1965,74.7926,1,1,0,1,partial,44189,16,0,,Moong
+Rajasthan::dungarpur,Rajasthan,08,Dungarpur,dungarpur,99,124,23.7359,73.8732,1,1,1,1,complete,151885,854,32,5.71,Wheat
+Rajasthan::ganganagar,Rajasthan,08,Ganganagar,ganganagar,100,099,29.3867,73.6602,1,1,1,1,complete,281108,856,44,12.79,Rapeseed & Mustard
+Rajasthan::hanumangarh,Rajasthan,08,Hanumangarh,hanumangarh,101,100,29.3042,74.64,1,1,1,1,complete,329784,798,24,16.44,Guarseed
+Rajasthan::jaipur,Rajasthan,08,Jaipur,jaipur,102,110,27.0469,75.7266,1,1,1,1,complete,305918,888,158,35.07,Bajra
+Rajasthan::jaisalmer,Rajasthan,08,Jaisalmer,jaisalmer,103,114,27.0131,71.1928,1,1,1,1,complete,133594,569,249,39.43,Guarseed
+Rajasthan::jalore,Rajasthan,08,Jalore,jalore,104,116,25.0401,72.1037,1,1,1,1,complete,118334,847,40,32.54,Bajra
+Rajasthan::jhalawar,Rajasthan,08,Jhalawar,jhalawar,105,129,24.2625,76.2097,1,1,1,1,complete,119858,910,270,8.79,Soybean
+Rajasthan::jhunjhunu,Rajasthan,08,Jhunjhunu,jhunjhunu,106,103,28.1196,75.5084,1,1,1,1,complete,220974,754,30,62.23,Bajra
+Rajasthan::jodhpur,Rajasthan,08,Jodhpur,jodhpur,107,113,26.6822,72.8103,1,1,1,1,complete,151548,704,104,36.44,Bajra
+Rajasthan::karauli,Rajasthan,08,Karauli,karauli,108,107,26.5331,76.9704,1,1,1,1,complete,142220,871,31,14.04,Bajra
+Rajasthan::khairthal tijara,Rajasthan,08,Khairthal-Tijara,khairthal tijara,770,,26.1965,74.7926,1,1,0,1,partial,60343,14,0,,Bajra
+Rajasthan::kota,Rajasthan,08,Kota,kota,109,127,25.1829,76.1426,1,1,1,1,complete,91852,863,199,9.82,Soybean
+Rajasthan::kotputli behror,Rajasthan,08,Kotputli-Behror,kotputli behror,782,,26.1965,74.7926,1,1,0,1,partial,72360,15,0,,Bajra
+Rajasthan::nagaur,Rajasthan,08,Nagaur,nagaur,110,112,27.0933,74.2744,1,1,1,1,complete,137088,786,53,40.14,Moong
+Rajasthan::pali,Rajasthan,08,Pali,pali,111,118,25.6856,73.4929,1,1,1,1,complete,97648,868,34,9.74,Moong
+Rajasthan::phalodi,Rajasthan,08,Phalodi,phalodi,772,,26.1965,74.7926,1,1,0,1,partial,61481,14,0,,Bajra
+Rajasthan::pratapgarh,Rajasthan,08,Pratapgarh,pratapgarh,629,131,24.0333,74.6552,1,1,1,1,complete,79410,589,16,5.05,Soybean
+Rajasthan::rajsamand,Rajasthan,08,Rajsamand,rajsamand,112,123,25.4017,74.0135,1,1,1,1,complete,209638,910,280,10.37,Maize
+Rajasthan::salumbar,Rajasthan,08,Salumbar,salumbar,777,,26.1965,74.7926,1,1,0,1,partial,89697,21,0,,Wheat
+Rajasthan::sawai madhopur,Rajasthan,08,Sawai Madhopur,sawai madhopur,113,108,26.2004,76.4876,1,1,1,1,complete,142465,904,27,10.13,Rapeseed & Mustard
+Rajasthan::sikar,Rajasthan,08,Sikar,sikar,114,111,27.6448,75.3284,1,1,1,1,complete,197422,790,236,37.13,Bajra
+Rajasthan::sirohi,Rajasthan,08,Sirohi,sirohi,115,117,24.7266,72.7632,1,1,1,1,complete,106902,907,28,11.75,Castorseed
+Rajasthan::tonk,Rajasthan,08,Tonk,tonk,116,120,26.1235,75.7127,1,1,1,1,complete,176932,947,26,7.5,Rapeseed & Mustard
+Rajasthan::udaipur,Rajasthan,08,Udaipur,udaipur,117,130,24.3954,73.6813,1,1,1,1,complete,214466,1003,63,5.94,Maize
+Sikkim::east sikkim,Sikkim,11,East Sikkim,east sikkim,,244,27.264,88.6797,0,0,0,1,minimal,0,0,0,,
+Sikkim::gangtok,Sikkim,11,Gangtok,gangtok,225,,27.4023,88.4429,1,1,0,1,partial,131413,292,0,,Maize
+Sikkim::gyalshing,Sikkim,11,Gyalshing,gyalshing,228,,27.4023,88.4429,1,1,0,1,partial,167750,285,0,,Maize
+Sikkim::mangan,Sikkim,11,Mangan,mangan,226,,27.4023,88.4429,1,1,0,1,partial,77568,278,0,,Maize
+Sikkim::namchi,Sikkim,11,Namchi,namchi,227,,27.4023,88.4429,1,1,0,1,partial,246192,290,0,,Maize
+Sikkim::north sikkim,Sikkim,11,North Sikkim,north sikkim,,241,27.7032,88.5261,0,0,0,1,minimal,0,0,0,,
+Sikkim::pakyong,Sikkim,11,Pakyong,pakyong,741,,27.4023,88.4429,1,1,0,1,partial,137241,28,0,,Maize
+Sikkim::soreng,Sikkim,11,Soreng,soreng,742,,27.4023,88.4429,1,1,0,1,partial,136332,22,0,,Maize
+Sikkim::south sikkim,Sikkim,11,South Sikkim,south sikkim,,243,27.2917,88.3864,0,0,0,1,minimal,0,0,0,,
+Sikkim::west sikkim,Sikkim,11,West Sikkim,west sikkim,,242,27.3504,88.1794,0,0,0,1,minimal,0,0,0,,
+Tamil Nadu::ariyalur,Tamil Nadu,33,Ariyalur,ariyalur,610,616,11.1517,79.2296,1,1,1,1,complete,135796,757,19,31.98,Rice
+Tamil Nadu::chengalpattu,Tamil Nadu,33,Chengalpattu,chengalpattu,730,0,12.6639,79.9919,1,1,0,1,partial,199668,183,0,,Rice
+Tamil Nadu::chennai,Tamil Nadu,33,Chennai,chennai,568,603,13.0049,80.2125,0,1,1,1,partial,0,58,16,3.88,Rice
+Tamil Nadu::coimbatore,Tamil Nadu,33,Coimbatore,coimbatore,569,632,10.7911,76.9844,1,1,1,1,complete,127655,1265,72,13.46,Coconut
+Tamil Nadu::cuddalore,Tamil Nadu,33,Cuddalore,cuddalore,570,617,11.5447,79.459,1,1,1,1,complete,408390,1091,75,30.59,Rice
+Tamil Nadu::dharmapuri,Tamil Nadu,33,Dharmapuri,dharmapuri,571,630,12.0595,78.2076,1,1,1,1,complete,179694,1217,37,9.38,Jowar
+Tamil Nadu::dindigul,Tamil Nadu,33,Dindigul,dindigul,572,612,10.3714,77.8202,1,1,1,1,complete,193896,1398,48,8.46,Jowar
+Tamil Nadu::erode,Tamil Nadu,33,Erode,erode,573,610,11.4551,77.4454,1,1,1,1,complete,155473,1316,111,7.59,Rice
+Tamil Nadu::kallakurichi,Tamil Nadu,33,Kallakurichi,kallakurichi,729,729,11.7843,78.9905,1,1,0,1,partial,249373,215,0,,Rice
+Tamil Nadu::kanchipuram,Tamil Nadu,33,Kancheepuram,kanchipuram,574,604,12.8182,79.829,1,1,1,1,complete,151138,876,67,3.98,Rice
+Tamil Nadu::kanyakumari,Tamil Nadu,33,Kanyakumari,kanyakumari,575,629,8.3007,77.3888,1,1,1,1,complete,59300,501,22,6.99,Rice
+Tamil Nadu::karur,Tamil Nadu,33,Karur,karur,576,613,10.8349,78.103,1,1,1,1,complete,115100,1146,26,11.98,Jowar
+Tamil Nadu::krishnagiri,Tamil Nadu,33,Krishnagiri,krishnagiri,577,631,12.4994,77.9957,1,1,1,1,complete,210809,1040,47,9.71,Ragi
+Tamil Nadu::madurai,Tamil Nadu,33,Madurai,madurai,578,623,9.9498,78.017,1,1,1,1,complete,242168,1215,60,6.48,Rice
+Tamil Nadu::mayiladuthurai,Tamil Nadu,33,Mayiladuthurai,mayiladuthurai,735,,11.1016,78.5494,1,1,0,1,partial,144011,145,0,,Rice
+Tamil Nadu::nagapattinam,Tamil Nadu,33,Nagapattinam,nagapattinam,579,618,10.8351,79.6861,1,1,1,1,complete,141416,627,23,5.81,Rice
+Tamil Nadu::namakkal,Tamil Nadu,33,Namakkal,namakkal,580,609,11.2913,78.0963,1,1,1,1,complete,221363,1253,56,6.84,Jowar
+Tamil Nadu::nilgiris,Tamil Nadu,33,Nilgiris,nilgiris,,611,11.4426,76.6211,0,0,1,1,partial,0,0,11,5.5,
+Tamil Nadu::perambalur,Tamil Nadu,33,Perambalur,perambalur,581,615,11.3079,78.8653,1,1,1,1,complete,101373,1103,21,5.28,Maize
+Tamil Nadu::pudukkottai,Tamil Nadu,33,Pudukkottai,pudukkottai,582,621,10.2756,78.9334,1,1,1,1,complete,286932,1075,40,7.68,Rice
+Tamil Nadu::ramanathapuram,Tamil Nadu,33,Ramanathapuram,ramanathapuram,583,626,9.4792,78.7461,1,1,1,1,complete,266547,780,26,4.91,Rice
+Tamil Nadu::ranipet,Tamil Nadu,33,Ranipet,ranipet,731,0,13.0064,79.4531,1,1,0,1,partial,160566,225,0,,Rice
+Tamil Nadu::salem,Tamil Nadu,33,Salem,salem,584,608,11.6432,78.3155,1,1,1,1,complete,267397,1331,53,7.42,Jowar
+Tamil Nadu::sivaganga,Tamil Nadu,33,Sivaganga,sivaganga,585,622,9.9434,78.5575,1,1,1,1,complete,305147,1077,17,10.17,Rice
+Tamil Nadu::tenkasi,Tamil Nadu,33,Tenkasi,tenkasi,733,0,9.0896,77.455,1,1,0,1,partial,132474,255,0,,Rice
+Tamil Nadu::thanjavur,Tamil Nadu,33,Thanjavur,thanjavur,586,620,10.7052,79.2698,1,1,1,1,complete,388704,951,23,3.84,Rice
+Tamil Nadu::the nilgiris,Tamil Nadu,33,The Nilgiris,the nilgiris,587,,11.1016,78.5494,1,1,0,1,partial,15349,523,0,,Potato
+Tamil Nadu::theni,Tamil Nadu,33,Theni,theni,588,624,9.8696,77.4313,1,1,1,1,complete,83551,1253,38,13.06,Rice
+Tamil Nadu::thiruvallur,Tamil Nadu,33,Thiruvallur,thiruvallur,589,602,13.2087,79.8647,1,1,1,1,complete,294288,950,44,5.34,Rice
+Tamil Nadu::thiruvarur,Tamil Nadu,33,Thiruvarur,thiruvarur,590,619,10.7649,79.5503,1,1,1,1,complete,294176,635,11,5.75,Rice
+Tamil Nadu::tuticorin,Tamil Nadu,33,Thoothukkudi,tuticorin,594,627,8.9423,78.0211,1,1,1,1,complete,283779,1051,38,5.44,Urad
+Tamil Nadu::trichy,Tamil Nadu,33,Tiruchirappalli,trichy,591,614,10.8346,78.5488,1,1,1,1,complete,245278,1214,54,6.23,Rice
+Tamil Nadu::tirunelveli,Tamil Nadu,33,Tirunelveli,tirunelveli,592,628,8.6181,77.5521,1,1,1,1,complete,119107,1199,57,5.81,Rice
+Tamil Nadu::tirupathur,Tamil Nadu,33,Tirupathur,tirupathur,732,0,12.6025,78.6546,1,1,0,1,partial,120548,251,0,,Groundnut
+Tamil Nadu::tiruppur,Tamil Nadu,33,Tiruppur,tiruppur,634,633,10.7936,77.375,1,1,1,1,complete,171884,818,34,7.06,Jowar
+Tamil Nadu::thiruvannamalai,Tamil Nadu,33,Tiruvannamalai,thiruvannamalai,593,606,12.4089,79.1825,1,1,1,1,complete,529854,1204,48,5.85,Rice
+Tamil Nadu::vellore,Tamil Nadu,33,Vellore,vellore,595,605,12.8936,78.9647,1,1,1,1,complete,151705,1173,74,7.75,Rice
+Tamil Nadu::villupuram,Tamil Nadu,33,Viluppuram,villupuram,596,607,12.0736,79.5671,1,1,1,1,complete,398362,1176,50,5.06,Rice
+Tamil Nadu::virudhunagar,Tamil Nadu,33,Virudhunagar,virudhunagar,597,625,9.5013,77.942,1,1,1,1,complete,277862,1222,31,5.67,Rice
+Telangana::adilabad,Telangana,36,Adilabad,adilabad,501,532,19.539,78.5607,1,1,1,1,complete,54955,1371,122,8.43,Cotton
+Telangana::bhadradri kothagudem,Telangana,36,Bhadradri Kothagudem,bhadradri kothagudem,690,753,17.6851,80.763,1,1,0,1,partial,54208,387,0,,Rice
+Telangana::hanumakonda,Telangana,36,Hanumakonda,hanumakonda,686,,17.8147,78.92,1,1,0,1,partial,24395,378,0,,Rice
+Telangana::hyderabad,Telangana,36,Hyderabad,hyderabad,507,536,17.3969,78.4621,0,1,1,1,partial,0,11,22,8.63,
+Telangana::jagitial,Telangana,36,Jagitial,jagitial,681,,17.8147,78.92,1,1,0,1,partial,61265,327,0,,Rice
+Telangana::jagtial,Telangana,36,Jagtial,jagtial,,737,18.8275,78.9056,0,0,0,1,minimal,0,0,0,,
+Telangana::jangaon,Telangana,36,Jangaon,jangaon,,752,17.7211,79.2826,0,0,1,1,partial,0,0,19,11.92,
+Telangana::jangoan,Telangana,36,Jangoan,jangoan,689,,17.8147,78.92,1,1,0,1,partial,56779,464,0,,Rice
+Telangana::jayashankar bhupalapally,Telangana,36,Jayashankar Bhupalapally,jayashankar bhupalapally,687,750,18.4998,79.8798,1,1,0,1,partial,65927,357,0,,Rice
+Telangana::jogulamba gadwal,Telangana,36,Jogulamba Gadwal,jogulamba gadwal,695,744,16.076,77.831,1,1,0,1,partial,72751,476,0,,Rice
+Telangana::kamareddy,Telangana,36,Kamareddy,kamareddy,685,736,18.3103,78.0655,1,1,1,1,complete,36626,442,17,13.08,Rice
+Telangana::karimnagar,Telangana,36,Karimnagar,karimnagar,508,534,18.3747,79.2331,1,1,1,1,complete,46847,1207,95,5.7,Rice
+Telangana::khammam,Telangana,36,Khammam,khammam,509,541,17.1943,80.413,1,1,1,1,complete,91298,1250,113,6.3,Rice
+Telangana::komaram bheem,Telangana,36,Komaram Bheem,komaram bheem,,733,19.3536,79.3744,0,0,0,1,minimal,0,0,0,,
+Telangana::kumuram bheem asifabad,Telangana,36,Kumuram Bheem Asifabad,kumuram bheem asifabad,699,,17.8147,78.92,1,1,0,1,partial,43380,430,0,,Cotton
+Telangana::mahabubabad,Telangana,36,Mahabubabad,mahabubabad,688,751,17.6775,79.9367,1,1,1,1,complete,47841,387,25,6.14,Rice
+Telangana::mahabubnagar,Telangana,36,Mahabubnagar,mahabubnagar,512,538,16.7386,78.0089,1,1,1,1,complete,25658,1401,154,8.71,Rice
+Telangana::mancherial,Telangana,36,Mancherial,mancherial,684,735,19.0169,79.4503,1,1,1,1,complete,32848,375,13,6.25,Rice
+Telangana::medak,Telangana,36,Medak,medak,513,535,17.9494,78.2736,1,1,1,1,complete,17408,1473,114,10.9,Rice
+Telangana::medchal malkajgiri,Telangana,36,Medchal Malkajgiri,medchal malkajgiri,700,742,17.5464,78.5464,1,1,0,1,partial,32832,248,0,,Rice
+Telangana::mulugu,Telangana,36,Mulugu,mulugu,720,780,18.2473,80.2821,1,1,1,1,complete,15878,224,22,7.96,Rice
+Telangana::nagarkurnool,Telangana,36,Nagarkurnool,nagarkurnool,694,746,16.3848,78.6312,1,1,1,1,complete,17900,482,26,10.08,Rice
+Telangana::nalgonda,Telangana,36,Nalgonda,nalgonda,514,539,16.8443,79.1656,1,1,1,1,complete,35688,1152,153,5.71,Rice
+Telangana::narayanpet,Telangana,36,Narayanpet,narayanpet,721,781,16.6529,77.5516,1,1,1,1,complete,90386,339,11,11.78,Rice
+Telangana::nirmal,Telangana,36,Nirmal,nirmal,680,734,19.1182,78.4147,1,1,1,1,complete,21605,412,7,7.8,Rice
+Telangana::nizamabad,Telangana,36,Nizamabad,nizamabad,516,533,18.6956,78.2166,1,1,1,1,complete,25459,1349,85,7.72,Rice
+Telangana::peddapalli,Telangana,36,Peddapalli,peddapalli,682,738,18.6251,79.4758,1,1,0,1,partial,32689,318,0,,Rice
+Telangana::rajanna sircilla,Telangana,36,Rajanna Sircilla,rajanna sircilla,683,739,18.4182,78.7504,1,1,0,1,partial,17816,371,0,,Rice
+Telangana::rangareddy,Telangana,36,Ranga Reddy,rangareddy,518,537,17.1711,78.4119,1,1,1,1,complete,44947,1476,122,9.59,Rice
+Telangana::sangareddy,Telangana,36,Sangareddy,sangareddy,691,740,17.7819,77.8916,1,1,0,1,partial,46179,499,0,,Cotton
+Telangana::siddipet,Telangana,36,Siddipet,siddipet,692,741,18.0204,78.8672,1,1,1,1,complete,51081,496,34,14.55,Rice
+Telangana::suryapet,Telangana,36,Suryapet,suryapet,696,748,17.0897,79.7506,1,1,1,1,complete,57696,365,25,8.82,Rice
+Telangana::vikarabad,Telangana,36,Vikarabad,vikarabad,698,743,17.2005,77.749,1,1,1,1,complete,47720,506,28,13.4,Rice
+Telangana::wanaparthy,Telangana,36,Wanaparthy,wanaparthy,693,745,16.278,78.0378,1,1,1,1,complete,60909,442,9,6.18,Rice
+Telangana::warangal rural,Telangana,36,Warangal Rural,warangal rural,,749,17.9524,79.7171,0,0,1,1,partial,0,0,105,6.3,
+Telangana::warangal urban,Telangana,36,Warangal Urban,warangal urban,522,540,18.0668,79.4773,1,1,1,1,complete,33182,1256,5,6.87,Rice
+Telangana::yadadri bhuvanagiri,Telangana,36,Yadadri Bhuvanagiri,yadadri bhuvanagiri,697,747,17.4313,78.9833,1,1,0,1,partial,113662,402,0,,Rice
+Tripura::dhalai,Tripura,16,Dhalai,dhalai,269,291,23.8395,91.9304,1,1,1,1,complete,101045,746,10,2.94,Rice
+Tripura::gomati,Tripura,16,Gomati,gomati,654,709,23.5187,91.6383,1,1,0,1,partial,127156,495,0,,Rice
+Tripura::khowai,Tripura,16,Khowai,khowai,652,708,23.9161,91.646,1,1,0,1,partial,61541,491,0,,Rice
+Tripura::north tripura,Tripura,16,North Tripura,north tripura,270,292,24.1257,92.1987,1,1,1,1,complete,92024,742,24,2.76,Rice
+Tripura::sepahijala,Tripura,16,Sepahijala,sepahijala,653,,23.7826,91.7234,1,1,0,1,partial,74991,479,0,,Rice
+Tripura::sipahijala,Tripura,16,Sipahijala,sipahijala,,707,23.6024,91.3769,0,0,0,1,minimal,0,0,0,,
+Tripura::south tripura,Tripura,16,South Tripura,south tripura,271,290,23.2033,91.5735,1,1,1,1,complete,53087,745,18,3.64,Rice
+Tripura::unakoti,Tripura,16,Unakoti,unakoti,655,,23.7826,91.7234,1,1,0,1,partial,24647,489,0,,Rice
+Tripura::unokoti,Tripura,16,Unokoti,unokoti,,710,24.1857,92.0323,0,0,0,1,minimal,0,0,0,,
+Tripura::west tripura,Tripura,16,West Tripura,west tripura,272,289,23.8695,91.391,1,1,1,1,complete,86461,721,6,7.21,Rice
+Uttar Pradesh::agra,Uttar Pradesh,09,Agra,agra,118,146,27.03,78.1018,1,1,1,1,complete,287861,904,15,17.05,Wheat
+Uttar Pradesh::aligarh,Uttar Pradesh,09,Aligarh,aligarh,119,143,27.9371,78.0436,1,1,1,1,complete,215980,947,13,7.06,Wheat
+Uttar Pradesh::ambedkar nagar,Uttar Pradesh,09,Ambedkar Nagar,ambedkar nagar,121,178,26.4281,82.7139,1,1,1,1,complete,172515,882,16,4.77,Rice
+Uttar Pradesh::amethi,Uttar Pradesh,09,Amethi,amethi,640,706,26.2895,81.637,1,1,0,1,partial,248711,539,0,,Rice
+Uttar Pradesh::amroha,Uttar Pradesh,09,Amroha,amroha,154,137,28.814,78.3397,1,1,1,1,complete,107960,677,12,13.58,Wheat
+Uttar Pradesh::auraiya,Uttar Pradesh,09,Auraiya,auraiya,122,162,26.6331,79.46,1,1,1,1,complete,134366,894,12,6.25,Wheat
+Uttar Pradesh::ayodhya,Uttar Pradesh,09,Ayodhya,ayodhya,140,177,26.6517,82.0489,1,1,1,1,complete,211082,901,15,4.6,Rice
+Uttar Pradesh::azamgarh,Uttar Pradesh,09,Azamgarh,azamgarh,123,191,26.0796,83.0783,1,1,1,1,complete,421902,1011,23,4.04,Rice
+Uttar Pradesh::baghpat,Uttar Pradesh,09,Baghpat,baghpat,124,139,29.0593,77.3013,1,1,1,1,complete,108102,713,2,25.83,Sugarcane
+Uttar Pradesh::bahraich,Uttar Pradesh,09,Bahraich,bahraich,125,180,27.7247,81.4947,1,1,1,1,complete,268792,989,18,4.45,Wheat
+Uttar Pradesh::ballia,Uttar Pradesh,09,Ballia,ballia,126,193,25.856,84.0967,1,1,1,1,complete,326206,897,22,3.52,Wheat
+Uttar Pradesh::balrampur,Uttar Pradesh,09,Balrampur,balrampur,127,182,27.4508,82.4047,1,1,1,1,complete,171369,797,19,3.41,Rice
+Uttar Pradesh::banda,Uttar Pradesh,09,Banda,banda,128,170,25.4098,80.4968,1,1,1,1,complete,153428,883,21,7.26,Wheat
+Uttar Pradesh::bara banki,Uttar Pradesh,09,Bara Banki,bara banki,129,,27.0296,80.4715,1,1,0,1,partial,287974,985,0,,Rice
+Uttar Pradesh::barabanki,Uttar Pradesh,09,Barabanki,barabanki,,176,26.9532,81.3334,0,0,1,1,partial,0,0,31,4.77,
+Uttar Pradesh::bareilly,Uttar Pradesh,09,Bareilly,bareilly,130,150,28.4738,79.4352,1,1,1,1,complete,287685,931,19,5.65,Rice
+Uttar Pradesh::basti,Uttar Pradesh,09,Basti,basti,131,185,26.8233,82.6137,1,1,1,1,complete,267602,857,10,3.07,Rice
+Uttar Pradesh::bhadohi,Uttar Pradesh,09,Bhadohi,bhadohi,179,198,25.336,82.4552,1,1,1,1,complete,108000,756,5,7.04,Wheat
+Uttar Pradesh::bijnor,Uttar Pradesh,09,Bijnor,bijnor,132,134,29.3775,78.4171,1,1,1,1,complete,210488,786,13,8.11,Sugarcane
+Uttar Pradesh::budaun,Uttar Pradesh,09,Budaun,budaun,133,149,28.0855,79.0544,1,1,1,1,complete,288054,1007,17,10.83,Wheat
+Uttar Pradesh::bulandshahar,Uttar Pradesh,09,Bulandshahr,bulandshahar,134,142,28.3549,78.0355,1,1,0,1,partial,307205,970,0,,Wheat
+Uttar Pradesh::chandauli,Uttar Pradesh,09,Chandauli,chandauli,135,196,25.1825,83.2306,1,1,1,1,complete,172790,836,10,4.95,Rice
+Uttar Pradesh::chitrakoot,Uttar Pradesh,09,Chitrakoot,chitrakoot,136,171,25.2051,81.1135,1,1,1,1,complete,89931,796,12,10.36,Wheat
+Uttar Pradesh::deoria,Uttar Pradesh,09,Deoria,deoria,137,190,26.3778,83.8466,1,1,1,1,complete,307031,892,10,3.0,Rice
+Uttar Pradesh::etah,Uttar Pradesh,09,Etah,etah,138,201,27.5124,78.7149,1,1,1,1,complete,153593,969,19,7.61,Wheat
+Uttar Pradesh::etawah,Uttar Pradesh,09,Etawah,etawah,139,161,26.741,79.0639,1,1,1,1,complete,153454,879,10,10.64,Wheat
+Uttar Pradesh::farrukhabad,Uttar Pradesh,09,Farrukhabad,farrukhabad,141,159,27.4335,79.4343,1,1,1,1,complete,126067,989,8,12.35,Wheat
+Uttar Pradesh::fatehpur,Uttar Pradesh,09,Fatehpur,fatehpur,142,172,25.8405,80.8163,1,1,1,1,complete,251999,996,16,10.41,Wheat
+Uttar Pradesh::firozabad,Uttar Pradesh,09,Firozabad,firozabad,143,147,27.1869,78.5561,1,1,1,1,complete,172649,952,16,9.58,Wheat
+Uttar Pradesh::gautam budh nagar,Uttar Pradesh,09,Gautam Buddha Nagar,gautam budh nagar,144,141,28.3786,77.5365,1,1,0,1,partial,52748,647,0,,Wheat
+Uttar Pradesh::ghaziabad,Uttar Pradesh,09,Ghaziabad,ghaziabad,145,140,28.7621,77.43,1,1,1,1,complete,71992,678,7,12.89,Wheat
+Uttar Pradesh::ghazipur,Uttar Pradesh,09,Ghazipur,ghazipur,146,195,25.5807,83.4942,1,1,1,1,complete,307126,936,28,5.47,Rice
+Uttar Pradesh::gonda,Uttar Pradesh,09,Gonda,gonda,147,183,27.0753,82.0728,1,1,1,1,complete,307205,927,13,3.5,Rice
+Uttar Pradesh::gorakhpur,Uttar Pradesh,09,Gorakhpur,gorakhpur,148,188,26.6541,83.3527,1,1,1,1,complete,383869,941,7,4.06,Rice
+Uttar Pradesh::hamirpur,Uttar Pradesh,09,Hamirpur,hamirpur,149,168,25.8053,79.879,1,1,1,1,complete,125975,876,17,11.35,Wheat
+Uttar Pradesh::hapur,Uttar Pradesh,09,Hapur,hapur,661,705,28.6924,77.8803,1,1,0,1,partial,71928,374,0,,Sugarcane
+Uttar Pradesh::hardoi,Uttar Pradesh,09,Hardoi,hardoi,150,155,27.3115,80.1702,1,1,1,1,complete,364791,1040,34,4.68,Wheat
+Uttar Pradesh::hathras,Uttar Pradesh,09,Hathras,hathras,163,144,27.5999,78.2081,1,1,1,1,complete,134326,912,13,9.92,Wheat
+Uttar Pradesh::jalaun,Uttar Pradesh,09,Jalaun,jalaun,151,165,26.0912,79.4334,1,1,1,1,complete,172758,853,30,10.05,Wheat
+Uttar Pradesh::jaunpur,Uttar Pradesh,09,Jaunpur,jaunpur,152,194,25.7233,82.6142,1,1,1,1,complete,402924,954,36,5.52,Wheat
+Uttar Pradesh::jhansi,Uttar Pradesh,09,Jhansi,jhansi,153,166,25.4333,78.8724,1,1,1,1,complete,143961,929,23,7.23,Wheat
+Uttar Pradesh::kannauj,Uttar Pradesh,09,Kannauj,kannauj,155,160,27.0001,79.6373,1,1,1,1,complete,153589,942,9,11.87,Maize
+Uttar Pradesh::kanpur dehat,Uttar Pradesh,09,Kanpur Dehat,kanpur dehat,156,163,26.4462,79.8502,1,1,1,1,complete,191981,865,9,9.31,Wheat
+Uttar Pradesh::kanpur,Uttar Pradesh,09,Kanpur Nagar,kanpur,157,164,26.4715,80.1384,1,1,1,1,complete,191935,1036,20,11.56,Wheat
+Uttar Pradesh::kasganj,Uttar Pradesh,09,Kasganj,kasganj,633,202,27.7415,78.8669,1,1,0,1,partial,125765,592,0,,Wheat
+Uttar Pradesh::kaushambi,Uttar Pradesh,09,Kaushambi,kaushambi,158,174,25.5303,81.4016,1,1,1,1,complete,153606,974,13,13.07,Wheat
+Uttar Pradesh::kushinagar,Uttar Pradesh,09,Kushinagar,kushinagar,160,189,26.8554,83.9182,1,1,1,1,complete,268667,962,9,2.07,Rice
+Uttar Pradesh::lakhimpur kheri,Uttar Pradesh,09,Lakhimpur Kheri,lakhimpur kheri,159,153,28.0853,80.6007,1,1,1,1,complete,287986,1031,15,3.81,Sugarcane
+Uttar Pradesh::lalitpur,Uttar Pradesh,09,Lalitpur,lalitpur,161,167,24.707,78.578,1,1,1,1,complete,107997,856,17,5.04,Urad
+Uttar Pradesh::lucknow,Uttar Pradesh,09,Lucknow,lucknow,162,157,26.8551,80.8633,1,1,1,1,complete,153608,934,42,14.76,Wheat
+Uttar Pradesh::maharajganj,Uttar Pradesh,09,Maharajganj,maharajganj,,187,27.1889,83.5254,0,0,1,1,partial,0,0,8,2.3,
+Uttar Pradesh::mahoba,Uttar Pradesh,09,Mahoba,mahoba,165,169,25.3522,79.7127,1,1,1,1,complete,71998,789,12,5.87,Gram
+Uttar Pradesh::mahrajganj,Uttar Pradesh,09,Mahrajganj,mahrajganj,164,,27.0296,80.4715,1,1,0,1,partial,230329,879,0,,Rice
+Uttar Pradesh::mainpuri,Uttar Pradesh,09,Mainpuri,mainpuri,166,148,27.1923,79.0631,1,1,1,1,complete,172681,954,21,5.85,Wheat
+Uttar Pradesh::mathura,Uttar Pradesh,09,Mathura,mathura,167,145,27.6023,77.6397,1,1,1,1,complete,191908,802,7,7.25,Wheat
+Uttar Pradesh::mau,Uttar Pradesh,09,Mau,mau,168,192,26.075,83.6083,1,1,1,1,complete,172666,859,12,4.0,Wheat
+Uttar Pradesh::meerut,Uttar Pradesh,09,Meerut,meerut,169,138,29.0413,77.7941,1,1,1,1,complete,230468,828,11,12.75,Sugarcane
+Uttar Pradesh::mirzapur,Uttar Pradesh,09,Mirzapur,mirzapur,170,199,24.9742,82.6043,1,1,1,1,complete,230249,882,16,7.17,Wheat
+Uttar Pradesh::moradabad,Uttar Pradesh,09,Moradabad,moradabad,171,135,28.8627,78.7871,1,1,1,1,complete,153507,888,20,11.41,Rice
+Uttar Pradesh::muzaffarnagar,Uttar Pradesh,09,Muzaffarnagar,muzaffarnagar,172,133,29.4118,77.7147,1,1,1,1,complete,173143,848,21,10.51,Sugarcane
+Uttar Pradesh::pilibhit,Uttar Pradesh,09,Pilibhit,pilibhit,173,151,28.5191,79.995,1,1,1,1,complete,126006,871,11,3.4,Rice
+Uttar Pradesh::pratapgarh,Uttar Pradesh,09,Pratapgarh,pratapgarh,174,173,25.8689,81.8814,1,1,1,1,complete,326324,918,37,5.83,Wheat
+Uttar Pradesh::prayagraj,Uttar Pradesh,09,Prayagraj,prayagraj,120,175,25.3123,81.9542,1,1,1,1,complete,441541,911,25,5.19,Wheat
+Uttar Pradesh::raebareli,Uttar Pradesh,09,Rae Bareli,raebareli,175,158,26.2066,81.1463,1,1,0,1,partial,345538,1004,0,,Wheat
+Uttar Pradesh::rampur,Uttar Pradesh,09,Rampur,rampur,176,136,28.7885,79.1,1,1,1,1,complete,108062,865,7,5.62,Rice
+Uttar Pradesh::saharanpur,Uttar Pradesh,09,Saharanpur,saharanpur,177,132,29.9773,77.5343,1,1,1,1,complete,211125,787,20,9.05,Sugarcane
+Uttar Pradesh::sambhal,Uttar Pradesh,09,Sambhal,sambhal,659,754,28.4572,78.566,1,1,0,1,partial,154626,444,0,,Wheat
+Uttar Pradesh::sant kabir nagar,Uttar Pradesh,09,Sant Kabir Nagar,sant kabir nagar,178,186,26.7446,83.0165,1,1,1,1,complete,172793,840,3,2.95,Rice
+Uttar Pradesh::shahjahanpur,Uttar Pradesh,09,Shahjahanpur,shahjahanpur,180,152,27.9471,79.8572,1,1,0,1,partial,287940,1027,0,,Rice
+Uttar Pradesh::shamli,Uttar Pradesh,09,Shamli,shamli,660,704,29.5043,77.2661,1,1,0,1,partial,89984,358,0,,Sugarcane
+Uttar Pradesh::shrawasti,Uttar Pradesh,09,Shrawasti,shrawasti,181,181,27.7028,81.936,1,1,1,1,complete,89997,823,15,3.29,Rice
+Uttar Pradesh::siddharthnagar,Uttar Pradesh,09,Siddharthnagar,siddharthnagar,182,184,27.2333,82.8469,1,1,1,1,complete,268794,748,13,2.79,Rice
+Uttar Pradesh::sitapur,Uttar Pradesh,09,Sitapur,sitapur,183,154,27.4641,80.8802,1,1,1,1,complete,363572,1040,30,5.28,Rice
+Uttar Pradesh::sonbhadra,Uttar Pradesh,09,Sonbhadra,sonbhadra,184,200,24.4953,83.049,1,1,1,1,complete,192779,886,21,5.94,Wheat
+Uttar Pradesh::sultanpur,Uttar Pradesh,09,Sultanpur,sultanpur,185,179,26.2267,82.272,1,1,1,1,complete,267000,984,47,5.52,Wheat
+Uttar Pradesh::unnao,Uttar Pradesh,09,Unnao,unnao,186,156,26.6292,80.5366,1,1,1,1,complete,307198,1002,32,5.49,Wheat
+Uttar Pradesh::varanasi,Uttar Pradesh,09,Varanasi,varanasi,187,197,25.3935,82.9356,1,1,1,1,complete,153571,902,15,7.88,Wheat
+Uttarakhand::almora,Uttarakhand,05,Almora,almora,45,064,29.6969,79.5571,1,1,0,1,partial,131858,702,0,,Ragi
+Uttarakhand::bageshwar,Uttarakhand,05,Bageshwar,bageshwar,46,063,29.9731,79.8266,1,1,0,1,partial,96914,633,0,,Wheat
+Uttarakhand::chamoli,Uttarakhand,05,Chamoli,chamoli,47,057,30.4839,79.5718,1,1,0,1,partial,97457,701,0,,Wheat
+Uttarakhand::champawat,Uttarakhand,05,Champawat,champawat,48,065,29.2254,80.0424,1,1,1,1,complete,63367,811,4,13.2,Wheat
+Uttarakhand::dehradun,Uttarakhand,05,Dehradun,dehradun,49,060,30.4728,77.9688,1,1,1,1,complete,204775,925,53,20.42,Wheat
+Uttarakhand::haridwar,Uttarakhand,05,Haridwar,haridwar,50,068,29.8733,78.0445,1,1,1,1,complete,179158,778,43,10.07,Sugarcane
+Uttarakhand::nainital,Uttarakhand,05,Nainital,nainital,51,066,29.3442,79.4669,1,1,1,1,complete,114165,912,21,39.43,Wheat
+Uttarakhand::pauri garhwal,Uttarakhand,05,Pauri Garhwal,pauri garhwal,52,061,29.9174,78.7471,1,1,0,1,partial,169370,750,0,,Ragi
+Uttarakhand::pithoragarh,Uttarakhand,05,Pithoragarh,pithoragarh,53,062,30.1088,80.2951,1,1,0,1,partial,121861,756,0,,Rice
+Uttarakhand::rudraprayag,Uttarakhand,05,Rudraprayag,rudraprayag,54,058,30.5193,79.0864,1,1,0,1,partial,64386,601,0,,Wheat
+Uttarakhand::tehri garhwal,Uttarakhand,05,Tehri Garhwal,tehri garhwal,55,059,30.4674,78.5378,1,1,0,1,partial,123838,727,0,,Wheat
+Uttarakhand::udam singh nagar,Uttarakhand,05,Udham Singh Nagar,udam singh nagar,56,067,29.0432,79.4471,1,1,1,1,complete,245060,846,48,4.52,Rice
+Uttarakhand::uttarkashi,Uttarakhand,05,Uttarkashi,uttarkashi,57,056,31.0024,78.6711,1,1,0,1,partial,155621,710,0,,Rice
+West Bengal::alipurduar,West Bengal,19,Alipurduar,alipurduar,664,774,26.6351,89.469,1,1,0,1,partial,187730,435,0,,Rice
+West Bengal::bankura,West Bengal,19,Bankura,bankura,305,339,23.0963,87.1493,1,1,1,1,complete,519684,1180,142,3.76,Rice
+West Bengal::birbhum,West Bengal,19,Birbhum,birbhum,307,334,23.9953,87.649,1,1,1,1,complete,495480,1060,167,7.93,Rice
+West Bengal::koch bihar,West Bengal,19,Cooch Behar,koch bihar,308,329,26.3244,89.3814,1,1,1,1,complete,341202,1182,36,2.45,Rice
+West Bengal::dakshin dinajpur,West Bengal,19,Dakshin Dinajpur,dakshin dinajpur,310,331,25.3545,88.541,1,1,0,1,partial,185094,728,0,,Rice
+West Bengal::darjeeling,West Bengal,19,Darjeeling,darjeeling,309,327,26.8433,88.2654,1,1,1,1,complete,199211,1091,38,3.19,Rice
+West Bengal::hooghly,West Bengal,19,Hooghly,hooghly,312,338,22.9034,88.0064,1,1,1,1,complete,599687,848,65,10.49,Rice
+West Bengal::howrah,West Bengal,19,Howrah,howrah,313,341,22.4942,88.1047,1,1,1,1,complete,374205,693,42,5.32,Rice
+West Bengal::jalpaiguri,West Bengal,19,Jalpaiguri,jalpaiguri,314,328,26.7086,88.7709,1,1,1,1,complete,223425,1233,55,3.59,Rice
+West Bengal::jhargram,West Bengal,19,Jhargram,jhargram,703,776,22.3744,86.92,1,1,1,1,complete,219221,308,15,5.85,Rice
+West Bengal::kalimpong,West Bengal,19,Kalimpong,kalimpong,702,775,27.0257,88.6321,1,1,0,1,partial,75995,153,0,,Maize
+West Bengal::kolkata,West Bengal,19,Kolkata,kolkata,,342,22.5658,88.3351,0,0,0,1,minimal,0,0,0,,
+West Bengal::malda,West Bengal,19,Malda,malda,316,332,25.1443,88.0386,1,1,1,1,complete,373123,1017,95,4.53,Rice
+West Bengal::murshidabad,West Bengal,19,Murshidabad,murshidabad,319,333,24.2401,88.1474,1,1,1,1,complete,717463,1151,173,9.13,Rice
+West Bengal::nadia,West Bengal,19,Nadia,nadia,320,336,23.4955,88.5152,1,1,1,1,complete,518406,1074,114,4.11,Rice
+West Bengal::north twenty four parganas,West Bengal,19,North 24 Parganas,north twenty four parganas,303,337,22.7043,88.6985,1,1,1,1,complete,542971,901,126,4.8,Rice
+West Bengal::paschim bardhaman,West Bengal,19,Paschim Bardhaman,paschim bardhaman,704,777,23.6639,87.1418,1,1,1,1,complete,191454,259,48,2.92,Rice
+West Bengal::paschim medinipur,West Bengal,19,Paschim Medinipur,paschim medinipur,318,344,22.4227,87.4426,1,1,0,1,partial,559349,1171,0,,Rice
+West Bengal::purba bardhaman,West Bengal,19,Purba Bardhaman,purba bardhaman,306,335,23.4002,87.9322,1,1,1,1,complete,572331,1106,125,10.04,Rice
+West Bengal::purba medinipur,West Bengal,19,Purba Medinipur,purba medinipur,317,345,22.0789,87.7722,1,1,0,1,partial,512587,639,0,,Rice
+West Bengal::purulia,West Bengal,19,Purulia,purulia,321,340,23.2785,86.3996,1,1,1,1,complete,417521,1292,99,3.23,Rice
+West Bengal::south twenty four parganas,West Bengal,19,South 24 Parganas,south twenty four parganas,304,343,22.0137,88.5562,1,1,1,1,complete,610903,793,116,8.05,Rice
+West Bengal::uttar dinajpur,West Bengal,19,Uttar Dinajpur,uttar dinajpur,311,330,25.8963,88.1413,1,1,1,1,complete,266332,1112,2,2.32,Rice

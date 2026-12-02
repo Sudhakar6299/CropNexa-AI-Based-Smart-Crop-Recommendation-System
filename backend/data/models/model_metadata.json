@@ -1,0 +1,99 @@
+{
+  "feature_names": [
+    "nitrogen",
+    "phosphorus",
+    "potassium",
+    "ph",
+    "organic_carbon",
+    "temperature",
+    "humidity",
+    "rainfall"
+  ],
+  "feature_labels": {
+    "nitrogen": "Nitrogen (kg/ha)",
+    "phosphorus": "Phosphorus (kg/ha)",
+    "potassium": "Potassium (kg/ha)",
+    "ph": "Soil pH",
+    "organic_carbon": "Organic Carbon (%)",
+    "temperature": "Temperature (\u00b0C)",
+    "humidity": "Relative Humidity (%)",
+    "rainfall": "Seasonal Rainfall (mm)"
+  },
+  "classes": [
+    "Arhar/Tur (Pigeonpea)",
+    "Bajra (Pearl Millet)",
+    "Banana",
+    "Chickpea (Gram)",
+    "Cotton",
+    "Groundnut",
+    "Jowar (Sorghum)",
+    "Jute",
+    "Maize",
+    "Moong (Green Gram)",
+    "Potato",
+    "Ragi (Finger Millet)",
+    "Rapeseed & Mustard",
+    "Rice",
+    "Soybean",
+    "Sugarcane",
+    "Urad (Black Gram)",
+    "Wheat"
+  ],
+  "n_samples": 6480,
+  "n_crops": 18,
+  "validation_scheme": "5-Fold StratifiedKFold (Out-of-Fold, leakage-safe)",
+  "models": {
+    "random_forest": {
+      "available": true,
+      "cv_macro_f1": 0.6416,
+      "cv_balanced_accuracy": 0.6438,
+      "top3_hit_rate": 0.8995,
+      "n_samples": 6480,
+      "n_crops": 18,
+      "validation_scheme": "5-Fold StratifiedKFold"
+    },
+    "xgboost": {
+      "available": true,
+      "cv_macro_f1": 0.6301,
+      "cv_balanced_accuracy": 0.6304,
+      "top3_hit_rate": 0.8912,
+      "n_samples": 6480,
+      "n_crops": 18,
+      "validation_scheme": "5-Fold StratifiedKFold"
+    }
+  },
+  "feature_bounds": {
+    "nitrogen": {
+      "min": 10.0,
+      "max": 262.75
+    },
+    "phosphorus": {
+      "min": 5.0,
+      "max": 120.06
+    },
+    "potassium": {
+      "min": 10.0,
+      "max": 216.34
+    },
+    "ph": {
+      "min": 4.4,
+      "max": 9.0
+    },
+    "organic_carbon": {
+      "min": 0.15,
+      "max": 1.305
+    },
+    "temperature": {
+      "min": 8.0,
+      "max": 42.0
+    },
+    "humidity": {
+      "min": 20.0,
+      "max": 98.0
+    },
+    "rainfall": {
+      "min": 120.0,
+      "max": 3177.3
+    }
+  }
+}

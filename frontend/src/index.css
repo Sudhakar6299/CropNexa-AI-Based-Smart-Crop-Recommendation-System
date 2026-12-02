@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #237A4B;
+  --color-forest: #164B35;
+  --color-leaf: #68A96B;
+  --color-bg: #F5F8F2;
+  --color-card: #FFFFFF;
+  --color-text: #243329;
+  --color-muted: #68766B;
+  --color-water: #3186C8;
+  --color-rain: #55A9D6;
+  --color-soil: #A8794F;
+  --color-amber: #E6A23C;
+  --color-red: #D9534F;
+  --color-border: #E4EAE2;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+.agri-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E4EAE2;
+  border-radius: 0.875rem;
+  box-shadow: 0 1px 3px 0 rgba(22, 75, 53, 0.05), 0 1px 2px -1px rgba(22, 75, 53, 0.04);
+}
+
+.agri-card-hover {
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.agri-card-hover:hover {
+  border-color: #CBD9C8;
+  box-shadow: 0 8px 20px -6px rgba(22, 75, 53, 0.1);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F8F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD6C9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9CB09A;
+}

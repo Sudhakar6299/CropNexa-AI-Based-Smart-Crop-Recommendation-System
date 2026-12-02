@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Python caches & tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend build output
+frontend/dist/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & temp files
+*.log
+*.part
+
+# Duplicate raw downloads (preserved in original_datasets/)
+backend/data/raw/
+
+# Exceeds GitHub 100 MB limit (159.01 MB; rebuild via backend/scripts/build_integrated_db.py)
+backend/data/processed/agri_india.db

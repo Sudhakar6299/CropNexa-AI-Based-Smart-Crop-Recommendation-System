@@ -1,0 +1,295 @@
+district_key,state_name,lgd_state_code,district_name,norm_dist,lgd_district_code,map_dt_code,latitude,longitude,has_shc,has_crop,has_groundwater,has_weather_coords,completeness_status,shc_total_samples,crop_record_count,gw_station_count,gw_mean_depth_m,top_crop,missing_sources
+Andaman and Nicobar Islands::nicobars,Andaman and Nicobar Islands,35,Nicobars,nicobars,603,638,7.6486,93.5143,1,1,0,1,partial,9588,259,0,,Coconut,missing_cgwb_groundwater
+Andaman and Nicobar Islands::north and middle andaman,Andaman and Nicobar Islands,35,North and Middle Andaman,north and middle andaman,632,639,12.7405,92.8696,1,1,0,1,partial,78550,342,0,,Rice,missing_cgwb_groundwater
+Andaman and Nicobar Islands::south andaman,Andaman and Nicobar Islands,35,South Andaman,south andaman,,640,11.5077,92.6271,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Andaman and Nicobar Islands::south andamans,Andaman and Nicobar Islands,35,South Andamans,south andamans,602,,10.6323,93.0037,1,1,0,1,partial,39095,314,0,,Coconut,missing_cgwb_groundwater
+Andhra Pradesh::alluri sitharama raju,Andhra Pradesh,28,Alluri Sitharama Raju,alluri sitharama raju,745,,16.1565,80.5,1,1,0,1,partial,195641,103,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::anakapalli,Andhra Pradesh,28,Anakapalli,anakapalli,744,,16.1565,80.5,1,1,0,1,partial,339955,91,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::annamayya,Andhra Pradesh,28,Annamayya,annamayya,753,,16.1565,80.5,1,1,0,1,partial,318345,131,0,,Groundnut,missing_cgwb_groundwater
+Andhra Pradesh::bapatla,Andhra Pradesh,28,Bapatla,bapatla,750,,16.1565,80.5,1,1,0,1,partial,328654,119,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::dr b r ambedkar konaseema,Andhra Pradesh,28,Dr. B.R. Ambedkar Konaseema,dr b r ambedkar konaseema,747,,16.1565,80.5,1,1,0,1,partial,346061,39,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::eluru,Andhra Pradesh,28,Eluru,eluru,748,,16.1565,80.5,1,1,0,1,partial,392861,95,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::kakinada,Andhra Pradesh,28,Kakinada,kakinada,746,,16.1565,80.5,1,1,0,1,partial,335970,75,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::nandyal,Andhra Pradesh,28,Nandyal,nandyal,755,,16.1565,80.5,1,1,0,1,partial,331895,134,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::ntr,Andhra Pradesh,28,Ntr,ntr,749,,16.1565,80.5,1,1,0,1,partial,262573,89,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::palnadu,Andhra Pradesh,28,Palnadu,palnadu,751,,16.1565,80.5,1,1,0,1,partial,345446,116,0,,Cotton,missing_cgwb_groundwater
+Andhra Pradesh::parvathipuram manyam,Andhra Pradesh,28,Parvathipuram Manyam,parvathipuram manyam,743,,16.1565,80.5,1,1,0,1,partial,283400,96,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::s p s nellore,Andhra Pradesh,28,S.P.S. Nellore,s p s nellore,,550,14.302,79.7345,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Andhra Pradesh::sri sathya sai,Andhra Pradesh,28,Sri Sathya Sai,sri sathya sai,754,,16.1565,80.5,1,1,0,1,partial,313444,138,0,,Groundnut,missing_cgwb_groundwater
+Andhra Pradesh::tirupati,Andhra Pradesh,28,Tirupati,tirupati,752,,16.1565,80.5,1,1,0,1,partial,331788,100,0,,Rice,missing_cgwb_groundwater
+Andhra Pradesh::y s r kadapa,Andhra Pradesh,28,Y.S.R. Kadapa,y s r kadapa,504,551,14.4943,78.782,1,1,0,1,partial,351498,1822,0,,Gram,missing_cgwb_groundwater
+Arunachal Pradesh::anjaw,Arunachal Pradesh,12,Anjaw,anjaw,628,260,28.0801,96.8034,1,1,0,1,partial,23091,318,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::dibang valley,Arunachal Pradesh,12,Dibang Valley,dibang valley,230,,27.8521,94.5676,1,1,0,1,partial,26768,381,0,,Maize,missing_cgwb_groundwater
+Arunachal Pradesh::east kameng,Arunachal Pradesh,12,East Kameng,east kameng,231,247,27.5699,92.8934,1,1,0,1,partial,54632,371,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::kamle,Arunachal Pradesh,12,Kamle,kamle,718,778,27.6885,94.1198,1,1,0,1,partial,30210,167,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::kra daadi,Arunachal Pradesh,12,Kra Daadi,kra daadi,677,763,27.9379,93.673,1,1,0,1,partial,42859,202,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::kurung kumey,Arunachal Pradesh,12,Kurung Kumey,kurung kumey,233,256,27.9762,93.1973,1,1,0,1,partial,44120,300,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::lepa rada,Arunachal Pradesh,12,Lepa Rada,lepa rada,,784,27.9389,94.7239,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Arunachal Pradesh::leparada,Arunachal Pradesh,12,Leparada,leparada,724,,27.8521,94.5676,1,1,0,1,partial,30694,157,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::longding,Arunachal Pradesh,12,Longding,longding,666,761,26.9102,95.3206,1,1,0,1,partial,44868,212,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::lower dibang valley,Arunachal Pradesh,12,Lower Dibang Valley,lower dibang valley,235,258,28.2932,95.8301,1,1,0,1,partial,77073,413,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::lower siang,Arunachal Pradesh,12,Lower Siang,lower siang,719,779,27.8158,94.6721,1,1,0,1,partial,30511,191,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::lower subansiri,Arunachal Pradesh,12,Lower Subansiri,lower subansiri,236,255,27.5743,93.7813,1,1,0,1,partial,42939,417,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::namsai,Arunachal Pradesh,12,Namsai,namsai,678,762,27.6626,96.053,1,1,0,1,partial,66400,269,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::pakke kessang,Arunachal Pradesh,12,Pakke Kessang,pakke kessang,723,783,27.1269,93.0383,1,1,0,1,partial,42842,132,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::papum pare,Arunachal Pradesh,12,Papum Pare,papum pare,237,248,27.3313,93.5958,1,1,0,1,partial,85296,457,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::shi yomi,Arunachal Pradesh,12,Shi Yomi,shi yomi,725,785,28.6625,94.2765,1,1,0,1,partial,30830,112,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::siang,Arunachal Pradesh,12,Siang,siang,679,764,28.4181,94.8054,1,1,0,1,partial,42607,271,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::tawang,Arunachal Pradesh,12,Tawang,tawang,238,245,27.6914,92.0479,1,1,0,1,partial,28156,278,0,,Wheat,missing_cgwb_groundwater
+Arunachal Pradesh::upper dibang valley,Arunachal Pradesh,12,Upper Dibang Valley,upper dibang valley,,257,28.8496,95.9396,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Arunachal Pradesh::upper siang,Arunachal Pradesh,12,Upper Siang,upper siang,240,252,28.779,94.9309,1,1,0,1,partial,30862,364,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::upper subansiri,Arunachal Pradesh,12,Upper Subansiri,upper subansiri,241,249,28.2594,93.9469,1,1,0,1,partial,61044,410,0,,Rice,missing_cgwb_groundwater
+Arunachal Pradesh::west kameng,Arunachal Pradesh,12,West Kameng,west kameng,242,246,27.2745,92.4164,1,1,0,1,partial,72936,302,0,,Maize,missing_cgwb_groundwater
+Arunachal Pradesh::west siang,Arunachal Pradesh,12,West Siang,west siang,243,250,28.1538,94.6543,1,1,0,1,partial,43296,455,0,,Rice,missing_cgwb_groundwater
+Assam::bajali,Assam,18,Bajali,bajali,739,,26.3464,92.5948,1,0,0,1,partial,119808,0,0,,,missing_crop_apy; missing_cgwb_groundwater
+Assam::baksa,Assam,18,Baksa,baksa,616,324,26.636,91.3695,1,1,0,1,partial,169692,801,0,,Rice,missing_cgwb_groundwater
+Assam::biswanath,Assam,18,Biswanath,biswanath,705,756,26.8282,93.4467,1,1,0,1,partial,482676,185,0,,Rice,missing_cgwb_groundwater
+Assam::charaideo,Assam,18,Charaideo,charaideo,708,755,27.0617,95.0727,1,1,0,1,partial,63840,147,0,,Rice,missing_cgwb_groundwater
+Assam::chirang,Assam,18,Chirang,chirang,612,320,26.6357,90.6292,1,1,0,1,partial,178128,786,0,,Rice,missing_cgwb_groundwater
+Assam::dima hasao,Assam,18,Dima Hasao,dima hasao,299,315,25.3501,92.9761,1,1,0,1,partial,60432,988,0,,Rice,missing_cgwb_groundwater
+Assam::hojai,Assam,18,Hojai,hojai,709,757,25.9578,92.9705,1,1,0,1,partial,358740,164,0,,Rice,missing_cgwb_groundwater
+Assam::kamrup metro,Assam,18,Kamrup Metro,kamrup metro,618,,26.3464,92.5948,1,1,0,1,partial,65160,742,0,,Rice,missing_cgwb_groundwater
+Assam::kamrup metropolitan,Assam,18,Kamrup Metropolitan,kamrup metropolitan,,322,26.1387,91.8948,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Assam::karimganj,Assam,18,Karimganj,karimganj,,317,24.583,92.374,0,0,1,1,partial,0,0,10,1.26,,missing_shc; missing_crop_apy
+Assam::majuli,Assam,18,Majuli,majuli,706,760,27.0189,94.3138,0,1,0,1,partial,0,195,0,,Rice,missing_shc; missing_cgwb_groundwater
+Assam::sivasagar,Assam,18,Sivasagar,sivasagar,300,311,26.9595,94.6894,1,1,0,1,partial,412055,951,0,,Rice,missing_cgwb_groundwater
+Assam::south salmara mancachar,Assam,18,South Salmara Mancachar,south salmara mancachar,707,,26.3464,92.5948,1,1,0,1,partial,44232,168,0,,Rice,missing_cgwb_groundwater
+Assam::south salmara mankachar,Assam,18,South Salmara Mankachar,south salmara mankachar,,758,25.7641,89.9739,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Assam::sribhumi,Assam,18,Sribhumi,sribhumi,293,,26.3464,92.5948,1,1,0,1,partial,415548,921,0,,Rice,missing_cgwb_groundwater
+Assam::tamulpur,Assam,18,Tamulpur,tamulpur,756,,26.3464,92.5948,1,0,0,1,partial,24096,0,0,,,missing_crop_apy; missing_cgwb_groundwater
+Assam::udalguri,Assam,18,Udalguri,udalguri,617,326,26.73,92.04,1,1,0,1,partial,545723,749,0,,Rice,missing_cgwb_groundwater
+Assam::west karbi anglong,Assam,18,West Karbi Anglong,west karbi anglong,710,759,25.8568,92.5647,1,1,0,1,partial,118740,190,0,,Rice,missing_cgwb_groundwater
+Bihar::arwal,Bihar,10,Arwal,arwal,611,240,25.1673,84.6831,1,1,0,1,partial,83345,666,0,,Rice,missing_cgwb_groundwater
+Bihar::east champaran,Bihar,10,East Champaran,east champaran,,204,26.6151,84.9571,0,0,1,1,partial,0,0,35,2.99,,missing_shc; missing_crop_apy
+Bihar::purbi champaran,Bihar,10,Purbi Champaran,purbi champaran,213,,25.6492,85.6967,1,1,0,1,partial,461527,940,0,,Rice,missing_cgwb_groundwater
+Chandigarh::chandigarh,Chandigarh,04,Chandigarh,chandigarh,44,055,30.7207,76.7967,0,1,0,1,partial,0,139,0,,Wheat,missing_shc; missing_cgwb_groundwater
+Chhattisgarh::baloda bazar,Chhattisgarh,22,Baloda Bazar,baloda bazar,,721,21.6128,82.3465,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Chhattisgarh::balodabazar bhatapara,Chhattisgarh,22,Balodabazar-Bhatapara,balodabazar bhatapara,644,,21.2373,82.0036,1,1,0,1,partial,131974,616,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::balrampur,Chhattisgarh,22,Balrampur,balrampur,,716,23.5827,83.4239,0,0,1,1,partial,0,0,28,5.31,,missing_shc; missing_crop_apy
+Chhattisgarh::balrampur ramanujganj,Chhattisgarh,22,Balrampur-Ramanujganj,balrampur ramanujganj,649,,21.2373,82.0036,1,1,0,1,partial,152917,687,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::gariaband,Chhattisgarh,22,Gariaband,gariaband,,720,20.3625,82.2626,0,0,1,1,partial,0,0,19,5.1,,missing_shc; missing_crop_apy
+Chhattisgarh::gariyaband,Chhattisgarh,22,Gariyaband,gariyaband,645,,21.2373,82.0036,1,1,0,1,partial,95288,627,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::gaurela pendra marwahi,Chhattisgarh,22,Gaurela-Pendra-Marwahi,gaurela pendra marwahi,734,,21.2373,82.0036,1,1,0,1,partial,63386,242,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::kabeerdham,Chhattisgarh,22,Kabeerdham,kabeerdham,382,407,22.1069,81.2035,1,1,0,1,partial,106836,923,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::khairagarh chhuikhadan gandai,Chhattisgarh,22,Khairagarh-Chhuikhadan-Gandai,khairagarh chhuikhadan gandai,759,,21.2373,82.0036,1,1,0,1,partial,71885,94,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::manendragarh chirmiri bharatpur,Chhattisgarh,22,Manendragarh-Chirmiri-Bharatpur(M C B),manendragarh chirmiri bharatpur,760,,21.2373,82.0036,1,1,0,1,partial,60620,91,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::mohla manpur ambagarh chouki,Chhattisgarh,22,Mohla-Manpur-Ambagarh Chouki,mohla manpur ambagarh chouki,761,,21.2373,82.0036,1,1,0,1,partial,71924,90,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::narayanpur,Chhattisgarh,22,Narayanpur,narayanpur,637,415,19.5725,81.0918,1,1,0,1,partial,59556,594,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::sakti,Chhattisgarh,22,Sakti,sakti,762,,21.2373,82.0036,1,1,0,1,partial,94908,88,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::sarangarh bilaigarh,Chhattisgarh,22,Sarangarh-Bilaigarh,sarangarh bilaigarh,763,,21.2373,82.0036,1,1,0,1,partial,83871,80,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::sukma,Chhattisgarh,22,Sukma,sukma,642,723,18.2952,81.3805,1,1,0,1,partial,77787,499,0,,Rice,missing_cgwb_groundwater
+Chhattisgarh::surajpur,Chhattisgarh,22,Surajpur,surajpur,648,715,23.3693,82.83,1,1,0,1,partial,153640,633,0,,Rice,missing_cgwb_groundwater
+Dadra and Nagar Haveli and Daman and Diu::dadra and nagar haveli,Dadra and Nagar Haveli and Daman and Diu,38,Dadra and Nagar Haveli,dadra and nagar haveli,465,496,20.1977,73.0731,0,1,0,1,partial,0,429,0,,Rice,missing_shc; missing_cgwb_groundwater
+Dadra and Nagar Haveli and Daman and Diu::daman,Dadra and Nagar Haveli and Daman and Diu,38,Daman,daman,463,495,20.4227,72.8531,0,1,0,1,partial,0,10,0,,Rice,missing_shc; missing_cgwb_groundwater
+Dadra and Nagar Haveli and Daman and Diu::diu,Dadra and Nagar Haveli and Daman and Diu,38,Diu,diu,464,494,20.7331,70.9639,0,1,0,1,partial,0,10,0,,Bajra,missing_shc; missing_cgwb_groundwater
+Delhi::delhi,Delhi,07,Delhi,delhi,,,28.6466,77.1322,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Gujarat::aravalli,Gujarat,24,Aravalli,aravalli,,725,23.4521,73.3109,0,0,1,1,partial,0,0,35,14.59,,missing_shc; missing_crop_apy
+Gujarat::arvalli,Gujarat,24,Arvalli,arvalli,672,,22.3868,72.2495,1,1,0,1,partial,372060,421,0,,Groundnut,missing_cgwb_groundwater
+Gujarat::botad,Gujarat,24,Botad,botad,676,726,22.0784,71.6943,1,1,0,1,partial,104460,357,0,,Cotton,missing_cgwb_groundwater
+Gujarat::chhota udaipur,Gujarat,24,Chhota Udaipur,chhota udaipur,,731,22.2472,73.8892,0,0,1,1,partial,0,0,17,9.84,,missing_shc; missing_crop_apy
+Gujarat::chhotaudepur,Gujarat,24,Chhotaudepur,chhotaudepur,668,,22.3868,72.2495,1,1,0,1,partial,479592,390,0,,Cotton,missing_cgwb_groundwater
+Gujarat::dang,Gujarat,24,Dang,dang,,489,20.8479,73.7442,0,0,1,1,partial,0,0,28,3.92,,missing_shc; missing_crop_apy
+Gujarat::dangs,Gujarat,24,Dangs,dangs,444,,22.3868,72.2495,1,1,0,1,partial,166104,493,0,,Rice,missing_cgwb_groundwater
+Gujarat::gir somnath,Gujarat,24,Gir Somnath,gir somnath,675,729,20.9576,70.8436,1,1,0,1,partial,189584,323,0,,Groundnut,missing_cgwb_groundwater
+Gujarat::mahisagar,Gujarat,24,Mahisagar,mahisagar,669,730,23.1885,73.6417,1,1,0,1,partial,327533,441,0,,Maize,missing_cgwb_groundwater
+Gujarat::morbi,Gujarat,24,Morbi,morbi,673,727,22.8133,70.8992,1,1,0,1,partial,186996,363,0,,Groundnut,missing_cgwb_groundwater
+Gujarat::panchmahal,Gujarat,24,Panchmahal,panchmahal,454,484,22.7385,73.631,1,1,0,1,partial,321789,1076,0,,Maize,missing_cgwb_groundwater
+Gujarat::tapi,Gujarat,24,Tapi,tapi,641,493,21.1691,73.7361,1,1,0,1,partial,221515,577,0,,Rice,missing_cgwb_groundwater
+Gujarat::vav tharad,Gujarat,24,Vav-Tharad,vav tharad,,746,24.2708,71.7084,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Himachal Pradesh::bilaspur,Himachal Pradesh,02,Bilaspur,bilaspur,15,030,31.3761,76.6455,1,1,0,1,partial,65273,575,0,,Maize,missing_cgwb_groundwater
+Himachal Pradesh::chamba,Himachal Pradesh,02,Chamba,chamba,16,023,32.7032,76.3638,1,1,0,1,partial,35418,602,0,,Maize,missing_cgwb_groundwater
+Himachal Pradesh::kinnaur,Himachal Pradesh,02,Kinnaur,kinnaur,19,034,31.5373,78.4521,1,1,0,1,partial,16806,275,0,,Peas & Beans (Pulses),missing_cgwb_groundwater
+Himachal Pradesh::lahaul and spiti,Himachal Pradesh,02,Lahaul and Spiti,lahaul and spiti,21,025,32.5666,77.5314,1,1,0,1,partial,18464,202,0,,Potato,missing_cgwb_groundwater
+Himachal Pradesh::shimla,Himachal Pradesh,02,Shimla,shimla,23,033,31.2329,77.6852,1,1,0,1,partial,85457,726,0,,Wheat,missing_cgwb_groundwater
+Jammu and Kashmir::budgam,Jammu and Kashmir,01,Budgam,budgam,2,002,33.8891,74.6295,1,1,0,1,partial,109860,360,0,,Rice,missing_cgwb_groundwater
+Jammu and Kashmir::doda,Jammu and Kashmir,01,Doda,doda,4,016,33.0864,75.7174,1,1,0,1,partial,60504,364,0,,Maize,missing_cgwb_groundwater
+Jammu and Kashmir::ganderbal,Jammu and Kashmir,01,Ganderbal,ganderbal,626,011,34.2769,75.0871,1,1,0,1,partial,58104,129,0,,Rice,missing_cgwb_groundwater
+Jammu and Kashmir::kishtwar,Jammu and Kashmir,01,Kishtwar,kishtwar,620,018,33.5269,76.0166,1,1,0,1,partial,22848,241,0,,Maize,missing_cgwb_groundwater
+Jammu and Kashmir::kulgam,Jammu and Kashmir,01,Kulgam,kulgam,622,015,33.6227,74.8242,1,1,0,1,partial,105603,211,0,,Rice,missing_cgwb_groundwater
+Jammu and Kashmir::mirpur,Jammu and Kashmir,01,Mirpur,mirpur,,991,33.2277,74.0037,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Jammu and Kashmir::muzaffarabad,Jammu and Kashmir,01,Muzaffarabad,muzaffarabad,,992,34.5658,73.9745,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Jammu and Kashmir::poonch,Jammu and Kashmir,01,Poonch,poonch,10,,33.6108,74.8558,1,1,0,1,partial,44781,217,0,,Wheat,missing_cgwb_groundwater
+Jammu and Kashmir::punch,Jammu and Kashmir,01,Punch,punch,,005,33.7634,74.0391,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Jammu and Kashmir::ramban,Jammu and Kashmir,01,Ramban,ramban,621,017,33.3021,75.1902,1,1,0,1,partial,30166,94,0,,Maize,missing_cgwb_groundwater
+Jammu and Kashmir::samba,Jammu and Kashmir,01,Samba,samba,624,022,32.5788,75.0842,1,1,0,1,partial,28550,252,0,,Wheat,missing_cgwb_groundwater
+Jammu and Kashmir::shopian,Jammu and Kashmir,01,Shopian,shopian,625,,33.6108,74.8558,1,1,0,1,partial,88456,97,0,,Maize,missing_cgwb_groundwater
+Jammu and Kashmir::shopiyan,Jammu and Kashmir,01,Shopiyan,shopiyan,,013,33.7471,74.8508,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Jharkhand::east singhbhum,Jharkhand,20,East Singhbhum,east singhbhum,,357,22.5901,86.4573,0,0,1,1,partial,0,0,17,5.08,,missing_shc; missing_crop_apy
+Jharkhand::east singhbum,Jharkhand,20,East Singhbum,east singhbum,327,,23.7742,85.7632,1,1,0,1,partial,267737,475,0,,Rice,missing_cgwb_groundwater
+Jharkhand::jamtara,Jharkhand,20,Jamtara,jamtara,333,363,23.9918,86.9239,1,1,0,1,partial,113514,361,0,,Rice,missing_cgwb_groundwater
+Jharkhand::khunti,Jharkhand,20,Khunti,khunti,606,365,22.9394,85.2436,1,1,0,1,partial,74578,364,0,,Rice,missing_cgwb_groundwater
+Jharkhand::koderma,Jharkhand,20,Koderma,koderma,334,348,24.5311,85.63,1,1,0,1,partial,43747,477,0,,Rice,missing_cgwb_groundwater
+Jharkhand::latehar,Jharkhand,20,Latehar,latehar,335,359,23.6699,84.4711,1,1,0,1,partial,163689,412,0,,Rice,missing_cgwb_groundwater
+Jharkhand::palamu,Jharkhand,20,Palamu,palamu,338,358,24.223,84.2283,1,1,0,1,partial,144278,540,0,,Maize,missing_cgwb_groundwater
+Jharkhand::ramgarh,Jharkhand,20,Ramgarh,ramgarh,607,361,23.64,85.5617,1,1,0,1,partial,29346,341,0,,Rice,missing_cgwb_groundwater
+Jharkhand::sahibganj,Jharkhand,20,Sahibganj,sahibganj,,352,25.0409,87.6854,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Jharkhand::saraikela kharsawan,Jharkhand,20,Saraikela-Kharsawan,saraikela kharsawan,341,369,22.8159,85.8996,1,1,0,1,partial,235147,417,0,,Rice,missing_cgwb_groundwater
+Jharkhand::simdega,Jharkhand,20,Simdega,simdega,342,367,22.6107,84.5735,1,1,0,1,partial,163502,435,0,,Rice,missing_cgwb_groundwater
+Karnataka::belgaum,Karnataka,29,Belagavi,belgaum,527,555,16.1615,74.853,1,1,0,1,partial,310907,1927,0,,Sugarcane,missing_cgwb_groundwater
+Karnataka::bengaluru south,Karnataka,29,Bengaluru South,bengaluru south,631,,14.4028,76.3131,1,1,0,1,partial,212566,956,0,,Ragi,missing_cgwb_groundwater
+Karnataka::chikballapur,Karnataka,29,Chikkaballapura,chikballapur,630,582,13.5803,77.8652,1,1,0,1,partial,288318,1110,0,,Maize,missing_cgwb_groundwater
+Karnataka::dakshin kannad,Karnataka,29,Dakshina Kannada,dakshin kannad,534,575,12.8653,75.284,1,1,0,1,partial,146479,655,0,,Arecanut,missing_cgwb_groundwater
+Karnataka::dharwad,Karnataka,29,Dharwad,dharwad,536,562,15.4093,75.1704,1,1,0,1,partial,223799,1741,0,,Gram,missing_cgwb_groundwater
+Karnataka::ramanagara,Karnataka,29,Ramanagara,ramanagara,,584,12.7087,77.3254,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Karnataka::vijayanagara,Karnataka,29,Vijayanagara,vijayanagara,738,,14.4028,76.3131,1,1,0,1,partial,210922,161,0,,Maize,missing_cgwb_groundwater
+Karnataka::yadgiri,Karnataka,29,Yadgir,yadgiri,635,580,16.5974,76.9222,1,1,0,1,partial,300499,921,0,,Cotton(Lint),missing_cgwb_groundwater
+Ladakh::kargil,Ladakh,37,Kargil,kargil,6,004,33.8316,76.5022,1,1,0,1,partial,9795,139,0,,Barley,missing_cgwb_groundwater
+Ladakh::leh ladakh,Ladakh,37,Leh,leh ladakh,9,003,34.8345,76.7253,1,1,0,1,partial,2903,254,0,,Barley,missing_cgwb_groundwater
+Lakshadweep::lakshadweep,Lakshadweep,31,Lakshadweep,lakshadweep,,587,8.2714,73.0418,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Madhya Pradesh::hoshangabad,Madhya Pradesh,23,Hoshangabad,hoshangabad,,449,22.5982,78.0458,0,0,1,1,partial,0,0,20,6.23,,missing_shc; missing_crop_apy
+Madhya Pradesh::maihar,Madhya Pradesh,23,Maihar,maihar,784,,23.6353,78.1546,1,1,0,1,partial,138517,23,0,,Rice,missing_cgwb_groundwater
+Madhya Pradesh::mauganj,Madhya Pradesh,23,Mauganj,mauganj,766,,23.6353,78.1546,1,1,0,1,partial,185124,23,0,,Rice,missing_cgwb_groundwater
+Madhya Pradesh::narmadapuram,Madhya Pradesh,23,Narmadapuram,narmadapuram,409,,23.6353,78.1546,1,1,0,1,partial,288488,936,0,,Wheat,missing_cgwb_groundwater
+Madhya Pradesh::niwari,Madhya Pradesh,23,Niwari,niwari,722,782,25.273,78.7637,1,1,0,1,partial,42503,118,0,,Wheat,missing_cgwb_groundwater
+Madhya Pradesh::pandhurna,Madhya Pradesh,23,Pandhurna,pandhurna,785,,23.6353,78.1546,1,1,0,1,partial,118005,24,0,,Cotton,missing_cgwb_groundwater
+Maharashtra::ahilyanagar,Maharashtra,27,Ahilyanagar,ahilyanagar,466,,19.4572,76.0161,1,1,0,1,partial,343330,1111,0,,Jowar,missing_cgwb_groundwater
+Maharashtra::ahmednagar,Maharashtra,27,Ahmednagar,ahmednagar,,522,19.1674,74.7178,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Maharashtra::akola,Maharashtra,27,Akola,akola,467,501,20.7314,77.0762,1,1,0,1,partial,217869,712,0,,Soybean,missing_cgwb_groundwater
+Maharashtra::aurangabad,Maharashtra,27,Aurangabad,aurangabad,,515,20.1089,75.3762,0,0,1,1,partial,0,0,50,7.46,,missing_shc; missing_crop_apy
+Maharashtra::buldhana,Maharashtra,27,Buldhana,buldhana,472,500,20.5385,76.4327,1,1,0,1,partial,334146,947,0,,Soyabean,missing_cgwb_groundwater
+Maharashtra::chhatrapati sambhajinagar,Maharashtra,27,Chhatrapati Sambhajinagar,chhatrapati sambhajinagar,469,,19.4572,76.0161,1,1,0,1,partial,252281,973,0,,Cotton,missing_cgwb_groundwater
+Maharashtra::dharashiv,Maharashtra,27,Dharashiv,dharashiv,488,,19.4572,76.0161,1,1,0,1,partial,247455,1039,0,,Soybean,missing_cgwb_groundwater
+Maharashtra::mumbai,Maharashtra,27,Mumbai,mumbai,483,519,19.0499,72.8672,0,1,1,1,partial,0,3,18,3.38,Linseed,missing_shc
+Maharashtra::osmanabad,Maharashtra,27,Osmanabad,osmanabad,,525,18.116,76.0966,0,0,1,1,partial,0,0,46,6.05,,missing_shc; missing_crop_apy
+Maharashtra::sindhudurg,Maharashtra,27,Sindhudurg,sindhudurg,495,529,16.1242,73.8258,1,1,0,1,partial,141318,500,0,,Rice,missing_cgwb_groundwater
+Manipur::bishnupur,Manipur,14,Bishnupur,bishnupur,252,275,24.5291,93.7894,0,1,0,1,partial,0,497,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::chandel,Manipur,14,Chandel,chandel,253,280,24.1576,94.0159,0,1,0,1,partial,0,497,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::churachandpur,Manipur,14,Churachandpur,churachandpur,254,274,24.2928,93.6294,1,1,0,1,partial,3852,499,0,,Rice,missing_cgwb_groundwater
+Manipur::imphal east,Manipur,14,Imphal East,imphal east,255,278,24.7961,94.0008,0,1,0,1,partial,0,475,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::imphal west,Manipur,14,Imphal West,imphal west,256,277,24.7199,93.8763,0,1,0,1,partial,0,469,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::jiribam,Manipur,14,Jiribam,jiribam,,766,24.6655,93.1565,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::kakching,Manipur,14,Kakching,kakching,,768,24.3991,93.917,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::kamjong,Manipur,14,Kamjong,kamjong,,770,24.8265,94.4357,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::kangpokpi,Manipur,14,Kangpokpi,kangpokpi,,767,24.9278,93.975,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::noney,Manipur,14,Noney,noney,,771,24.6418,93.4712,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::pherzawl,Manipur,14,Pherzawl,pherzawl,,772,24.3246,93.2304,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::senapati,Manipur,14,Senapati,senapati,257,272,25.4356,94.1136,0,1,0,1,partial,0,510,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::tamenglong,Manipur,14,Tamenglong,tamenglong,258,273,25.0662,93.5331,0,1,0,1,partial,0,447,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::tengnoupal,Manipur,14,Tengnoupal,tengnoupal,,769,24.4272,94.1866,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Manipur::thoubal,Manipur,14,Thoubal,thoubal,259,276,24.6185,94.0073,0,1,0,1,partial,0,475,0,,Rice,missing_shc; missing_cgwb_groundwater
+Manipur::ukhrul,Manipur,14,Ukhrul,ukhrul,260,279,25.2631,94.4353,0,1,0,1,partial,0,479,0,,Rice,missing_shc; missing_cgwb_groundwater
+Meghalaya::east khasi hills,Meghalaya,17,East Khasi Hills,east khasi hills,274,298,25.3764,91.7419,1,1,0,1,partial,70646,554,0,,Rice,missing_cgwb_groundwater
+Meghalaya::eastern west khasi hills,Meghalaya,17,Eastern West Khasi Hills,eastern west khasi hills,740,,25.5163,91.1728,1,1,0,1,partial,22299,1,0,,Rapeseed & Mustard,missing_cgwb_groundwater
+Meghalaya::north garo hills,Meghalaya,17,North Garo Hills,north garo hills,656,712,25.8399,90.7095,1,1,0,1,partial,29967,416,0,,Rice,missing_cgwb_groundwater
+Meghalaya::south west garo hills,Meghalaya,17,South West Garo Hills,south west garo hills,663,711,25.4388,89.9682,1,1,0,1,partial,26204,427,0,,Rice,missing_cgwb_groundwater
+Meghalaya::south west khasi hills,Meghalaya,17,South West Khasi Hills,south west khasi hills,658,713,25.3225,91.2034,1,1,0,1,partial,15911,258,0,,Rice,missing_cgwb_groundwater
+Meghalaya::west jaintia hills,Meghalaya,17,West Jaintia Hills,west jaintia hills,275,299,25.4394,92.2715,1,1,0,1,partial,55261,279,0,,Rice,missing_cgwb_groundwater
+Mizoram::aizawl,Mizoram,15,Aizawl,aizawl,261,261,23.826,92.8805,1,1,0,1,partial,17502,499,0,,Rice,missing_cgwb_groundwater
+Mizoram::champhai,Mizoram,15,Champhai,champhai,262,262,23.516,93.235,1,1,0,1,partial,15692,438,0,,Rice,missing_cgwb_groundwater
+Mizoram::hnahthial,Mizoram,15,Hnahthial,hnahthial,726,994,22.9508,92.9855,1,1,0,1,partial,13996,75,0,,Rice,missing_cgwb_groundwater
+Mizoram::khawzawl,Mizoram,15,Khawzawl,khawzawl,728,996,23.4743,93.2074,1,1,0,1,partial,14702,69,0,,Rice,missing_cgwb_groundwater
+Mizoram::kolasib,Mizoram,15,Kolasib,kolasib,263,263,24.2437,92.7056,1,1,0,1,partial,26713,564,0,,Rice,missing_cgwb_groundwater
+Mizoram::lawngtlai,Mizoram,15,Lawngtlai,lawngtlai,264,264,22.3888,92.7286,1,1,0,1,partial,15626,397,0,,Rice,missing_cgwb_groundwater
+Mizoram::lunglei,Mizoram,15,Lunglei,lunglei,265,265,23.0017,92.6697,1,1,0,1,partial,16077,574,0,,Rice,missing_cgwb_groundwater
+Mizoram::mamit,Mizoram,15,Mamit,mamit,266,266,23.8018,92.4666,1,1,0,1,partial,19241,434,0,,Rice,missing_cgwb_groundwater
+Mizoram::saiha,Mizoram,15,Saiha,saiha,,267,22.4473,93.0115,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Mizoram::saitual,Mizoram,15,Saitual,saitual,727,,23.2891,92.8849,1,1,0,1,partial,15982,74,0,,Rice,missing_cgwb_groundwater
+Mizoram::serchhip,Mizoram,15,Serchhip,serchhip,268,268,23.241,92.9589,1,1,0,1,partial,16268,275,0,,Rice,missing_cgwb_groundwater
+Mizoram::siaha,Mizoram,15,Siaha,siaha,267,,23.2891,92.8849,1,1,0,1,partial,16125,281,0,,Rice,missing_cgwb_groundwater
+Nagaland::chumoukedima,Nagaland,13,Chumoukedima,chumoukedima,758,,26.0588,94.4374,1,1,0,1,partial,60143,90,0,,Rice,missing_cgwb_groundwater
+Nagaland::longleng,Nagaland,13,Longleng,longleng,615,268,26.5773,94.7886,1,1,0,1,partial,59420,473,0,,Rice,missing_cgwb_groundwater
+Nagaland::meluri,Nagaland,13,Meluri,meluri,788,,26.0588,94.4374,1,0,0,1,partial,37199,0,0,,,missing_crop_apy; missing_cgwb_groundwater
+Nagaland::niuland,Nagaland,13,Niuland,niuland,764,,26.0588,94.4374,1,1,0,1,partial,57070,88,0,,Rice,missing_cgwb_groundwater
+Nagaland::noklak,Nagaland,13,Noklak,noklak,736,,26.0588,94.4374,1,1,0,1,partial,50286,85,0,,Rice,missing_cgwb_groundwater
+Nagaland::phek,Nagaland,13,Phek,phek,248,266,25.6251,94.5331,1,1,0,1,partial,119374,875,0,,Rice,missing_cgwb_groundwater
+Nagaland::shamator,Nagaland,13,Shamator,shamator,765,,26.0588,94.4374,1,1,0,1,partial,37048,67,0,,Rice,missing_cgwb_groundwater
+Nagaland::tseminyu,Nagaland,13,Tseminyu,tseminyu,757,,26.0588,94.4374,1,1,0,1,partial,40850,71,0,,Rice,missing_cgwb_groundwater
+Nagaland::zunheboto,Nagaland,13,Zunheboto,zunheboto,251,263,25.9768,94.4851,1,1,0,1,partial,163198,814,0,,Rice,missing_cgwb_groundwater
+Odisha::angul,Odisha,21,Angul,angul,344,384,21.0654,84.9172,1,1,0,1,partial,168588,812,0,,Rice,missing_cgwb_groundwater
+Odisha::anugola,Odisha,21,Anugola,anugola,344,,20.5186,84.6118,0,1,0,1,partial,0,242,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::baragada,Odisha,21,Baragada,baragada,347,,20.5186,84.6118,0,1,0,1,partial,0,244,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::boudh,Odisha,21,Boudh,boudh,349,391,20.6296,84.125,1,1,0,1,partial,124147,927,0,,Rice,missing_cgwb_groundwater
+Odisha::debagada,Odisha,21,Debagada,debagada,351,,20.5186,84.6118,0,1,0,1,partial,0,206,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::kandhamala,Odisha,21,Kandhamala,kandhamala,359,,20.5186,84.6118,0,1,0,1,partial,0,177,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::kataka,Odisha,21,Kataka,kataka,350,,20.5186,84.6118,0,1,0,1,partial,0,176,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::kendrapada,Odisha,21,Kendrapada,kendrapada,360,,20.5186,84.6118,0,1,0,1,partial,0,151,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::nayagada,Odisha,21,Nayagada,nayagada,367,,20.5186,84.6118,0,1,0,1,partial,0,191,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::sonepur,Odisha,21,Sonepur,sonepur,372,,20.5186,84.6118,1,1,0,1,partial,237437,643,0,,Rice,missing_cgwb_groundwater
+Odisha::sonapur,Odisha,21,Subarnapur,sonapur,372,392,20.9169,83.8411,0,1,0,1,partial,0,152,0,,Rice,missing_shc; missing_cgwb_groundwater
+Odisha::sundaragada,Odisha,21,Sundaragada,sundaragada,373,,20.5186,84.6118,0,1,0,1,partial,0,266,0,,Rice,missing_shc; missing_cgwb_groundwater
+Puducherry::karaikal,Puducherry,34,Karaikal,karaikal,598,637,10.9284,79.796,1,1,0,1,partial,18430,347,0,,Rice,missing_cgwb_groundwater
+Puducherry::mahe,Puducherry,34,Mahe,mahe,,636,11.7257,75.5468,0,1,0,1,partial,0,2,0,,Urad,missing_shc; missing_cgwb_groundwater
+Puducherry::puducherry,Puducherry,34,Puducherry,puducherry,600,635,11.9028,79.7784,1,1,0,1,partial,28002,1054,0,,Rice,missing_cgwb_groundwater
+Puducherry::yanam,Puducherry,34,Yanam,yanam,,634,16.7214,82.2251,0,1,0,1,partial,0,52,0,,Rice,missing_shc; missing_cgwb_groundwater
+Punjab::malerkotla,Punjab,03,Malerkotla,malerkotla,737,,30.8873,75.4903,1,1,0,1,partial,55511,41,0,,Rice,missing_cgwb_groundwater
+Punjab::rupnagar,Punjab,03,Rupnagar,rupnagar,42,051,31.076,76.4645,1,1,0,1,partial,19285,290,0,,Wheat,missing_cgwb_groundwater
+Punjab::s a s nagar,Punjab,03,S.A.S. Nagar,s a s nagar,608,052,30.6753,76.7564,1,1,0,1,partial,6282,221,0,,Wheat,missing_cgwb_groundwater
+Punjab::shahid bhagat singh nagar,Punjab,03,Shahid Bhagat Singh Nagar,shahid bhagat singh nagar,40,039,31.1314,76.1081,1,1,0,1,partial,60992,227,0,,Wheat,missing_cgwb_groundwater
+Punjab::sri muktsar sahib,Punjab,03,Sri Muktsar Sahib,sri muktsar sahib,39,044,30.2974,74.5572,1,1,0,1,partial,44438,318,0,,Wheat,missing_cgwb_groundwater
+Rajasthan::balotra,Rajasthan,08,Balotra,balotra,775,,26.1965,74.7926,1,1,0,1,partial,22184,15,0,,Bajra,missing_cgwb_groundwater
+Rajasthan::beawar,Rajasthan,08,Beawar,beawar,774,,26.1965,74.7926,1,1,0,1,partial,53793,18,0,,Moong,missing_cgwb_groundwater
+Rajasthan::deeg,Rajasthan,08,Deeg,deeg,767,,26.1965,74.7926,1,1,0,1,partial,99396,15,0,,Rapeseed & Mustard,missing_cgwb_groundwater
+Rajasthan::didwana kuchaman,Rajasthan,08,Didwana-Kuchaman,didwana kuchaman,768,,26.1965,74.7926,1,1,0,1,partial,44189,16,0,,Moong,missing_cgwb_groundwater
+Rajasthan::khairthal tijara,Rajasthan,08,Khairthal-Tijara,khairthal tijara,770,,26.1965,74.7926,1,1,0,1,partial,60343,14,0,,Bajra,missing_cgwb_groundwater
+Rajasthan::kotputli behror,Rajasthan,08,Kotputli-Behror,kotputli behror,782,,26.1965,74.7926,1,1,0,1,partial,72360,15,0,,Bajra,missing_cgwb_groundwater
+Rajasthan::phalodi,Rajasthan,08,Phalodi,phalodi,772,,26.1965,74.7926,1,1,0,1,partial,61481,14,0,,Bajra,missing_cgwb_groundwater
+Rajasthan::salumbar,Rajasthan,08,Salumbar,salumbar,777,,26.1965,74.7926,1,1,0,1,partial,89697,21,0,,Wheat,missing_cgwb_groundwater
+Sikkim::east sikkim,Sikkim,11,East Sikkim,east sikkim,,244,27.264,88.6797,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Sikkim::gangtok,Sikkim,11,Gangtok,gangtok,225,,27.4023,88.4429,1,1,0,1,partial,131413,292,0,,Maize,missing_cgwb_groundwater
+Sikkim::gyalshing,Sikkim,11,Gyalshing,gyalshing,228,,27.4023,88.4429,1,1,0,1,partial,167750,285,0,,Maize,missing_cgwb_groundwater
+Sikkim::mangan,Sikkim,11,Mangan,mangan,226,,27.4023,88.4429,1,1,0,1,partial,77568,278,0,,Maize,missing_cgwb_groundwater
+Sikkim::namchi,Sikkim,11,Namchi,namchi,227,,27.4023,88.4429,1,1,0,1,partial,246192,290,0,,Maize,missing_cgwb_groundwater
+Sikkim::north sikkim,Sikkim,11,North Sikkim,north sikkim,,241,27.7032,88.5261,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Sikkim::pakyong,Sikkim,11,Pakyong,pakyong,741,,27.4023,88.4429,1,1,0,1,partial,137241,28,0,,Maize,missing_cgwb_groundwater
+Sikkim::soreng,Sikkim,11,Soreng,soreng,742,,27.4023,88.4429,1,1,0,1,partial,136332,22,0,,Maize,missing_cgwb_groundwater
+Sikkim::south sikkim,Sikkim,11,South Sikkim,south sikkim,,243,27.2917,88.3864,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Sikkim::west sikkim,Sikkim,11,West Sikkim,west sikkim,,242,27.3504,88.1794,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Tamil Nadu::chengalpattu,Tamil Nadu,33,Chengalpattu,chengalpattu,730,0,12.6639,79.9919,1,1,0,1,partial,199668,183,0,,Rice,missing_cgwb_groundwater
+Tamil Nadu::chennai,Tamil Nadu,33,Chennai,chennai,568,603,13.0049,80.2125,0,1,1,1,partial,0,58,16,3.88,Rice,missing_shc
+Tamil Nadu::kallakurichi,Tamil Nadu,33,Kallakurichi,kallakurichi,729,729,11.7843,78.9905,1,1,0,1,partial,249373,215,0,,Rice,missing_cgwb_groundwater
+Tamil Nadu::mayiladuthurai,Tamil Nadu,33,Mayiladuthurai,mayiladuthurai,735,,11.1016,78.5494,1,1,0,1,partial,144011,145,0,,Rice,missing_cgwb_groundwater
+Tamil Nadu::nilgiris,Tamil Nadu,33,Nilgiris,nilgiris,,611,11.4426,76.6211,0,0,1,1,partial,0,0,11,5.5,,missing_shc; missing_crop_apy
+Tamil Nadu::ranipet,Tamil Nadu,33,Ranipet,ranipet,731,0,13.0064,79.4531,1,1,0,1,partial,160566,225,0,,Rice,missing_cgwb_groundwater
+Tamil Nadu::tenkasi,Tamil Nadu,33,Tenkasi,tenkasi,733,0,9.0896,77.455,1,1,0,1,partial,132474,255,0,,Rice,missing_cgwb_groundwater
+Tamil Nadu::the nilgiris,Tamil Nadu,33,The Nilgiris,the nilgiris,587,,11.1016,78.5494,1,1,0,1,partial,15349,523,0,,Potato,missing_cgwb_groundwater
+Tamil Nadu::tirupathur,Tamil Nadu,33,Tirupathur,tirupathur,732,0,12.6025,78.6546,1,1,0,1,partial,120548,251,0,,Groundnut,missing_cgwb_groundwater
+Telangana::bhadradri kothagudem,Telangana,36,Bhadradri Kothagudem,bhadradri kothagudem,690,753,17.6851,80.763,1,1,0,1,partial,54208,387,0,,Rice,missing_cgwb_groundwater
+Telangana::hanumakonda,Telangana,36,Hanumakonda,hanumakonda,686,,17.8147,78.92,1,1,0,1,partial,24395,378,0,,Rice,missing_cgwb_groundwater
+Telangana::hyderabad,Telangana,36,Hyderabad,hyderabad,507,536,17.3969,78.4621,0,1,1,1,partial,0,11,22,8.63,,missing_shc
+Telangana::jagitial,Telangana,36,Jagitial,jagitial,681,,17.8147,78.92,1,1,0,1,partial,61265,327,0,,Rice,missing_cgwb_groundwater
+Telangana::jagtial,Telangana,36,Jagtial,jagtial,,737,18.8275,78.9056,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Telangana::jangaon,Telangana,36,Jangaon,jangaon,,752,17.7211,79.2826,0,0,1,1,partial,0,0,19,11.92,,missing_shc; missing_crop_apy
+Telangana::jangoan,Telangana,36,Jangoan,jangoan,689,,17.8147,78.92,1,1,0,1,partial,56779,464,0,,Rice,missing_cgwb_groundwater
+Telangana::jayashankar bhupalapally,Telangana,36,Jayashankar Bhupalapally,jayashankar bhupalapally,687,750,18.4998,79.8798,1,1,0,1,partial,65927,357,0,,Rice,missing_cgwb_groundwater
+Telangana::jogulamba gadwal,Telangana,36,Jogulamba Gadwal,jogulamba gadwal,695,744,16.076,77.831,1,1,0,1,partial,72751,476,0,,Rice,missing_cgwb_groundwater
+Telangana::komaram bheem,Telangana,36,Komaram Bheem,komaram bheem,,733,19.3536,79.3744,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Telangana::kumuram bheem asifabad,Telangana,36,Kumuram Bheem Asifabad,kumuram bheem asifabad,699,,17.8147,78.92,1,1,0,1,partial,43380,430,0,,Cotton,missing_cgwb_groundwater
+Telangana::medchal malkajgiri,Telangana,36,Medchal Malkajgiri,medchal malkajgiri,700,742,17.5464,78.5464,1,1,0,1,partial,32832,248,0,,Rice,missing_cgwb_groundwater
+Telangana::peddapalli,Telangana,36,Peddapalli,peddapalli,682,738,18.6251,79.4758,1,1,0,1,partial,32689,318,0,,Rice,missing_cgwb_groundwater
+Telangana::rajanna sircilla,Telangana,36,Rajanna Sircilla,rajanna sircilla,683,739,18.4182,78.7504,1,1,0,1,partial,17816,371,0,,Rice,missing_cgwb_groundwater
+Telangana::sangareddy,Telangana,36,Sangareddy,sangareddy,691,740,17.7819,77.8916,1,1,0,1,partial,46179,499,0,,Cotton,missing_cgwb_groundwater
+Telangana::warangal rural,Telangana,36,Warangal Rural,warangal rural,,749,17.9524,79.7171,0,0,1,1,partial,0,0,105,6.3,,missing_shc; missing_crop_apy
+Telangana::yadadri bhuvanagiri,Telangana,36,Yadadri Bhuvanagiri,yadadri bhuvanagiri,697,747,17.4313,78.9833,1,1,0,1,partial,113662,402,0,,Rice,missing_cgwb_groundwater
+Tripura::gomati,Tripura,16,Gomati,gomati,654,709,23.5187,91.6383,1,1,0,1,partial,127156,495,0,,Rice,missing_cgwb_groundwater
+Tripura::khowai,Tripura,16,Khowai,khowai,652,708,23.9161,91.646,1,1,0,1,partial,61541,491,0,,Rice,missing_cgwb_groundwater
+Tripura::sepahijala,Tripura,16,Sepahijala,sepahijala,653,,23.7826,91.7234,1,1,0,1,partial,74991,479,0,,Rice,missing_cgwb_groundwater
+Tripura::sipahijala,Tripura,16,Sipahijala,sipahijala,,707,23.6024,91.3769,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Tripura::unakoti,Tripura,16,Unakoti,unakoti,655,,23.7826,91.7234,1,1,0,1,partial,24647,489,0,,Rice,missing_cgwb_groundwater
+Tripura::unokoti,Tripura,16,Unokoti,unokoti,,710,24.1857,92.0323,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+Uttar Pradesh::amethi,Uttar Pradesh,09,Amethi,amethi,640,706,26.2895,81.637,1,1,0,1,partial,248711,539,0,,Rice,missing_cgwb_groundwater
+Uttar Pradesh::bara banki,Uttar Pradesh,09,Bara Banki,bara banki,129,,27.0296,80.4715,1,1,0,1,partial,287974,985,0,,Rice,missing_cgwb_groundwater
+Uttar Pradesh::barabanki,Uttar Pradesh,09,Barabanki,barabanki,,176,26.9532,81.3334,0,0,1,1,partial,0,0,31,4.77,,missing_shc; missing_crop_apy
+Uttar Pradesh::bulandshahar,Uttar Pradesh,09,Bulandshahr,bulandshahar,134,142,28.3549,78.0355,1,1,0,1,partial,307205,970,0,,Wheat,missing_cgwb_groundwater
+Uttar Pradesh::gautam budh nagar,Uttar Pradesh,09,Gautam Buddha Nagar,gautam budh nagar,144,141,28.3786,77.5365,1,1,0,1,partial,52748,647,0,,Wheat,missing_cgwb_groundwater
+Uttar Pradesh::hapur,Uttar Pradesh,09,Hapur,hapur,661,705,28.6924,77.8803,1,1,0,1,partial,71928,374,0,,Sugarcane,missing_cgwb_groundwater
+Uttar Pradesh::kasganj,Uttar Pradesh,09,Kasganj,kasganj,633,202,27.7415,78.8669,1,1,0,1,partial,125765,592,0,,Wheat,missing_cgwb_groundwater
+Uttar Pradesh::maharajganj,Uttar Pradesh,09,Maharajganj,maharajganj,,187,27.1889,83.5254,0,0,1,1,partial,0,0,8,2.3,,missing_shc; missing_crop_apy
+Uttar Pradesh::mahrajganj,Uttar Pradesh,09,Mahrajganj,mahrajganj,164,,27.0296,80.4715,1,1,0,1,partial,230329,879,0,,Rice,missing_cgwb_groundwater
+Uttar Pradesh::raebareli,Uttar Pradesh,09,Rae Bareli,raebareli,175,158,26.2066,81.1463,1,1,0,1,partial,345538,1004,0,,Wheat,missing_cgwb_groundwater
+Uttar Pradesh::sambhal,Uttar Pradesh,09,Sambhal,sambhal,659,754,28.4572,78.566,1,1,0,1,partial,154626,444,0,,Wheat,missing_cgwb_groundwater
+Uttar Pradesh::shahjahanpur,Uttar Pradesh,09,Shahjahanpur,shahjahanpur,180,152,27.9471,79.8572,1,1,0,1,partial,287940,1027,0,,Rice,missing_cgwb_groundwater
+Uttar Pradesh::shamli,Uttar Pradesh,09,Shamli,shamli,660,704,29.5043,77.2661,1,1,0,1,partial,89984,358,0,,Sugarcane,missing_cgwb_groundwater
+Uttarakhand::almora,Uttarakhand,05,Almora,almora,45,064,29.6969,79.5571,1,1,0,1,partial,131858,702,0,,Ragi,missing_cgwb_groundwater
+Uttarakhand::bageshwar,Uttarakhand,05,Bageshwar,bageshwar,46,063,29.9731,79.8266,1,1,0,1,partial,96914,633,0,,Wheat,missing_cgwb_groundwater
+Uttarakhand::chamoli,Uttarakhand,05,Chamoli,chamoli,47,057,30.4839,79.5718,1,1,0,1,partial,97457,701,0,,Wheat,missing_cgwb_groundwater
+Uttarakhand::pauri garhwal,Uttarakhand,05,Pauri Garhwal,pauri garhwal,52,061,29.9174,78.7471,1,1,0,1,partial,169370,750,0,,Ragi,missing_cgwb_groundwater
+Uttarakhand::pithoragarh,Uttarakhand,05,Pithoragarh,pithoragarh,53,062,30.1088,80.2951,1,1,0,1,partial,121861,756,0,,Rice,missing_cgwb_groundwater
+Uttarakhand::rudraprayag,Uttarakhand,05,Rudraprayag,rudraprayag,54,058,30.5193,79.0864,1,1,0,1,partial,64386,601,0,,Wheat,missing_cgwb_groundwater
+Uttarakhand::tehri garhwal,Uttarakhand,05,Tehri Garhwal,tehri garhwal,55,059,30.4674,78.5378,1,1,0,1,partial,123838,727,0,,Wheat,missing_cgwb_groundwater
+Uttarakhand::uttarkashi,Uttarakhand,05,Uttarkashi,uttarkashi,57,056,31.0024,78.6711,1,1,0,1,partial,155621,710,0,,Rice,missing_cgwb_groundwater
+West Bengal::alipurduar,West Bengal,19,Alipurduar,alipurduar,664,774,26.6351,89.469,1,1,0,1,partial,187730,435,0,,Rice,missing_cgwb_groundwater
+West Bengal::dakshin dinajpur,West Bengal,19,Dakshin Dinajpur,dakshin dinajpur,310,331,25.3545,88.541,1,1,0,1,partial,185094,728,0,,Rice,missing_cgwb_groundwater
+West Bengal::kalimpong,West Bengal,19,Kalimpong,kalimpong,702,775,27.0257,88.6321,1,1,0,1,partial,75995,153,0,,Maize,missing_cgwb_groundwater
+West Bengal::kolkata,West Bengal,19,Kolkata,kolkata,,342,22.5658,88.3351,0,0,0,1,minimal,0,0,0,,,missing_shc; missing_crop_apy; missing_cgwb_groundwater
+West Bengal::paschim medinipur,West Bengal,19,Paschim Medinipur,paschim medinipur,318,344,22.4227,87.4426,1,1,0,1,partial,559349,1171,0,,Rice,missing_cgwb_groundwater
+West Bengal::purba medinipur,West Bengal,19,Purba Medinipur,purba medinipur,317,345,22.0789,87.7722,1,1,0,1,partial,512587,639,0,,Rice,missing_cgwb_groundwater

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Arhar/Tur (Pigeonpea)">
+  <rect width="120" height="120" rx="20" fill="#F5F4E8"/>
+  <circle cx="60" cy="60" r="46" fill="#FFFFFF" opacity="0.6"/>
+  
+        <path d="M52 96 C46 72, 48 48, 66 28" stroke="#3E7B4E" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+        <path d="M52 54 C68 42, 86 48, 84 64 C72 68, 58 64, 52 54Z" fill="#3E7B4E"/>
+        <path d="M50 72 C32 62, 26 44, 38 34 C46 44, 50 58, 50 72Z" fill="#68A96B"/>
+        <circle cx="62" cy="55" r="5" fill="#D69A2D"/>
+        <circle cx="72" cy="57" r="5" fill="#D69A2D"/>
+        <circle cx="40" cy="48" r="4.5" fill="#D69A2D"/>
+        
+</svg>

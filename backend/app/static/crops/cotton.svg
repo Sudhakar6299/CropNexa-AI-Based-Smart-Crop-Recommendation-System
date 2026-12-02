@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Cotton">
+  <rect width="120" height="120" rx="20" fill="#EFF5F1"/>
+  <circle cx="60" cy="60" r="46" fill="#FFFFFF" opacity="0.6"/>
+  
+        <path d="M60 104 V62" stroke="#237A4B" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M40 72 L60 82 L80 72 L72 60 L60 66 L48 60 Z" fill="#237A4B"/>
+        <circle cx="48" cy="52" r="13" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="1.5"/>
+        <circle cx="72" cy="52" r="13" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="1.5"/>
+        <circle cx="60" cy="40" r="14" fill="#FFFFFF" stroke="#DCE5DE" stroke-width="1.5"/>
+        <circle cx="60" cy="56" r="12" fill="#F9FBF9"/>
+        
+</svg>

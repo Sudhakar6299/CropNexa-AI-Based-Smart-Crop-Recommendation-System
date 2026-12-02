@@ -1,0 +1,816 @@
+district_key,state_name,lgd_state_code,district_name,norm_dist,lgd_district_code,map_dt_code,latitude,longitude,has_shc,has_crop,has_groundwater,has_weather_coords,completeness_status,shc_total_samples,crop_record_count,gw_station_count,gw_mean_depth_m,top_crop,shc_nitrogen_index_kgha,shc_phosphorus_index_kgha,shc_potassium_index_kgha,shc_ph_index,shc_organic_carbon_pct,shc_ec_dsm,annual_avg_temp_c,annual_avg_humidity_pct,annual_total_rainfall_mm,annual_avg_solar_kwh_m2,pre_monsoon_depth_m,post_monsoon_depth_m,specific_yield
+Andaman and Nicobar Islands::nicobars,Andaman and Nicobar Islands,35,Nicobars,nicobars,603,638,7.6486,93.5143,1,1,0,1,partial,9588,259,0,,Coconut,204.28,8.05,91.87,6.97,0.38,0.79,28.82,79.07,1547.5,18.49,,,
+Andaman and Nicobar Islands::north and middle andaman,Andaman and Nicobar Islands,35,North and Middle Andaman,north and middle andaman,632,639,12.7405,92.8696,1,1,0,1,partial,78550,342,0,,Rice,211.8,8.14,100.73,6.76,0.37,0.63,28.44,75.73,2109.8,18.81,,,
+Andaman and Nicobar Islands::south andaman,Andaman and Nicobar Islands,35,South Andaman,south andaman,,640,11.5077,92.6271,0,0,0,1,minimal,0,0,0,,,,,,,,,28.75,75.47,1851.4,18.92,,,
+Andaman and Nicobar Islands::south andamans,Andaman and Nicobar Islands,35,South Andamans,south andamans,602,,10.6323,93.0037,1,1,0,1,partial,39095,314,0,,Coconut,208.29,8.19,93.75,6.91,0.36,0.7,28.65,77.83,1903.9,19.17,,,
+Andhra Pradesh::alluri sitharama raju,Andhra Pradesh,28,Alluri Sitharama Raju,alluri sitharama raju,745,,16.1565,80.5,1,1,0,1,partial,195641,103,0,,Rice,298.13,25.62,173.63,7.0,0.64,0.48,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::anakapalli,Andhra Pradesh,28,Anakapalli,anakapalli,744,,16.1565,80.5,1,1,0,1,partial,339955,91,0,,Rice,313.14,33.0,253.52,7.04,0.53,0.54,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::ananthapuramu,Andhra Pradesh,28,Anantapur,ananthapuramu,502,553,14.3473,77.4881,1,1,1,1,complete,350185,1728,386,8.79,Groundnut,184.98,33.26,280.83,7.03,0.37,0.47,27.38,57.73,472.4,20.05,10.9810857425953,6.898208660789589,0.0212
+Andhra Pradesh::annamayya,Andhra Pradesh,28,Annamayya,annamayya,753,,16.1565,80.5,1,1,0,1,partial,318345,131,0,,Groundnut,187.31,25.6,244.77,7.04,0.39,0.5,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::bapatla,Andhra Pradesh,28,Bapatla,bapatla,750,,16.1565,80.5,1,1,0,1,partial,328654,119,0,,Rice,210.07,13.05,297.71,7.01,0.42,0.64,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::chittoor,Andhra Pradesh,28,Chittoor,chittoor,503,554,13.3924,78.9155,1,1,1,1,complete,372399,1634,117,8.98,Groundnut,241.18,26.09,223.29,7.03,0.45,0.46,25.58,65.63,647.0,19.43,9.791906927234233,7.887633977807516,0.023
+Andhra Pradesh::dr b r ambedkar konaseema,Andhra Pradesh,28,Dr. B.R. Ambedkar Konaseema,dr b r ambedkar konaseema,747,,16.1565,80.5,1,1,0,1,partial,346061,39,0,,Rice,325.75,28.19,275.83,6.98,0.68,0.75,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::east godavari,Andhra Pradesh,28,East Godavari,east godavari,505,545,17.2626,81.8148,1,1,1,1,complete,318526,1508,132,4.6,Rice,271.54,14.29,199.64,7.0,0.54,0.45,26.23,70.63,1184.2,17.64,6.011998603038136,3.1075515382859105,0.09942857142857144
+Andhra Pradesh::eluru,Andhra Pradesh,28,Eluru,eluru,748,,16.1565,80.5,1,1,0,1,partial,392861,95,0,,Rice,185.58,30.09,228.21,6.99,0.44,0.5,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::guntur,Andhra Pradesh,28,Guntur,guntur,506,548,16.2536,79.9928,1,1,1,1,complete,252201,1449,128,4.4,Rice,213.41,33.81,304.25,7.05,0.72,0.56,28.69,64.13,687.7,18.65,5.192264796123656,3.3310650847876193,0.13
+Andhra Pradesh::kakinada,Andhra Pradesh,28,Kakinada,kakinada,746,,16.1565,80.5,1,1,0,1,partial,335970,75,0,,Rice,296.26,26.31,255.54,6.96,0.64,0.8,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::krishna,Andhra Pradesh,28,Krishna,krishna,510,547,16.596,80.7616,1,1,1,1,complete,316521,1231,106,9.26,Rice,314.03,22.35,299.11,7.02,0.71,0.95,28.44,68.17,954.6,17.91,10.925505274248428,7.896611263615723,
+Andhra Pradesh::kurnool,Andhra Pradesh,28,Kurnool,kurnool,511,552,15.5185,77.9836,1,1,1,1,complete,360975,1744,79,6.14,Cotton(Lint),328.91,19.84,297.85,7.1,0.4,0.51,28.23,56.6,380.8,19.46,7.335845216579761,4.969515435488889,0.023
+Andhra Pradesh::nandyal,Andhra Pradesh,28,Nandyal,nandyal,755,,16.1565,80.5,1,1,0,1,partial,331895,134,0,,Rice,292.75,26.25,299.73,7.19,0.57,0.51,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::ntr,Andhra Pradesh,28,Ntr,ntr,749,,16.1565,80.5,1,1,0,1,partial,262573,89,0,,Rice,201.63,24.49,272.43,7.34,0.49,0.52,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::palnadu,Andhra Pradesh,28,Palnadu,palnadu,751,,16.1565,80.5,1,1,0,1,partial,345446,116,0,,Cotton,259.48,24.6,281.14,7.06,0.48,0.48,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::parvathipuram manyam,Andhra Pradesh,28,Parvathipuram Manyam,parvathipuram manyam,743,,16.1565,80.5,1,1,0,1,partial,283400,96,0,,Rice,218.74,29.23,230.22,6.98,0.66,0.48,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::prakasam,Andhra Pradesh,28,Prakasam,prakasam,517,549,15.7135,79.5562,1,1,1,1,complete,427573,1790,164,9.71,Arhar/Tur,180.74,31.12,306.93,7.23,0.49,0.45,28.22,63.67,536.1,18.57,11.477311352059749,7.952280648976781,0.023
+Andhra Pradesh::s p s nellore,Andhra Pradesh,28,S.P.S. Nellore,s p s nellore,,550,14.302,79.7345,0,0,0,1,minimal,0,0,0,,,,,,,,,28.63,69.17,901.1,18.99,,,
+Andhra Pradesh::spsr nellore,Andhra Pradesh,28,Sri Potti Sriramulu Nellore,spsr nellore,515,,16.1565,80.5,1,1,1,1,complete,372365,1466,92,4.85,Rice,177.98,29.09,182.56,7.05,0.55,0.76,28.51,70.1,957.0,17.91,5.612631570288377,4.5920555526256175,0.023
+Andhra Pradesh::sri sathya sai,Andhra Pradesh,28,Sri Sathya Sai,sri sathya sai,754,,16.1565,80.5,1,1,0,1,partial,313444,138,0,,Groundnut,185.75,32.36,251.25,7.02,0.37,0.46,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::srikakulam,Andhra Pradesh,28,Srikakulam,srikakulam,519,542,18.7286,84.0754,1,1,1,1,complete,435831,1343,83,3.38,Rice,211.92,20.7,293.08,6.98,0.66,0.5,27.04,76.73,1599.7,17.35,4.586544731685976,1.8501886711022013,0.023
+Andhra Pradesh::tirupati,Andhra Pradesh,28,Tirupati,tirupati,752,,16.1565,80.5,1,1,0,1,partial,331788,100,0,,Rice,234.62,26.64,223.82,6.98,0.44,0.51,28.51,70.1,957.0,17.91,,,
+Andhra Pradesh::visakhapatnam,Andhra Pradesh,28,Visakhapatnam,visakhapatnam,520,544,17.9494,82.6901,1,1,1,1,complete,53838,1618,132,4.71,Rice,254.02,28.52,169.54,7.05,0.5,0.46,24.18,70.47,1405.8,17.27,6.035855649836309,3.513130435145169,0.023
+Andhra Pradesh::vizianagaram,Andhra Pradesh,28,Vizianagaram,vizianagaram,521,543,18.4697,83.3928,1,1,1,1,complete,372718,1449,93,4.12,Rice,189.77,29.76,295.98,7.0,0.41,0.45,24.92,68.23,1495.3,17.13,5.2683645674239585,2.81778655580731,0.023000000000000003
+Andhra Pradesh::west godavari,Andhra Pradesh,28,West Godavari,west godavari,523,546,17.0069,81.3125,1,1,1,1,complete,315234,1152,84,7.59,Rice,227.78,24.42,266.95,6.97,0.63,1.42,27.79,70.0,1082.8,17.64,8.842160094682018,6.0781591864743785,0.13
+Andhra Pradesh::y s r kadapa,Andhra Pradesh,28,Y.S.R. Kadapa,y s r kadapa,504,551,14.4943,78.782,1,1,0,1,partial,351498,1822,0,,Gram,186.92,27.01,308.93,7.19,0.39,0.48,28.12,61.47,576.6,19.5,,,
+Arunachal Pradesh::anjaw,Arunachal Pradesh,12,Anjaw,anjaw,628,260,28.0801,96.8034,1,1,0,1,partial,23091,318,0,,Rice,365.1,28.58,145.49,6.62,0.84,0.47,9.86,77.67,1474.9,13.11,,,
+Arunachal Pradesh::changlang,Arunachal Pradesh,12,Changlang,changlang,229,253,27.328,96.2831,1,1,1,1,complete,91950,438,4,3.57,Rice,369.23,22.84,173.34,6.17,0.73,0.46,20.51,77.3,2132.1,13.75,,4.019458301866667,0.13
+Arunachal Pradesh::dibang valley,Arunachal Pradesh,12,Dibang Valley,dibang valley,230,,27.8521,94.5676,1,1,0,1,partial,26768,381,0,,Maize,353.62,18.3,124.73,6.25,0.67,0.6,17.87,80.33,2555.3,14.11,,,
+Arunachal Pradesh::east kameng,Arunachal Pradesh,12,East Kameng,east kameng,231,247,27.5699,92.8934,1,1,0,1,partial,54632,371,0,,Rice,450.19,16.92,270.93,6.26,0.78,0.81,14.59,82.93,1728.1,12.66,,,
+Arunachal Pradesh::east siang,Arunachal Pradesh,12,East Siang,east siang,232,251,28.0364,95.3501,1,1,1,1,complete,48651,463,6,4.43,Rice,565.34,23.15,187.9,5.98,0.88,0.45,23.55,70.37,2777.6,13.04,,4.083999989433333,
+Arunachal Pradesh::kamle,Arunachal Pradesh,12,Kamle,kamle,718,778,27.6885,94.1198,1,1,0,1,partial,30210,167,0,,Rice,398.67,37.74,149.14,6.47,0.52,0.46,21.92,76.57,2422.8,14.11,,,
+Arunachal Pradesh::kra daadi,Arunachal Pradesh,12,Kra Daadi,kra daadi,677,763,27.9379,93.673,1,1,0,1,partial,42859,202,0,,Rice,379.57,18.01,187.37,6.81,0.61,0.45,14.44,82.93,2147.7,12.79,,,
+Arunachal Pradesh::kurung kumey,Arunachal Pradesh,12,Kurung Kumey,kurung kumey,233,256,27.9762,93.1973,1,1,0,1,partial,44120,300,0,,Rice,378.56,17.94,189.2,6.78,0.61,0.47,8.85,83.37,1320.1,12.79,,,
+Arunachal Pradesh::lepa rada,Arunachal Pradesh,12,Lepa Rada,lepa rada,,784,27.9389,94.7239,0,0,0,1,minimal,0,0,0,,,,,,,,,20.51,77.07,2647.1,14.11,,,
+Arunachal Pradesh::leparada,Arunachal Pradesh,12,Leparada,leparada,724,,27.8521,94.5676,1,1,0,1,partial,30694,157,0,,Rice,379.85,18.01,189.38,6.76,0.62,0.45,17.87,80.33,2555.3,14.11,,,
+Arunachal Pradesh::lohit,Arunachal Pradesh,12,Lohit,lohit,234,259,27.8895,96.2919,1,1,1,1,complete,46287,455,2,2.52,Rice,338.39,24.67,117.96,6.5,0.71,0.46,17.44,73.73,2456.3,13.75,,4.06999999275,0.13
+Arunachal Pradesh::longding,Arunachal Pradesh,12,Longding,longding,666,761,26.9102,95.3206,1,1,0,1,partial,44868,212,0,,Rice,414.34,18.11,271.72,5.77,0.66,0.49,20.94,75.27,1915.1,14.53,,,
+Arunachal Pradesh::lower dibang valley,Arunachal Pradesh,12,Lower Dibang Valley,lower dibang valley,235,258,28.2932,95.8301,1,1,0,1,partial,77073,413,0,,Rice,344.46,16.27,162.06,6.17,0.62,0.59,13.4,77.13,2383.7,13.04,,,
+Arunachal Pradesh::lower siang,Arunachal Pradesh,12,Lower Siang,lower siang,719,779,27.8158,94.6721,1,1,0,1,partial,30511,191,0,,Rice,541.86,25.63,183.3,5.89,0.84,0.45,17.87,80.33,2555.3,14.11,,,
+Arunachal Pradesh::lower subansiri,Arunachal Pradesh,12,Lower Subansiri,lower subansiri,236,255,27.5743,93.7813,1,1,0,1,partial,42939,417,0,,Rice,414.65,37.76,165.67,6.72,0.75,0.51,17.68,81.8,2375.9,12.79,,,
+Arunachal Pradesh::namsai,Arunachal Pradesh,12,Namsai,namsai,678,762,27.6626,96.053,1,1,0,1,partial,66400,269,0,,Rice,277.72,26.26,176.1,6.57,0.5,0.51,20.51,77.3,2132.1,13.75,,,
+Arunachal Pradesh::pakke kessang,Arunachal Pradesh,12,Pakke Kessang,pakke kessang,723,783,27.1269,93.0383,1,1,0,1,partial,42842,132,0,,Rice,428.51,16.38,267.5,6.11,0.77,0.73,21.92,75.57,1673.3,12.79,,,
+Arunachal Pradesh::papum pare,Arunachal Pradesh,12,Papum Pare,papum pare,237,248,27.3313,93.5958,1,1,0,1,partial,85296,457,0,,Rice,379.32,18.01,189.02,6.79,0.62,0.46,17.68,81.8,2375.9,12.79,,,
+Arunachal Pradesh::shi yomi,Arunachal Pradesh,12,Shi Yomi,shi yomi,725,785,28.6625,94.2765,1,1,0,1,partial,30830,112,0,,Rice,285.99,15.82,160.28,6.52,0.73,0.52,12.28,83.33,1982.4,12.23,,,
+Arunachal Pradesh::siang,Arunachal Pradesh,12,Siang,siang,679,764,28.4181,94.8054,1,1,0,1,partial,42607,271,0,,Rice,552.46,28.09,194.97,5.94,0.87,0.45,15.9,79.2,2246.4,12.23,,,
+Arunachal Pradesh::tawang,Arunachal Pradesh,12,Tawang,tawang,238,245,27.6914,92.0479,1,1,0,1,partial,28156,278,0,,Wheat,379.92,18.02,190.02,5.84,0.52,0.45,7.77,78.87,780.5,12.66,,,
+Arunachal Pradesh::tirap,Arunachal Pradesh,12,Tirap,tirap,239,254,27.0535,95.5456,1,1,1,1,complete,50706,372,3,4.87,Maize,421.46,18.31,269.63,5.78,0.72,0.48,20.94,75.27,1915.1,14.96,,5.29,
+Arunachal Pradesh::upper dibang valley,Arunachal Pradesh,12,Upper Dibang Valley,upper dibang valley,,257,28.8496,95.9396,0,0,0,1,minimal,0,0,0,,,,,,,,,4.57,77.27,1016.4,13.04,,,
+Arunachal Pradesh::upper siang,Arunachal Pradesh,12,Upper Siang,upper siang,240,252,28.779,94.9309,1,1,0,1,partial,30862,364,0,,Rice,300.56,15.86,164.43,6.75,0.73,0.48,11.19,80.37,1317.1,12.23,,,
+Arunachal Pradesh::upper subansiri,Arunachal Pradesh,12,Upper Subansiri,upper subansiri,241,249,28.2594,93.9469,1,1,0,1,partial,61044,410,0,,Rice,379.16,17.98,189.13,6.77,0.61,0.45,8.02,84.7,1454.6,12.52,,,
+Arunachal Pradesh::west kameng,Arunachal Pradesh,12,West Kameng,west kameng,242,246,27.2745,92.4164,1,1,0,1,partial,72936,302,0,,Maize,325.56,22.19,155.32,5.89,0.58,0.59,9.55,82.17,949.6,12.66,,,
+Arunachal Pradesh::west siang,Arunachal Pradesh,12,West Siang,west siang,243,250,28.1538,94.6543,1,1,0,1,partial,43296,455,0,,Rice,387.51,18.24,189.5,6.77,0.63,0.45,17.87,80.33,2555.3,12.23,,,
+Assam::bajali,Assam,18,Bajali,bajali,739,,26.3464,92.5948,1,0,0,1,partial,119808,0,0,,,453.46,22.45,123.32,6.4,0.65,0.45,24.97,69.8,1034.6,15.08,,,
+Assam::baksa,Assam,18,Baksa,baksa,616,324,26.636,91.3695,1,1,0,1,partial,169692,801,0,,Rice,435.57,30.32,140.18,6.41,0.63,0.45,24.63,74.8,1391.1,15.19,,,
+Assam::barpeta,Assam,18,Barpeta,barpeta,280,303,26.3777,90.9964,1,1,1,1,complete,869558,1034,13,1.97,Rice,444.4,35.28,167.62,6.68,0.71,0.45,24.63,74.8,1391.1,14.76,,1.83719997508,
+Assam::biswanath,Assam,18,Biswanath,biswanath,705,756,26.8282,93.4467,1,1,0,1,partial,482676,185,0,,Rice,492.51,27.66,144.6,6.03,0.75,0.45,22.3,76.9,2048.8,15.43,,,
+Assam::bongaigaon,Assam,18,Bongaigaon,bongaigaon,281,319,26.3523,90.5845,1,1,1,1,complete,835672,1006,10,2.64,Rice,470.4,25.02,148.85,6.78,0.64,0.45,24.0,78.67,1786.9,14.76,,3.1885185009944443,
+Assam::cachar,Assam,18,Cachar,cachar,282,316,24.8041,92.8607,1,1,1,1,complete,665723,1031,23,2.0,Rice,494.86,28.15,177.02,6.13,0.76,0.45,22.54,76.33,1750.3,16.09,,1.3188846127115386,
+Assam::charaideo,Assam,18,Charaideo,charaideo,708,755,27.0617,95.0727,1,1,0,1,partial,63840,147,0,,Rice,480.42,29.65,139.3,6.08,0.69,0.45,23.5,74.1,1932.0,14.96,,,
+Assam::chirang,Assam,18,Chirang,chirang,612,320,26.6357,90.6292,1,1,0,1,partial,178128,786,0,,Rice,499.39,31.63,150.29,6.41,0.75,0.45,24.0,78.67,1786.9,14.76,,,
+Assam::darrang,Assam,18,Darrang,darrang,283,325,26.4454,92.0188,1,1,1,1,complete,363036,1017,18,2.74,Rice,484.31,32.59,163.16,6.55,0.66,0.45,24.5,73.33,1320.2,15.08,,2.51448888992,0.13
+Assam::dhemaji,Assam,18,Dhemaji,dhemaji,284,308,27.5963,94.7884,1,1,1,1,complete,343451,1039,10,2.65,Rice,482.55,30.16,148.63,6.05,0.71,0.45,24.43,71.9,2278.4,14.11,,2.156999991075,0.13
+Assam::dhubri,Assam,18,Dhubri,dhubri,285,301,26.1927,90.0616,1,1,1,1,complete,725804,990,10,6.36,Rice,436.72,29.84,154.92,6.8,0.66,0.45,24.35,77.97,2284.6,14.76,,6.550428596661904,
+Assam::dibrugarh,Assam,18,Dibrugarh,dibrugarh,286,310,27.3017,95.0645,1,1,1,1,complete,334620,912,9,2.6,Rice,469.12,27.59,160.13,6.36,0.67,0.45,24.43,71.9,2278.4,14.96,,3.7837500155,
+Assam::dima hasao,Assam,18,Dima Hasao,dima hasao,299,315,25.3501,92.9761,1,1,0,1,partial,60432,988,0,,Rice,551.34,31.8,199.88,6.37,0.86,0.46,22.12,76.03,1270.2,14.88,,,
+Assam::goalpara,Assam,18,Goalpara,goalpara,287,302,26.0553,90.5523,1,1,1,1,complete,910596,1018,16,3.42,Rice,452.42,31.58,149.69,6.58,0.69,0.45,,,,,,2.2870833279,
+Assam::golaghat,Assam,18,Golaghat,golaghat,288,313,26.4837,93.7882,1,1,1,1,complete,1261415,994,10,4.23,Rice,436.08,30.99,185.05,6.19,0.73,0.45,23.88,74.3,1595.0,15.43,,4.417333285,
+Assam::hailakandi,Assam,18,Hailakandi,hailakandi,289,318,24.4355,92.5715,1,1,1,1,complete,460304,934,10,1.5,Rice,480.85,31.08,190.68,6.23,0.75,0.45,24.56,76.77,3129.1,16.09,,0.8101250066875,
+Assam::hojai,Assam,18,Hojai,hojai,709,757,25.9578,92.9705,1,1,0,1,partial,358740,164,0,,Rice,452.71,27.31,161.04,6.65,0.6,0.45,24.78,70.03,1036.2,14.88,,,
+Assam::jorhat,Assam,18,Jorhat,jorhat,290,312,26.6813,94.2792,1,1,1,1,complete,714276,993,18,1.99,Rice,449.45,28.86,155.77,6.41,0.68,0.45,22.67,75.0,1770.9,15.38,,1.568000001533333,0.13
+Assam::kamrup,Assam,18,Kamrup,kamrup,291,321,26.1235,91.413,1,1,1,1,complete,562198,1025,26,1.99,Rice,517.83,27.79,173.16,6.57,0.79,0.46,24.26,76.4,1861.0,15.19,,2.453351850900617,
+Assam::kamrup metro,Assam,18,Kamrup Metro,kamrup metro,618,,26.3464,92.5948,1,1,0,1,partial,65160,742,0,,Rice,422.87,29.11,152.26,6.86,0.61,0.45,24.97,69.8,1034.6,15.08,,,
+Assam::kamrup metropolitan,Assam,18,Kamrup Metropolitan,kamrup metropolitan,,322,26.1387,91.8948,0,0,0,1,minimal,0,0,0,,,,,,,,,22.93,77.43,1776.9,15.19,,,
+Assam::karbi anglong,Assam,18,Karbi Anglong,karbi anglong,292,314,26.0687,93.3327,1,1,1,1,complete,181356,1044,35,4.71,Rice,433.35,23.45,168.04,6.68,0.67,0.45,24.78,70.03,1036.2,15.43,,3.9657083015699994,
+Assam::karimganj,Assam,18,Karimganj,karimganj,,317,24.583,92.374,0,0,1,1,partial,0,0,10,1.26,,,,,,,,24.56,76.77,3129.1,16.09,,1.32533335045,0.043
+Assam::kokrajhar,Assam,18,Kokrajhar,kokrajhar,294,300,26.4921,90.1035,1,1,1,1,complete,728111,1049,16,3.32,Rice,447.91,32.9,144.7,6.45,0.64,0.45,23.46,78.37,2198.8,14.76,,3.370151510393939,
+Assam::lakhimpur,Assam,18,Lakhimpur,lakhimpur,295,307,27.1783,94.1731,1,1,1,1,complete,539987,1044,20,2.25,Rice,482.75,32.46,144.0,6.25,0.74,0.45,24.04,74.9,2008.6,14.11,,1.8200694431694444,0.13
+Assam::majuli,Assam,18,Majuli,majuli,706,760,27.0189,94.3138,0,1,0,1,partial,0,195,0,,Rice,,,,,,,24.04,74.9,2008.6,14.11,,,
+Assam::morigaon,Assam,18,Morigaon,morigaon,296,304,26.2771,92.2923,1,1,1,1,complete,594886,1036,19,2.77,Rice,496.41,32.33,161.22,6.66,0.74,0.45,24.97,69.8,1034.6,15.08,,2.5662500305,
+Assam::nagaon,Assam,18,Nagaon,nagaon,297,305,26.3503,92.7719,1,1,1,1,complete,1012306,1035,24,2.54,Rice,424.77,28.05,161.6,6.81,0.53,0.45,24.97,69.8,1034.6,15.08,,2.505234861690909,
+Assam::nalbari,Assam,18,Nalbari,nalbari,298,323,26.3836,91.3576,1,1,1,1,complete,358776,1025,8,2.16,Rice,500.29,29.32,169.67,6.6,0.79,0.46,24.63,74.8,1391.1,15.19,,2.0859999666,
+Assam::sivasagar,Assam,18,Sivasagar,sivasagar,300,311,26.9595,94.6894,1,1,0,1,partial,412055,951,0,,Rice,483.2,24.62,174.64,6.25,0.73,0.46,23.5,74.1,1932.0,15.38,,,
+Assam::sonitpur,Assam,18,Sonitpur,sonitpur,301,306,26.7502,92.6802,1,1,1,1,complete,646919,1038,20,3.03,Rice,506.16,30.63,168.02,5.94,0.78,0.45,19.68,76.33,1129.7,15.08,,3.1308000024766667,
+Assam::south salmara mancachar,Assam,18,South Salmara Mancachar,south salmara mancachar,707,,26.3464,92.5948,1,1,0,1,partial,44232,168,0,,Rice,431.59,19.68,128.81,6.74,0.54,0.45,24.97,69.8,1034.6,15.08,,,
+Assam::south salmara mankachar,Assam,18,South Salmara Mankachar,south salmara mankachar,,758,25.7641,89.9739,0,0,0,1,minimal,0,0,0,,,,,,,,,24.35,77.97,2284.6,15.3,,,
+Assam::sribhumi,Assam,18,Sribhumi,sribhumi,293,,26.3464,92.5948,1,1,0,1,partial,415548,921,0,,Rice,473.62,28.35,190.04,6.35,0.76,0.45,24.97,69.8,1034.6,15.08,,,
+Assam::tamulpur,Assam,18,Tamulpur,tamulpur,756,,26.3464,92.5948,1,0,0,1,partial,24096,0,0,,,462.81,31.47,166.29,6.45,0.75,0.45,24.97,69.8,1034.6,15.08,,,
+Assam::tinsukia,Assam,18,Tinsukia,tinsukia,302,309,27.5609,95.624,1,1,1,1,complete,402201,982,16,2.96,Rice,449.08,31.54,124.04,6.64,0.56,0.45,23.91,75.57,2237.4,14.96,,2.9397777809333334,0.13
+Assam::udalguri,Assam,18,Udalguri,udalguri,617,326,26.73,92.04,1,1,0,1,partial,545723,749,0,,Rice,448.91,34.48,165.91,6.32,0.67,0.46,24.5,73.33,1320.2,15.08,,,
+Assam::west karbi anglong,Assam,18,West Karbi Anglong,west karbi anglong,710,759,25.8568,92.5647,1,1,0,1,partial,118740,190,0,,Rice,430.31,22.94,173.91,6.09,0.64,0.45,23.59,73.77,1173.0,14.88,,,
+Bihar::araria,Bihar,10,Araria,araria,188,209,26.2213,87.3368,1,1,1,1,complete,142143,870,10,2.98,Rice,246.9,29.64,246.65,6.87,0.53,0.45,24.97,68.0,1343.7,15.23,3.4716666844999997,2.73625,
+Bihar::arwal,Bihar,10,Arwal,arwal,611,240,25.1673,84.6831,1,1,0,1,partial,83345,666,0,,Rice,295.27,32.22,221.23,6.89,0.56,0.56,26.08,58.77,945.7,16.31,,,
+Bihar::aurangabad,Bihar,10,Aurangabad,aurangabad,189,235,24.7809,84.4419,1,1,1,1,complete,172625,766,22,4.66,Rice,321.77,29.7,229.16,7.0,0.51,0.46,26.08,58.77,945.7,17.28,5.722268506805555,4.734754916495098,0.043
+Bihar::banka,Bihar,10,Banka,banka,190,225,24.8382,86.8386,1,1,1,1,complete,177029,855,17,4.34,Rice,192.36,36.12,207.54,6.98,0.41,0.45,25.17,65.63,1276.5,16.41,5.878229185901041,3.4644791409583333,
+Bihar::begusarai,Bihar,10,Begusarai,begusarai,191,222,25.5008,86.121,1,1,1,1,complete,311374,1074,25,4.76,Maize,181.77,36.16,239.03,7.0,0.61,0.45,25.69,62.37,1113.0,15.91,6.627430571451389,3.813611106701389,
+Bihar::bhagalpur,Bihar,10,Bhagalpur,bhagalpur,192,224,25.2997,87.0955,1,1,1,1,complete,256857,1155,17,5.9,Maize,177.72,37.91,252.96,7.0,0.39,0.45,25.21,66.27,1312.4,15.64,7.267812519635417,3.8171296379027777,
+Bihar::bhojpur,Bihar,10,Bhojpur,bhojpur,193,231,25.4848,84.5254,1,1,1,1,complete,243685,882,40,4.93,Rice,343.07,36.22,232.77,7.0,0.58,0.46,26.09,58.37,860.8,16.31,6.966736102571759,4.383009259296297,0.13
+Bihar::buxar,Bihar,10,Buxar,buxar,194,232,25.4988,84.0936,1,1,1,1,complete,194059,749,36,6.46,Rice,191.89,36.49,217.07,7.0,0.38,0.45,26.09,58.37,860.8,16.31,8.166239302754274,4.8663095171999995,0.043
+Bihar::darbhanga,Bihar,10,Darbhanga,darbhanga,195,215,26.0835,86.0557,1,1,1,1,complete,296374,928,20,2.96,Rice,251.7,30.96,227.25,7.0,0.58,0.45,25.5,62.93,1129.4,15.88,3.8329166944444446,2.073141033044872,0.13
+Bihar::east champaran,Bihar,10,East Champaran,east champaran,,204,26.6151,84.9571,0,0,1,1,partial,0,0,35,2.99,,,,,,,,,,,,3.863978510758064,2.4733620610545977,
+Bihar::gaya,Bihar,10,Gaya,gaya,196,236,24.6809,84.9051,1,1,1,1,complete,391378,981,36,6.71,Rice,375.72,35.84,232.87,7.0,0.62,0.45,24.97,61.93,1111.2,17.28,7.1611206879080465,4.628750012520833,
+Bihar::gopalganj,Bihar,10,Gopalganj,gopalganj,197,217,26.4289,84.4407,1,1,1,1,complete,245005,910,29,2.85,Rice,175.99,32.5,194.42,7.03,0.66,0.46,25.82,58.63,1086.6,16.04,3.9308653680544867,2.100166662795833,
+Bihar::jamui,Bihar,10,Jamui,jamui,198,238,24.7893,86.2479,1,1,1,1,complete,156792,709,21,6.83,Rice,282.55,21.21,189.12,6.99,0.62,0.46,25.39,62.67,1117.9,16.41,8.632824098837963,5.463703729643519,
+Bihar::jehanabad,Bihar,10,Jehanabad,jehanabad,199,239,25.1554,85.0206,1,1,1,1,complete,143334,870,22,3.67,Rice,368.57,34.55,238.32,7.0,0.71,0.45,25.84,60.37,956.1,16.08,5.0866269724603175,3.4724122672499997,
+Bihar::kaimur,Bihar,10,Kaimur,kaimur,200,233,24.9887,83.6534,1,1,1,1,complete,183194,729,14,6.85,Rice,280.45,37.84,214.11,7.0,0.52,0.45,25.98,57.53,984.6,17.09,8.822371742653846,5.395256398192307,
+Bihar::katihar,Bihar,10,Katihar,katihar,201,212,25.5191,87.6954,1,1,1,1,complete,268018,1057,19,3.69,Rice,301.65,31.76,240.29,6.67,0.64,0.46,,,,,4.4442222138666665,3.2197222320222223,0.043
+Bihar::khagaria,Bihar,10,Khagaria,khagaria,202,223,25.5299,86.5725,1,1,1,1,complete,126077,1104,18,4.26,Maize,175.49,33.57,193.75,7.0,0.62,0.45,25.21,66.27,1312.4,15.91,6.103888866077778,3.5448529304411767,0.043
+Bihar::kishanganj,Bihar,10,Kishanganj,kishanganj,203,210,26.2923,87.9369,1,1,1,1,complete,114431,1017,13,3.01,Rice,252.81,34.29,240.25,6.14,0.55,0.53,23.63,71.13,2072.7,15.23,3.9548147674814818,3.143611073611111,
+Bihar::lakhisarai,Bihar,10,Lakhisarai,lakhisarai,204,227,25.1956,86.0952,1,1,1,1,complete,114972,534,10,4.38,Rice,301.64,33.36,250.41,7.12,0.6,0.45,,,,,5.568787841969697,4.017592573027778,
+Bihar::madhepura,Bihar,10,Madhepura,madhepura,205,213,25.7652,86.919,1,1,1,1,complete,222731,1060,16,3.3,Rice,329.61,37.73,213.39,6.89,0.73,0.5,24.88,67.8,1377.4,15.91,4.174117656803921,3.014509812240196,
+Bihar::madhubani,Bihar,10,Madhubani,madhubani,206,207,26.3644,86.1746,1,1,1,1,complete,356983,1091,30,2.47,Rice,256.85,17.78,160.43,7.0,0.56,0.45,25.19,62.43,1120.2,15.88,3.2854666642400003,1.9332692298108975,0.13
+Bihar::munger,Bihar,10,Munger,munger,207,226,25.2023,86.523,1,1,1,1,complete,154925,810,12,3.72,Rice,247.62,36.59,246.65,7.0,0.5,0.46,25.39,62.67,1117.9,15.91,5.869393937439394,3.553397460679487,
+Bihar::muzaffarpur,Bihar,10,Muzaffarpur,muzaffarpur,208,216,26.1719,85.3159,1,1,1,1,complete,253119,976,31,3.59,Rice,175.62,36.84,208.18,7.23,0.6,0.47,25.89,59.93,992.0,16.0,5.02113887355,2.6830059549166667,
+Bihar::nalanda,Bihar,10,Nalanda,nalanda,209,229,25.2172,85.5351,1,1,1,1,complete,363660,888,38,4.87,Rice,359.27,30.01,235.09,7.0,0.59,0.5,,,,,5.371541675872916,3.6418243142072075,
+Bihar::nawada,Bihar,10,Nawada,nawada,210,237,24.8252,85.6713,1,1,1,1,complete,239613,952,16,4.73,Rice,320.61,33.17,246.77,7.01,0.46,0.47,,,,,5.591885957355263,4.099833324455555,
+Bihar::patna,Bihar,10,Patna,patna,212,230,25.4386,85.3639,1,1,1,1,complete,365945,874,62,5.6,Rice,363.32,36.16,202.94,7.0,0.59,0.47,25.98,60.13,963.1,16.08,7.393206212827684,4.314726757605191,0.13
+Bihar::purbi champaran,Bihar,10,Purbi Champaran,purbi champaran,213,,25.6492,85.6967,1,1,0,1,partial,461527,940,0,,Rice,184.95,22.48,201.04,7.0,0.51,0.47,25.98,60.13,963.1,16.08,,,
+Bihar::purnia,Bihar,10,Purnia,purnia,214,211,25.8389,87.4564,1,1,1,1,complete,278025,966,21,3.63,Rice,257.25,32.52,229.59,6.73,0.56,0.49,24.97,68.0,1343.7,15.64,4.259545439969697,3.0318749874791666,
+Bihar::rohtas,Bihar,10,Rohtas,rohtas,215,234,24.9176,83.9742,1,1,1,1,complete,301886,806,22,10.44,Rice,369.85,37.56,210.94,7.0,0.62,0.45,25.98,57.53,984.6,17.09,12.498452414369048,10.607407540777778,
+Bihar::saharsa,Bihar,10,Saharsa,saharsa,216,214,25.8482,86.5632,1,1,1,1,complete,155470,905,22,2.8,Rice,272.39,32.24,178.47,6.96,0.59,0.47,24.88,67.8,1377.4,15.91,3.440092579611111,2.409583334037037,
+Bihar::samastipur,Bihar,10,Samastipur,samastipur,217,221,25.7611,85.8811,1,1,1,1,complete,324806,1121,27,4.65,Rice,176.75,33.94,201.95,7.0,0.65,0.45,25.89,59.93,992.0,16.08,6.111111112673611,3.6187152845277777,
+Bihar::saran,Bihar,10,Saran,saran,218,219,25.8817,84.8483,1,1,1,1,complete,355114,911,37,4.02,Rice,176.16,35.97,196.42,7.01,0.64,0.48,26.09,58.17,895.3,16.31,5.199244788325521,2.678678158324713,0.023
+Bihar::sheikhpura,Bihar,10,Sheikhpura,sheikhpura,219,228,25.1108,85.8258,1,1,1,1,complete,99062,617,11,4.99,Rice,175.77,37.52,228.69,7.0,0.66,0.45,25.58,61.37,1002.4,16.08,5.916439336340909,3.8385833581333335,
+Bihar::sheohar,Bihar,10,Sheohar,sheohar,220,205,26.4942,85.3076,1,1,1,1,complete,94056,826,5,2.95,Rice,276.28,29.46,177.83,7.01,0.55,0.45,25.75,59.97,1083.8,16.0,4.3449999728333335,2.3323333105333335,
+Bihar::sitamarhi,Bihar,10,Sitamarhi,sitamarhi,221,206,26.5594,85.5383,1,1,1,1,complete,291563,898,21,2.29,Rice,233.89,34.58,203.09,7.0,0.51,0.46,25.64,61.03,1098.0,16.0,3.409791634729167,1.895694440472222,0.13
+Bihar::siwan,Bihar,10,Siwan,siwan,222,218,26.1432,84.3875,1,1,1,1,complete,288036,1063,26,3.86,Rice,175.07,32.08,213.12,6.98,0.5,0.45,26.1,57.43,896.1,16.04,5.1472348631818186,2.5448529438088237,
+Bihar::supaul,Bihar,10,Supaul,supaul,223,208,26.2346,86.7965,1,1,1,1,complete,173128,1005,23,2.54,Rice,276.7,34.59,198.16,7.01,0.59,0.58,24.88,67.8,1377.4,15.88,3.0357575756515156,2.417159099098485,
+Bihar::vaishali,Bihar,10,Vaishali,vaishali,224,220,25.7756,85.3659,1,1,1,1,complete,255769,1007,29,3.77,Rice,175.12,32.11,191.23,7.12,0.55,0.61,25.89,59.93,992.0,16.08,5.3386904907023816,2.8358012746025643,0.023
+Bihar::west champaran,Bihar,10,West Champaran,west champaran,211,203,27.0475,84.3101,1,1,1,1,complete,285480,1045,17,3.17,Rice,180.15,31.47,188.0,7.01,0.59,0.45,25.27,61.37,1455.8,16.68,3.808166651333333,2.534038455,
+Chandigarh::chandigarh,Chandigarh,04,Chandigarh,chandigarh,44,055,30.7207,76.7967,0,1,0,1,partial,0,139,0,,Wheat,,,,,,,23.85,51.13,1137.5,17.92,,,
+Chhattisgarh::balod,Chhattisgarh,22,Balod,balod,646,719,20.7316,81.191,1,1,1,1,complete,130375,550,59,4.08,Rice,257.54,20.49,299.14,6.97,0.64,0.46,25.61,61.8,1565.9,18.07,6.265872997805556,2.92280486973374,
+Chhattisgarh::baloda bazar,Chhattisgarh,22,Baloda Bazar,baloda bazar,,721,21.6128,82.3465,0,0,0,1,minimal,0,0,0,,,,,,,,,25.83,62.03,1550.8,17.72,,,
+Chhattisgarh::balodabazar bhatapara,Chhattisgarh,22,Balodabazar-Bhatapara,balodabazar bhatapara,644,,21.2373,82.0036,1,1,0,1,partial,131974,616,0,,Rice,200.2,20.23,278.25,6.95,0.45,0.45,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::balrampur,Chhattisgarh,22,Balrampur,balrampur,,716,23.5827,83.4239,0,0,1,1,partial,0,0,28,5.31,,,,,,,,24.18,59.7,1409.9,17.26,8.041599944146666,4.259711517721154,
+Chhattisgarh::balrampur ramanujganj,Chhattisgarh,22,Balrampur-Ramanujganj,balrampur ramanujganj,649,,21.2373,82.0036,1,1,0,1,partial,152917,687,0,,Rice,240.59,11.8,291.38,6.74,0.43,0.58,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::bametara,Chhattisgarh,22,Bametara,bametara,650,718,21.6648,81.5329,1,1,1,1,complete,144297,589,31,6.43,Rice,190.16,20.45,310.6,7.0,0.6,0.46,26.31,57.1,1469.9,18.09,9.09252778451111,4.981583345833333,
+Chhattisgarh::bastar,Chhattisgarh,22,Bastar,bastar,374,414,19.0834,81.8095,1,1,1,1,complete,203209,1163,58,4.56,Rice,214.63,17.53,202.26,6.86,0.45,0.46,24.71,67.07,1692.4,17.79,6.220235024703846,3.5280989703140624,
+Chhattisgarh::vijayapura,Chhattisgarh,22,Bijapur,vijayapura,636,417,18.7722,80.7782,1,1,1,1,complete,115174,618,17,5.05,Rice,178.43,16.64,228.45,6.98,0.63,0.47,27.06,59.73,1352.5,18.05,,,
+Chhattisgarh::bilaspur,Chhattisgarh,22,Bilaspur,bilaspur,375,406,22.422,82.0914,1,1,1,1,complete,72574,1156,54,4.77,Rice,239.84,14.49,291.71,6.99,0.51,0.45,25.22,56.9,1506.1,17.45,7.951122440926871,3.73610001142,
+Chhattisgarh::dantewada,Chhattisgarh,22,Dakshin Bastar Dantewada,dantewada,376,416,18.9344,81.4037,1,1,1,1,complete,128480,970,16,4.71,Rice,191.34,16.89,236.64,6.98,0.62,0.49,25.38,64.1,1589.0,17.61,,,0.023
+Chhattisgarh::dhamtari,Chhattisgarh,22,Dhamtari,dhamtari,377,412,20.5334,81.7708,1,1,1,1,complete,168030,1079,53,4.48,Rice,285.29,21.8,249.16,6.94,0.53,0.45,25.5,61.87,1530.3,18.07,6.704660500759259,4.265152542553389,0.02
+Chhattisgarh::durg,Chhattisgarh,22,Durg,durg,378,409,21.1862,81.4002,1,1,1,1,complete,95998,1098,151,6.1,Rice,326.31,20.87,285.35,6.94,0.7,0.45,26.09,60.33,1534.1,18.09,7.640277788662131,4.3612505584724826,0.075
+Chhattisgarh::gariaband,Chhattisgarh,22,Gariaband,gariaband,,720,20.3625,82.2626,0,0,1,1,partial,0,0,19,5.1,,,,,,,,25.57,61.97,1534.9,17.5,7.355294156260505,3.6990520894104164,0.027999999999999997
+Chhattisgarh::gariyaband,Chhattisgarh,22,Gariyaband,gariyaband,645,,21.2373,82.0036,1,1,0,1,partial,95288,627,0,,Rice,175.57,17.49,283.49,7.0,0.57,0.49,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::gaurela pendra marwahi,Chhattisgarh,22,Gaurela-Pendra-Marwahi,gaurela pendra marwahi,734,,21.2373,82.0036,1,1,0,1,partial,63386,242,0,,Rice,256.82,22.2,266.83,6.91,0.8,0.52,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::janjgir champa,Chhattisgarh,22,Janjgir Champa,janjgir champa,379,405,21.9542,82.7549,1,1,1,1,complete,143850,1056,48,4.99,Rice,199.41,22.86,220.49,6.95,0.47,0.45,25.79,61.43,1499.4,17.72,7.252129599373457,4.039184856682727,0.023
+Chhattisgarh::jashpur,Chhattisgarh,22,Jashpur,jashpur,380,402,22.7725,83.8672,1,1,1,1,complete,162491,1054,89,5.18,Rice,233.85,8.1,283.0,6.82,0.35,0.45,22.89,64.03,1540.1,17.36,6.758432982797101,4.253446492337243,
+Chhattisgarh::kabeerdham,Chhattisgarh,22,Kabeerdham,kabeerdham,382,407,22.1069,81.2035,1,1,0,1,partial,106836,923,0,,Rice,295.77,19.77,312.13,7.0,0.59,0.45,25.96,55.07,1413.1,17.69,,,
+Chhattisgarh::khairagarh chhuikhadan gandai,Chhattisgarh,22,Khairagarh-Chhuikhadan-Gandai,khairagarh chhuikhadan gandai,759,,21.2373,82.0036,1,1,0,1,partial,71885,94,0,,Rice,176.94,11.24,225.28,6.97,0.59,0.46,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::kondagaon,Chhattisgarh,22,Kondagaon,kondagaon,643,722,19.7183,81.6464,1,1,1,1,complete,135516,628,50,4.2,Rice,217.18,19.14,223.21,6.97,0.52,0.45,24.11,66.47,1571.9,17.79,7.166231926869564,3.732051274897436,
+Chhattisgarh::korba,Chhattisgarh,22,Korba,korba,383,404,22.5531,82.6113,1,1,1,1,complete,157123,1054,92,6.01,Rice,183.84,18.05,262.74,7.0,0.49,0.45,25.24,60.27,1477.4,17.45,8.118916658072916,4.945786580780285,0.02
+Chhattisgarh::korea,Chhattisgarh,22,Koriya,korea,384,400,23.4795,82.1583,1,1,1,1,complete,59165,954,53,5.24,Rice,198.26,18.24,213.56,6.68,0.48,0.45,24.27,57.9,1363.5,17.54,7.333893696856323,4.433160623109091,
+Chhattisgarh::mahasamund,Chhattisgarh,22,Mahasamund,mahasamund,385,411,21.2021,82.5691,1,1,1,1,complete,157960,1055,49,6.42,Rice,185.59,17.61,256.61,6.93,0.48,0.45,25.82,61.57,1577.2,17.72,8.900166682657575,6.19056319602931,0.02
+Chhattisgarh::manendragarh chirmiri bharatpur,Chhattisgarh,22,Manendragarh-Chirmiri-Bharatpur(M C B),manendragarh chirmiri bharatpur,760,,21.2373,82.0036,1,1,0,1,partial,60620,91,0,,Rice,186.95,17.91,226.05,6.75,0.42,0.46,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::mohla manpur ambagarh chouki,Chhattisgarh,22,Mohla-Manpur-Ambagarh Chouki,mohla manpur ambagarh chouki,761,,21.2373,82.0036,1,1,0,1,partial,71924,90,0,,Rice,186.13,16.16,270.29,6.97,0.72,0.46,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::mungeli,Chhattisgarh,22,Mungeli,mungeli,647,717,22.2499,81.7318,1,1,1,1,complete,90890,554,16,5.6,Rice,296.57,15.79,291.42,7.01,0.39,0.45,25.22,56.9,1506.1,17.69,8.223388844372222,4.770833365933333,
+Chhattisgarh::narayanpur,Chhattisgarh,22,Narayanpur,narayanpur,637,415,19.5725,81.0918,1,1,0,1,partial,59556,594,0,,Rice,192.82,14.31,195.49,6.87,0.46,0.45,24.98,62.83,1603.1,17.79,,,
+Chhattisgarh::raigarh,Chhattisgarh,22,Raigarh,raigarh,386,403,21.999,83.2723,1,1,1,1,complete,217879,1103,167,5.98,Rice,276.38,14.05,190.4,6.9,0.48,0.45,25.88,61.57,1583.0,17.35,7.795601854331597,4.2544401035976565,0.02
+Chhattisgarh::raipur,Chhattisgarh,22,Raipur,raipur,387,410,21.2675,81.799,1,1,1,1,complete,143948,1101,143,4.37,Rice,202.5,16.91,202.85,6.99,0.56,0.45,26.21,59.83,1561.8,18.09,6.280424257416667,3.9894456913264196,0.02
+Chhattisgarh::rajnandgaon,Chhattisgarh,22,Rajnandgaon,rajnandgaon,388,408,20.9432,80.8107,1,1,1,1,complete,71965,1214,83,5.17,Rice,179.48,11.51,199.12,6.89,0.51,0.46,26.44,57.3,1343.6,18.11,7.3747380895547625,4.2052867646556376,0.075
+Chhattisgarh::sakti,Chhattisgarh,22,Sakti,sakti,762,,21.2373,82.0036,1,1,0,1,partial,94908,88,0,,Rice,187.72,18.97,222.79,6.87,0.62,0.45,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::sarangarh bilaigarh,Chhattisgarh,22,Sarangarh-Bilaigarh,sarangarh bilaigarh,763,,21.2373,82.0036,1,1,0,1,partial,83871,80,0,,Rice,194.52,20.6,266.07,6.92,0.43,0.46,25.94,61.47,1577.1,17.72,,,
+Chhattisgarh::sukma,Chhattisgarh,22,Sukma,sukma,642,723,18.2952,81.3805,1,1,0,1,partial,77787,499,0,,Rice,185.28,17.49,198.09,6.96,0.49,0.45,26.32,65.43,1475.7,17.61,,,
+Chhattisgarh::surajpur,Chhattisgarh,22,Surajpur,surajpur,648,715,23.3693,82.83,1,1,0,1,partial,153640,633,0,,Rice,175.67,13.76,207.77,6.82,0.39,0.45,24.18,59.7,1409.9,17.54,,,
+Chhattisgarh::surguja,Chhattisgarh,22,Surguja,surguja,389,401,22.9218,83.2487,1,1,1,1,complete,168010,1132,123,5.92,Rice,175.67,18.02,200.74,6.34,0.54,0.45,23.62,61.4,1516.3,17.36,8.425644950144928,5.234911598317536,0.043
+Chhattisgarh::kanker,Chhattisgarh,22,Uttar Bastar Kanker,kanker,381,413,20.1159,81.1123,1,1,1,1,complete,211163,1074,32,4.88,Rice,319.37,17.11,254.44,6.61,0.44,0.45,24.91,62.87,1583.0,18.07,5.780555529729167,3.3849509903490196,
+Dadra and Nagar Haveli and Daman and Diu::dadra and nagar haveli,Dadra and Nagar Haveli and Daman and Diu,38,Dadra and Nagar Haveli,dadra and nagar haveli,465,496,20.1977,73.0731,0,1,0,1,partial,0,429,0,,Rice,,,,,,,27.68,59.4,2160.5,18.95,,,
+Dadra and Nagar Haveli and Daman and Diu::daman,Dadra and Nagar Haveli and Daman and Diu,38,Daman,daman,463,495,20.4227,72.8531,0,1,0,1,partial,0,10,0,,Rice,,,,,,,27.82,59.3,1889.3,19.02,,,
+Dadra and Nagar Haveli and Daman and Diu::diu,Dadra and Nagar Haveli and Daman and Diu,38,Diu,diu,464,494,20.7331,70.9639,0,1,0,1,partial,0,10,0,,Bajra,,,,,,,27.54,72.43,659.0,20.01,,,
+Delhi::delhi,Delhi,07,Delhi,delhi,,,28.6466,77.1322,0,0,0,1,minimal,0,0,0,,,,,,,,,25.45,48.53,915.0,17.07,,,
+Goa::north goa,Goa,30,North Goa,north goa,551,585,15.5671,74.0298,1,1,1,1,complete,95402,287,65,6.29,Cashewnut,399.47,23.45,213.53,6.23,0.75,0.66,27.99,73.07,1602.7,18.95,6.951141002419231,4.286590111318469,0.023
+Goa::south goa,Goa,30,South Goa,south goa,552,586,15.2727,74.1451,1,1,1,1,complete,115571,249,56,5.57,Rice,345.97,14.77,210.87,6.37,0.85,0.56,,,,,6.945181828645454,5.411747748452252,
+Gujarat::ahmedabad,Gujarat,24,Ahmedabad,ahmedabad,438,474,22.8016,72.2258,1,1,1,1,complete,256810,826,41,28.11,Rice,190.78,33.06,305.94,7.01,0.58,0.52,28.36,48.5,643.9,19.56,21.31393944919192,13.912795724663978,
+Gujarat::amreli,Gujarat,24,Amreli,amreli,439,480,21.3905,71.2374,1,1,1,1,complete,333344,819,53,12.58,Cotton,208.72,31.77,286.4,7.02,0.6,0.65,27.91,52.8,623.4,19.63,16.043528374253547,8.729685163344445,0.02
+Gujarat::anand,Gujarat,24,Anand,anand,440,482,22.4969,72.7587,1,1,1,1,complete,194400,704,25,12.37,Rice,209.29,37.88,300.73,7.05,0.62,0.52,28.3,52.43,674.2,19.56,14.07003086412037,12.0032407303179,
+Gujarat::aravalli,Gujarat,24,Aravalli,aravalli,,725,23.4521,73.3109,0,0,1,1,partial,0,0,35,14.59,,,,,,,,27.81,47.77,596.6,19.57,14.81136359960606,,
+Gujarat::arvalli,Gujarat,24,Arvalli,arvalli,672,,22.3868,72.2495,1,1,0,1,partial,372060,421,0,,Groundnut,181.81,33.62,260.99,7.02,0.53,0.78,28.3,52.43,674.2,19.56,,,
+Gujarat::banaskantha,Gujarat,24,Banaskantha,banaskantha,441,469,24.2468,72.1048,1,1,1,1,complete,649343,879,52,48.47,Bajra,179.76,35.63,274.67,7.04,0.53,0.71,,,,,44.75198343545333,39.203374155453254,0.02
+Gujarat::broach,Gujarat,24,Bharuch,broach,442,488,21.7867,72.9434,1,1,1,1,complete,330384,900,36,5.07,Sugarcane,192.66,22.09,262.62,7.01,0.69,0.65,28.4,52.8,859.9,19.49,6.947824071421296,4.4010087858135964,
+Gujarat::bhavanagar,Gujarat,24,Bhavnagar,bhavanagar,443,481,21.6671,71.9552,1,1,1,1,complete,376435,841,51,10.66,Cotton,181.2,21.77,315.0,7.0,0.69,1.35,,,,,14.3985284499539,7.2979255453563825,
+Gujarat::botad,Gujarat,24,Botad,botad,676,726,22.0784,71.6943,1,1,0,1,partial,104460,357,0,,Cotton,252.66,20.62,312.87,7.0,0.79,0.92,28.49,50.93,648.8,19.67,,,
+Gujarat::chhota udaipur,Gujarat,24,Chhota Udaipur,chhota udaipur,,731,22.2472,73.8892,0,0,1,1,partial,0,0,17,9.84,,,,,,,,27.79,51.97,736.0,19.57,9.90468753565625,,
+Gujarat::chhotaudepur,Gujarat,24,Chhotaudepur,chhotaudepur,668,,22.3868,72.2495,1,1,0,1,partial,479592,390,0,,Cotton,231.54,17.79,259.76,7.01,0.81,0.49,28.3,52.43,674.2,19.56,,,
+Gujarat::dahod,Gujarat,24,Dahod,dahod,445,485,22.8828,74.1169,1,1,1,1,complete,374312,607,25,5.6,Maize,211.56,30.54,229.67,7.0,0.56,1.3,26.76,51.83,647.7,19.18,8.237852576073719,4.699839765330128,0.02
+Gujarat::dang,Gujarat,24,Dang,dang,,489,20.8479,73.7442,0,0,1,1,partial,0,0,28,3.92,,,,,,,,27.09,55.23,1193.5,18.95,6.505243042510416,1.9787152770104166,
+Gujarat::dangs,Gujarat,24,Dangs,dangs,444,,22.3868,72.2495,1,1,0,1,partial,166104,493,0,,Rice,263.65,26.17,228.13,6.98,0.67,0.47,28.3,52.43,674.2,19.56,,,
+Gujarat::devbhumi dwarka,Gujarat,24,Devbhumi Dwarka,devbhumi dwarka,674,728,22.1093,69.5114,1,1,1,1,complete,135648,275,34,12.27,Groundnut,296.37,35.3,213.28,7.04,0.57,1.59,27.12,65.77,234.7,19.91,12.184333368016667,,
+Gujarat::gandhinagar,Gujarat,24,Gandhinagar,gandhinagar,446,473,23.2236,72.7252,1,1,1,1,complete,155530,788,23,89.21,Wheat,180.99,37.75,305.22,7.01,0.6,0.55,,,,,93.25572229907779,88.34955548335,
+Gujarat::gir somnath,Gujarat,24,Gir Somnath,gir somnath,675,729,20.9576,70.8436,1,1,0,1,partial,189584,323,0,,Groundnut,263.86,21.52,186.42,7.01,0.56,1.46,27.18,62.53,566.8,20.01,,,
+Gujarat::jamnagar,Gujarat,24,Jamnagar,jamnagar,447,477,22.3251,70.2259,1,1,1,1,complete,182726,817,54,5.69,Groundnut,268.21,32.49,235.37,7.04,0.55,1.03,,,,,9.64240195704902,3.4332870515570986,0.02
+Gujarat::junagadh,Gujarat,24,Junagadh,junagadh,448,479,21.3928,70.4775,1,1,1,1,complete,280201,849,60,9.08,Groundnut,214.81,31.5,269.93,7.0,0.61,0.59,27.65,55.27,525.1,19.64,14.137486546137097,5.945066144480159,0.02
+Gujarat::kheda,Gujarat,24,Kheda,kheda,450,483,22.8368,73.0023,1,1,1,1,complete,280279,1081,23,10.39,Rice,189.97,34.59,276.4,7.06,0.6,0.64,28.12,49.4,646.5,19.57,12.686041534329862,9.297210142518116,
+Gujarat::kutch,Gujarat,24,Kutch,kutch,449,468,23.8206,70.3302,1,1,1,1,complete,480911,761,76,14.37,Castorseed,229.13,28.8,289.88,7.09,0.55,0.91,28.44,45.53,327.3,19.52,15.700471089425122,12.69829435566276,0.043
+Gujarat::mahisagar,Gujarat,24,Mahisagar,mahisagar,669,730,23.1885,73.6417,1,1,0,1,partial,327533,441,0,,Maize,211.47,28.28,295.8,7.04,0.61,0.69,27.74,50.07,642.2,19.57,,,
+Gujarat::mehsana,Gujarat,24,Mehsana,mehsana,451,471,23.6182,72.4308,1,1,1,1,complete,324432,953,38,55.01,Castorseed,182.44,28.71,233.96,7.07,0.56,0.55,28.15,46.7,604.3,19.56,50.92951288874371,43.79315008893334,
+Gujarat::morbi,Gujarat,24,Morbi,morbi,673,727,22.8133,70.8992,1,1,0,1,partial,186996,363,0,,Groundnut,267.98,35.82,267.25,7.03,0.57,0.51,28.02,52.23,371.9,19.6,,,
+Gujarat::narmada,Gujarat,24,Narmada,narmada,452,487,21.7159,73.6832,1,1,1,1,complete,275256,689,25,8.78,Cotton,257.82,29.25,254.02,7.0,0.81,0.46,27.74,53.8,909.2,19.31,11.723876682492754,7.47974636764855,
+Gujarat::navsari,Gujarat,24,Navsari,navsari,453,490,20.819,73.1495,1,1,1,1,complete,202616,576,29,4.94,Rice,211.95,37.3,305.14,7.01,0.58,0.49,28.17,57.77,1611.8,18.95,6.925615976163043,3.548333343050725,0.13
+Gujarat::panchmahal,Gujarat,24,Panchmahal,panchmahal,454,484,22.7385,73.631,1,1,0,1,partial,321789,1076,0,,Maize,253.53,24.39,227.74,7.01,0.82,0.5,28.04,50.17,672.4,19.57,,,
+Gujarat::patan,Gujarat,24,Patan,patan,455,470,23.7956,71.8262,1,1,1,1,complete,281948,588,32,55.88,Castorseed,178.49,32.31,311.34,7.03,0.57,1.23,28.35,45.1,466.3,19.87,68.66833312910494,63.29065207416304,
+Gujarat::porbandar,Gujarat,24,Porbandar,porbandar,456,478,21.6949,69.8224,1,1,1,1,complete,83472,475,29,7.26,Groundnut,196.76,28.59,316.89,7.0,0.68,1.18,,,,,11.836206950195402,4.054252895718391,0.023
+Gujarat::rajkot,Gujarat,24,Rajkot,rajkot,457,476,22.0469,70.7494,1,1,1,1,complete,334221,850,53,7.1,Groundnut,219.06,37.59,308.51,6.94,0.54,0.71,27.68,53.2,463.0,19.6,10.261603787644654,4.247483650498366,
+Gujarat::sabarkantha,Gujarat,24,Sabarkantha,sabarkantha,458,472,23.915,73.0495,1,1,1,1,complete,347141,885,58,10.72,Groundnut,175.57,35.91,254.79,7.01,0.47,0.56,27.21,46.27,539.1,19.57,15.409151793278273,9.396458354919643,
+Gujarat::surat,Gujarat,24,Surat,surat,459,492,21.2413,73.1122,1,1,1,1,complete,365938,1031,54,5.25,Sugarcane,212.94,35.09,267.8,7.01,0.63,0.62,28.17,57.77,1611.8,19.31,7.772159123626893,4.103918447781915,
+Gujarat::surendra nagar,Gujarat,24,Surendranagar,surendra nagar,460,475,22.8864,71.6286,1,1,1,1,complete,311572,786,48,8.21,Cotton,251.6,28.83,271.58,7.0,0.54,0.58,28.46,48.63,576.5,19.67,8.542404781019048,4.650675703707207,0.0215
+Gujarat::tapi,Gujarat,24,Tapi,tapi,641,493,21.1691,73.7361,1,1,0,1,partial,221515,577,0,,Rice,205.82,34.34,278.47,7.0,0.66,0.45,27.09,55.23,1193.5,19.31,,,
+Gujarat::baroda,Gujarat,24,Vadodara,baroda,461,486,22.2877,73.242,1,1,1,1,complete,360600,1082,54,11.3,Cotton,223.33,27.59,270.43,7.01,0.75,0.57,28.32,50.97,705.9,19.57,13.823961967143275,10.518121227542425,0.02
+Gujarat::valsad,Gujarat,24,Valsad,valsad,462,491,20.3873,73.0752,1,1,1,1,complete,247820,578,19,4.47,Rice,254.42,34.17,251.17,6.99,0.62,0.45,27.82,59.3,1889.3,18.95,7.15607842517647,3.848703707412037,
+Gujarat::vav tharad,Gujarat,24,Vav-Tharad,vav tharad,,746,24.2708,71.7084,0,0,0,1,minimal,0,0,0,,,,,,,,,28.27,42.97,391.1,19.96,,,
+Haryana::ambala,Haryana,06,Ambala,ambala,58,070,30.3387,76.9256,1,1,1,1,complete,523319,541,49,15.84,Rice,175.0,26.75,165.57,7.03,0.41,0.45,23.85,51.13,1137.5,17.92,14.016979037381944,14.144122658577672,0.13
+Haryana::bhiwani,Haryana,06,Bhiwani,bhiwani,59,081,28.757,75.8976,1,1,1,1,complete,580951,581,46,15.17,Rapeseed & Mustard,175.0,23.58,185.73,7.08,0.47,0.48,26.3,42.07,487.5,18.57,13.963466602626667,10.86497155713546,
+Haryana::charkhi dadri,Haryana,06,Charkhi Dadri,charkhi dadri,701,765,28.5831,76.1852,1,1,1,1,complete,124623,156,13,13.98,Bajra,0.0,23.8,200.31,7.04,0.38,0.48,26.01,44.23,649.0,17.39,12.335000008799998,14.987250047499998,
+Haryana::faridabad,Haryana,06,Faridabad,faridabad,60,088,28.3596,77.3098,1,1,1,1,complete,45000,486,17,23.49,Wheat,175.0,14.47,293.12,7.33,0.34,0.46,25.25,50.7,1041.6,17.07,22.582381107261906,25.906770931333334,
+Haryana::fatehabad,Haryana,06,Fatehabad,fatehabad,61,078,29.5465,75.558,1,1,1,1,complete,377132,573,38,21.31,Wheat,175.0,33.43,266.09,7.01,0.6,0.51,26.07,42.93,488.0,17.47,19.058555460688886,27.2277583648725,0.13
+Haryana::gurugram,Haryana,06,Gurugram,gurugram,62,086,28.3557,76.9889,1,1,1,1,complete,70780,493,35,27.62,Bajra,175.0,11.08,189.33,7.11,0.41,0.51,25.45,48.53,915.0,17.39,28.356547665071428,27.3517238805,
+Haryana::hissar,Haryana,06,Hisar,hissar,63,080,29.2026,75.8401,1,1,1,1,complete,524624,597,54,7.38,Wheat,175.0,30.55,172.16,7.0,0.36,0.46,26.3,42.07,487.5,17.47,7.940060592184849,7.549751948763953,
+Haryana::jhajjar,Haryana,06,Jhajjar,jhajjar,64,083,28.6241,76.6851,1,1,1,1,complete,706755,523,31,3.63,Wheat,175.0,29.19,194.81,7.04,0.38,0.57,25.45,48.53,915.0,17.39,3.3783333612246373,2.256458338605208,
+Haryana::jind,Haryana,06,Jind,jind,65,077,29.4566,76.3482,1,1,1,1,complete,382651,496,69,15.59,Wheat,0.0,16.53,300.28,7.0,0.34,0.47,25.52,46.17,652.3,17.11,15.982123568731183,16.765628657094762,
+Haryana::kaithal,Haryana,06,Kaithal,kaithal,66,073,29.8178,76.4284,1,1,1,1,complete,604985,508,55,25.39,Wheat,175.0,31.13,193.22,7.14,0.73,1.15,25.19,47.6,696.4,17.11,28.00010416800347,27.75417836866279,
+Haryana::karnal,Haryana,06,Karnal,karnal,67,074,29.7033,76.9157,1,1,1,1,complete,324617,579,81,20.27,Wheat,175.0,25.71,296.75,7.07,0.43,0.45,24.85,50.6,982.5,17.11,21.384658089463674,22.196717273670238,0.13
+Haryana::kurukshetra,Haryana,06,Kurukshetra,kurukshetra,68,072,30.0397,76.7754,1,1,1,1,complete,555566,514,92,39.27,Rice,213.81,31.29,244.77,7.08,0.39,0.47,24.58,51.6,1060.9,17.92,39.53796504331395,40.79922011338691,0.13
+Haryana::mahendragarh,Haryana,06,Mahendragarh,mahendragarh,69,084,28.1294,76.1102,1,1,1,1,complete,314529,474,23,34.88,Bajra,175.29,19.8,139.7,7.09,0.41,0.52,25.83,44.3,649.4,17.39,26.47636373530303,34.438958309041666,0.13
+Haryana::nuh,Haryana,06,Nuh,nuh,604,087,28.0045,77.0513,1,1,1,1,complete,687385,384,25,11.21,Wheat,175.0,30.68,201.95,7.06,0.35,1.27,25.71,47.53,791.5,17.07,8.966470575823529,11.906230821252564,
+Haryana::palwal,Haryana,06,Palwal,palwal,619,089,28.0615,77.3607,1,1,1,1,complete,261211,304,30,10.43,Wheat,0.0,32.23,272.1,7.0,0.34,0.48,25.61,49.9,888.9,17.07,10.037948707743588,11.221508336325833,
+Haryana::panchkula,Haryana,06,Panchkula,panchkula,70,069,30.7067,76.9385,1,1,1,1,complete,172930,571,38,17.42,Wheat,175.0,27.17,205.96,7.03,0.39,0.47,23.85,51.13,1137.5,17.92,13.945858551550506,12.64444821553908,
+Haryana::panipat,Haryana,06,Panipat,panipat,71,075,29.3349,76.9241,1,1,1,1,complete,176357,548,40,19.44,Wheat,175.0,26.55,190.28,7.01,0.65,0.48,,,,,18.37919199839899,21.733259834769118,
+Haryana::rewari,Haryana,06,Rewari,rewari,72,085,28.2534,76.5721,1,1,1,1,complete,582589,526,31,20.27,Bajra,0.0,26.68,133.47,7.02,0.35,0.52,25.45,48.53,915.0,17.39,18.222272778924243,29.570955349344445,
+Haryana::rohtak,Haryana,06,Rohtak,rohtak,73,082,28.889,76.4786,1,1,1,1,complete,147751,495,36,3.69,Wheat,175.0,31.0,197.64,7.0,0.4,1.28,25.79,45.57,649.4,17.39,3.8108080719848485,4.075300013963333,
+Haryana::sirsa,Haryana,06,Sirsa,sirsa,74,079,29.6361,74.8961,1,1,1,1,complete,907152,593,69,14.77,Wheat,194.54,18.89,233.01,7.09,0.39,0.5,26.54,40.27,418.3,17.78,14.119685498613206,13.796963375724333,0.13
+Haryana::sonipat,Haryana,06,Sonipat,sonipat,75,076,29.0514,76.8669,1,1,1,1,complete,254099,536,70,10.68,Wheat,175.0,19.06,210.0,7.03,0.48,0.58,25.19,49.53,985.3,17.11,10.559166628744624,11.617672260125,
+Haryana::yamunanagar,Haryana,06,Yamunanagar,yamunanagar,76,071,30.2453,77.2823,1,1,1,1,complete,359793,559,34,14.35,Wheat,175.0,26.94,126.49,7.0,0.35,0.45,24.13,53.5,1394.9,17.39,16.26329276007724,13.36218917949054,0.13
+Himachal Pradesh::bilaspur,Himachal Pradesh,02,Bilaspur,bilaspur,15,030,31.3761,76.6455,1,1,0,1,partial,65273,575,0,,Maize,362.55,16.81,181.31,7.0,0.6,0.45,,,,,,,
+Himachal Pradesh::chamba,Himachal Pradesh,02,Chamba,chamba,16,023,32.7032,76.3638,1,1,0,1,partial,35418,602,0,,Maize,352.91,15.8,154.34,7.0,0.92,0.45,11.28,60.93,1730.3,15.52,,,
+Himachal Pradesh::hamirpur,Himachal Pradesh,02,Hamirpur,hamirpur,17,028,31.6753,76.5361,1,1,1,1,complete,72873,473,6,5.53,Maize,380.74,21.12,203.53,7.0,0.75,0.45,23.57,51.23,1244.0,17.4,5.210833360625,5.124500039711111,
+Himachal Pradesh::kangra,Himachal Pradesh,02,Kangra,kangra,18,024,32.1298,76.3175,1,1,1,1,complete,174859,710,49,3.5,Wheat,286.24,22.93,275.82,6.98,0.86,0.45,19.65,53.87,1624.8,15.52,5.127716027574074,3.4015238206666667,
+Himachal Pradesh::kinnaur,Himachal Pradesh,02,Kinnaur,kinnaur,19,034,31.5373,78.4521,1,1,0,1,partial,16806,275,0,,Peas & Beans (Pulses),192.42,32.3,323.32,7.0,0.91,0.45,-4.2,68.93,571.9,17.64,,,
+Himachal Pradesh::kullu,Himachal Pradesh,02,Kullu,kullu,20,026,31.8658,77.4306,1,1,1,1,complete,80687,613,3,2.62,Maize,176.25,31.98,243.62,6.96,0.89,0.46,-0.52,72.7,826.6,16.1,4.424999962333334,2.5377777781944446,
+Himachal Pradesh::lahaul and spiti,Himachal Pradesh,02,Lahaul and Spiti,lahaul and spiti,21,025,32.5666,77.5314,1,1,0,1,partial,18464,202,0,,Potato,175.39,34.62,266.58,7.0,0.91,0.46,-7.18,75.77,759.7,18.34,,,
+Himachal Pradesh::mandi,Himachal Pradesh,02,Mandi,mandi,22,027,31.6394,76.9598,1,1,1,1,complete,124046,726,9,3.12,Wheat,183.96,19.57,237.5,6.98,0.86,0.45,18.58,54.67,1182.9,17.4,4.137916589791667,3.101222226162963,
+Himachal Pradesh::shimla,Himachal Pradesh,02,Shimla,shimla,23,033,31.2329,77.6852,1,1,0,1,partial,85457,726,0,,Wheat,175.54,24.55,284.62,6.98,0.91,0.45,14.79,57.9,1116.7,16.1,,,
+Himachal Pradesh::sirmaur,Himachal Pradesh,02,Sirmaur,sirmaur,24,032,30.6396,77.401,1,1,1,1,complete,44740,725,17,9.39,Wheat,322.8,22.56,279.23,7.0,0.89,0.46,21.49,53.1,1381.6,17.39,12.151944465361112,9.32377188938421,
+Himachal Pradesh::solan,Himachal Pradesh,02,Solan,solan,25,031,31.0545,76.8973,1,1,1,1,complete,59595,638,16,10.79,Wheat,175.0,25.02,214.58,6.99,0.84,0.52,20.88,53.6,1130.2,17.4,15.019242569030302,11.09823817237262,
+Himachal Pradesh::una,Himachal Pradesh,02,Una,una,26,029,31.5918,76.2175,1,1,1,1,complete,43789,567,38,7.33,Wheat,332.54,16.35,155.36,7.0,0.53,0.45,23.57,51.23,1244.0,17.4,7.595322545290323,5.817598035539215,
+Jammu and Kashmir::anantnag,Jammu and Kashmir,01,Anantnag,anantnag,1,014,33.8691,75.2966,1,1,1,1,complete,119697,289,1,12.8,Rice,422.85,22.74,236.92,6.99,0.77,0.48,9.21,57.73,781.6,15.32,,15.30000019,
+Jammu and Kashmir::bandipora,Jammu and Kashmir,01,Bandipora,bandipora,623,009,34.4286,74.8388,1,1,1,1,complete,101219,222,1,2.57,Rice,263.2,29.75,244.23,7.05,0.8,0.46,3.32,67.27,752.5,15.66,,,
+Jammu and Kashmir::baramulla,Jammu and Kashmir,01,Baramulla,baramulla,3,008,34.1785,74.3223,1,1,1,1,complete,220670,277,20,2.31,Rice,323.06,31.56,232.52,6.99,0.63,0.45,11.38,60.97,984.0,15.66,1.8668421257456138,2.656750035225,
+Jammu and Kashmir::budgam,Jammu and Kashmir,01,Budgam,budgam,2,002,33.8891,74.6295,1,1,0,1,partial,109860,360,0,,Rice,309.95,32.24,207.05,7.0,0.78,0.46,11.38,60.97,984.0,15.68,,,
+Jammu and Kashmir::doda,Jammu and Kashmir,01,Doda,doda,4,016,33.0864,75.7174,1,1,0,1,partial,60504,364,0,,Maize,362.9,17.76,197.29,7.0,0.55,0.45,13.25,59.0,1279.1,15.32,,,
+Jammu and Kashmir::ganderbal,Jammu and Kashmir,01,Ganderbal,ganderbal,626,011,34.2769,75.0871,1,1,0,1,partial,58104,129,0,,Rice,427.21,29.9,258.65,6.99,0.9,0.52,3.32,67.27,752.5,16.22,,,
+Jammu and Kashmir::jammu,Jammu and Kashmir,01,Jammu,jammu,5,021,32.7911,74.7522,1,1,1,1,complete,85291,549,117,6.1,Wheat,305.52,18.35,220.29,7.0,0.47,0.45,18.69,55.0,1244.9,17.41,7.544451738001461,5.813028739137644,
+Jammu and Kashmir::kathua,Jammu and Kashmir,01,Kathua,kathua,7,007,32.5882,75.5679,1,1,1,1,complete,75040,568,57,4.93,Wheat,407.66,33.38,187.7,6.96,0.68,0.46,19.85,54.0,1649.1,16.82,6.984952825743711,4.532830180072327,0.043
+Jammu and Kashmir::kishtwar,Jammu and Kashmir,01,Kishtwar,kishtwar,620,018,33.5269,76.0166,1,1,0,1,partial,22848,241,0,,Maize,377.6,19.33,198.67,7.0,0.63,0.6,-2.72,73.77,774.9,17.09,,,
+Jammu and Kashmir::kulgam,Jammu and Kashmir,01,Kulgam,kulgam,622,015,33.6227,74.8242,1,1,0,1,partial,105603,211,0,,Rice,252.13,35.7,177.65,6.84,0.81,1.08,10.85,61.67,944.7,15.68,,,
+Jammu and Kashmir::kupwara,Jammu and Kashmir,01,Kupwara,kupwara,8,001,34.5082,74.1984,1,1,1,1,complete,140638,111,23,3.23,Rice,359.41,35.84,195.71,6.98,0.87,0.79,8.95,61.07,943.2,15.66,3.2398550172608696,3.30416661,
+Jammu and Kashmir::mirpur,Jammu and Kashmir,01,Mirpur,mirpur,,991,33.2277,74.0037,0,0,0,1,minimal,0,0,0,,,,,,,,,23.92,53.1,1269.2,15.68,,,
+Jammu and Kashmir::muzaffarabad,Jammu and Kashmir,01,Muzaffarabad,muzaffarabad,,992,34.5658,73.9745,0,0,0,1,minimal,0,0,0,,,,,,,,,10.71,62.0,1226.7,15.59,,,
+Jammu and Kashmir::poonch,Jammu and Kashmir,01,Poonch,poonch,10,,33.6108,74.8558,1,1,0,1,partial,44781,217,0,,Wheat,568.25,27.94,287.34,7.0,0.88,0.56,10.85,61.67,944.7,15.68,,,
+Jammu and Kashmir::pulwama,Jammu and Kashmir,01,Pulwama,pulwama,11,012,33.9393,75.0029,1,1,1,1,complete,83064,311,6,5.09,Rapeseed & Mustard,368.12,26.23,233.35,6.99,0.85,0.57,9.21,57.73,781.6,15.32,5.735833410333333,6.02125003275,
+Jammu and Kashmir::punch,Jammu and Kashmir,01,Punch,punch,,005,33.7634,74.0391,0,0,0,1,minimal,0,0,0,,,,,,,,,14.67,61.5,1206.3,15.68,,,
+Jammu and Kashmir::rajouri,Jammu and Kashmir,01,Rajouri,rajouri,12,006,33.2955,74.3667,1,1,1,1,complete,93315,316,34,2.64,Wheat,544.68,18.39,195.63,7.0,0.86,0.45,14.94,60.23,1110.4,15.68,4.196666660112613,2.249211709921171,
+Jammu and Kashmir::ramban,Jammu and Kashmir,01,Ramban,ramban,621,017,33.3021,75.1902,1,1,0,1,partial,30166,94,0,,Maize,438.88,17.98,201.68,7.03,0.72,0.45,10.85,61.67,944.7,15.32,,,
+Jammu and Kashmir::reasi,Jammu and Kashmir,01,Reasi,reasi,627,020,33.2194,74.8685,1,1,1,1,complete,37179,236,6,2.43,Wheat,561.52,16.29,143.86,7.0,0.86,0.45,18.69,55.0,1244.9,15.68,3.549166686166666,2.0391666491388887,
+Jammu and Kashmir::samba,Jammu and Kashmir,01,Samba,samba,624,022,32.5788,75.0842,1,1,0,1,partial,28550,252,0,,Wheat,241.96,20.18,189.55,7.0,0.37,0.45,23.4,52.27,1415.1,16.82,,,
+Jammu and Kashmir::shopian,Jammu and Kashmir,01,Shopian,shopian,625,,33.6108,74.8558,1,1,0,1,partial,88456,97,0,,Maize,306.56,19.3,190.57,6.85,0.84,0.46,10.85,61.67,944.7,15.68,,,
+Jammu and Kashmir::shopiyan,Jammu and Kashmir,01,Shopiyan,shopiyan,,013,33.7471,74.8508,0,0,0,1,minimal,0,0,0,,,,,,,,,10.85,61.67,944.7,15.68,,,
+Jammu and Kashmir::srinagar,Jammu and Kashmir,01,Srinagar,srinagar,13,010,34.1346,74.8976,1,1,1,1,complete,45056,316,5,5.81,Rice,365.85,35.54,274.74,7.08,0.69,0.53,9.21,57.73,781.6,15.66,6.8009998319000005,4.640416636125,
+Jammu and Kashmir::udhampur,Jammu and Kashmir,01,Udhampur,udhampur,14,019,32.8991,75.2994,1,1,1,1,complete,46690,496,26,3.11,Wheat,436.57,21.15,153.29,7.0,0.7,0.45,18.69,55.0,1244.9,16.82,4.4397916630625005,2.843630957997024,
+Jharkhand::bokaro,Jharkhand,20,Bokaro,bokaro,322,355,23.7256,86.0071,1,1,1,1,complete,64552,447,16,4.41,Rice,245.52,26.52,190.17,6.02,0.47,0.45,24.7,67.7,1390.2,16.2,6.418510462164583,3.331088895938889,
+Jharkhand::chatra,Jharkhand,20,Chatra,chatra,323,347,24.1143,84.9189,1,1,1,1,complete,261523,488,15,5.85,Rice,288.31,24.3,226.35,6.65,0.43,0.45,23.91,63.9,1304.1,17.28,7.865955587115555,5.183777827638889,
+Jharkhand::deoghar,Jharkhand,20,Deoghar,deoghar,324,350,24.329,86.7472,1,1,1,1,complete,258534,445,11,5.48,Rice,312.74,20.93,194.7,6.75,0.61,0.45,24.69,67.4,1337.0,16.41,7.497583344763333,4.077083314126666,
+Jharkhand::dhanbad,Jharkhand,20,Dhanbad,dhanbad,325,354,23.8261,86.4832,1,1,1,1,complete,119988,340,22,4.68,Rice,253.49,20.16,191.87,6.16,0.61,0.61,24.39,67.43,1260.9,16.2,6.244924239068939,3.701261909612698,
+Jharkhand::dumka,Jharkhand,20,Dumka,dumka,326,362,24.3262,87.2035,1,1,1,1,complete,283924,527,29,4.57,Rice,246.96,15.59,145.51,6.34,0.53,0.48,25.09,67.5,1350.0,15.68,5.894613109094047,4.015922624920238,
+Jharkhand::east singhbhum,Jharkhand,20,East Singhbhum,east singhbhum,,357,22.5901,86.4573,0,0,1,1,partial,0,0,17,5.08,,,,,,,,25.03,69.2,1907.0,16.2,7.698690454761905,4.3837499805,
+Jharkhand::east singhbum,Jharkhand,20,East Singhbum,east singhbum,327,,23.7742,85.7632,1,1,0,1,partial,267737,475,0,,Rice,275.22,24.14,188.8,6.32,0.56,0.45,23.74,67.17,1241.2,16.26,,,
+Jharkhand::garhwa,Jharkhand,20,Garhwa,garhwa,328,346,24.0849,83.7054,1,1,1,1,complete,196454,489,11,4.68,Rice,225.12,20.65,172.12,6.95,0.54,0.47,,,,,6.5524545453,3.91377273815,
+Jharkhand::giridih,Jharkhand,20,Giridih,giridih,329,349,24.29,86.1185,1,1,1,1,complete,269270,505,18,5.02,Rice,254.88,21.74,173.97,6.61,0.61,0.47,24.37,66.13,1171.5,16.41,7.276916622601852,3.146629616233333,0.02
+Jharkhand::godda,Jharkhand,20,Godda,godda,330,351,24.8466,87.3222,1,1,1,1,complete,213901,496,19,4.8,Rice,251.6,31.97,179.64,6.4,0.54,0.47,25.2,66.47,1284.4,15.68,6.198072939576042,3.752824084360185,
+Jharkhand::gumla,Jharkhand,20,Gumla,gumla,331,366,23.1263,84.5062,1,1,1,1,complete,212579,503,30,3.63,Rice,296.03,19.3,189.59,6.47,0.57,0.45,23.08,64.6,1586.7,17.03,5.4549747527065655,2.6766262599580806,
+Jharkhand::hazaribagh,Jharkhand,20,Hazaribagh,hazaribagh,332,360,24.0803,85.415,1,1,1,1,complete,129330,528,33,5.02,Rice,223.52,18.71,198.53,6.05,0.66,0.5,23.74,67.17,1241.2,16.64,7.455223989222396,4.311848471010101,0.02
+Jharkhand::jamtara,Jharkhand,20,Jamtara,jamtara,333,363,23.9918,86.9239,1,1,0,1,partial,113514,361,0,,Rice,259.56,23.51,139.25,6.12,0.57,0.47,24.88,68.6,1423.6,16.2,,,
+Jharkhand::khunti,Jharkhand,20,Khunti,khunti,606,365,22.9394,85.2436,1,1,0,1,partial,74578,364,0,,Rice,353.75,18.23,187.43,6.56,0.62,0.45,23.59,65.03,1668.6,16.27,,,
+Jharkhand::koderma,Jharkhand,20,Koderma,koderma,334,348,24.5311,85.63,1,1,0,1,partial,43747,477,0,,Rice,352.13,17.56,187.48,6.89,0.63,0.46,24.33,65.1,1100.2,16.64,,,
+Jharkhand::latehar,Jharkhand,20,Latehar,latehar,335,359,23.6699,84.4711,1,1,0,1,partial,163689,412,0,,Rice,353.0,16.64,210.81,6.56,0.6,0.45,22.9,64.07,1470.7,17.03,,,
+Jharkhand::lohardaga,Jharkhand,20,Lohardaga,lohardaga,336,356,23.4822,84.6723,1,1,1,1,complete,167246,492,14,5.72,Rice,297.02,22.54,151.78,6.54,0.58,0.45,22.9,64.07,1470.7,17.03,8.200000010640476,4.590595228401191,
+Jharkhand::pakur,Jharkhand,20,Pakur,pakur,337,353,24.5616,87.6628,1,1,1,1,complete,121113,461,11,4.01,Rice,322.87,17.92,183.52,6.54,0.67,0.56,25.09,67.5,1350.0,15.68,5.7777949037679495,3.4405641212551283,
+Jharkhand::palamu,Jharkhand,20,Palamu,palamu,338,358,24.223,84.2283,1,1,0,1,partial,144278,540,0,,Maize,295.28,24.38,205.07,6.92,0.67,0.46,24.87,60.67,1303.3,17.28,,,
+Jharkhand::ramgarh,Jharkhand,20,Ramgarh,ramgarh,607,361,23.64,85.5617,1,1,0,1,partial,29346,341,0,,Rice,251.02,23.88,183.54,6.47,0.61,0.45,24.03,65.77,1424.1,16.26,,,
+Jharkhand::ranchi,Jharkhand,20,Ranchi,ranchi,339,364,23.3341,85.3207,1,1,1,1,complete,103329,511,95,5.15,Rice,291.68,21.72,196.51,6.28,0.53,0.45,24.03,65.77,1424.1,16.26,8.124124988561833,3.5979964543946807,
+Jharkhand::sahebganj,Jharkhand,20,Sahebganj,sahebganj,340,,23.7742,85.7632,1,1,1,1,complete,173767,427,18,4.28,Rice,372.32,33.54,194.61,6.97,0.79,0.5,23.74,67.17,1241.2,16.26,5.385333344790196,3.7006296352935184,
+Jharkhand::sahibganj,Jharkhand,20,Sahibganj,sahibganj,,352,25.0409,87.6854,0,0,0,1,minimal,0,0,0,,,,,,,,,25.2,66.47,1284.4,15.64,,,
+Jharkhand::saraikela kharsawan,Jharkhand,20,Saraikela-Kharsawan,saraikela kharsawan,341,369,22.8159,85.8996,1,1,0,1,partial,235147,417,0,,Rice,226.23,21.17,193.7,6.06,0.51,0.45,24.64,65.23,1647.1,16.27,,,
+Jharkhand::simdega,Jharkhand,20,Simdega,simdega,342,367,22.6107,84.5735,1,1,0,1,partial,163502,435,0,,Rice,276.51,20.5,216.7,6.31,0.54,0.45,24.82,63.3,1628.6,17.2,,,
+Jharkhand::west singhbhum,Jharkhand,20,West Singhbhum,west singhbhum,343,368,22.4009,85.5597,1,1,1,1,complete,259453,472,21,3.92,Rice,307.67,22.41,184.96,6.5,0.66,0.45,24.87,66.0,1852.3,16.27,6.255375006695834,2.7692592458750003,
+Karnataka::bagalkote,Karnataka,29,Bagalkote,bagalkote,524,556,16.1911,75.6532,1,1,1,1,complete,399397,1532,39,8.69,Sugarcane,250.74,26.7,240.6,7.06,0.45,0.49,26.74,56.27,508.9,19.63,8.36557142444762,6.3479027456152775,
+Karnataka::bellary,Karnataka,29,Ballari,bellary,528,565,15.1284,76.5229,1,1,1,1,complete,254643,1879,52,7.15,Rice,382.99,22.99,195.08,7.11,0.72,0.52,26.32,60.5,551.7,19.69,7.720290681296511,6.341027123313565,0.023
+Karnataka::belgaum,Karnataka,29,Belagavi,belgaum,527,555,16.1615,74.853,1,1,0,1,partial,310907,1927,0,,Sugarcane,190.15,21.67,227.7,7.16,0.37,0.46,25.81,60.4,657.8,19.28,,,
+Karnataka::bengaluru rural,Karnataka,29,Bengaluru Rural,bengaluru rural,526,583,13.1706,77.5898,1,1,1,1,complete,172745,1584,62,8.3,Ragi,187.92,29.39,196.02,6.66,0.42,0.5,24.9,62.53,611.4,19.76,9.041024563009563,6.943713075652733,0.023
+Karnataka::bengaluru south,Karnataka,29,Bengaluru South,bengaluru south,631,,14.4028,76.3131,1,1,0,1,partial,212566,956,0,,Ragi,353.12,31.44,163.92,6.86,0.55,0.51,26.0,60.83,535.5,19.95,,,
+Karnataka::bengaluru urban,Karnataka,29,Bengaluru Urban,bengaluru urban,525,572,12.9084,77.5946,1,1,1,1,complete,82343,1385,53,11.01,Ragi,186.47,27.88,192.83,6.83,0.42,0.52,24.9,62.53,611.4,19.72,9.584851868503703,8.558891290644203,
+Karnataka::bidar,Karnataka,29,Bidar,bidar,529,558,18.0057,77.2146,1,1,1,1,complete,356790,1561,45,7.85,Soybean,292.44,17.73,328.0,7.0,0.59,0.46,,,,,10.048003459447918,6.410569428704167,0.023
+Karnataka::chamarajanagar,Karnataka,29,Chamarajanagara,chamarajanagar,531,578,11.9681,77.1083,1,1,1,1,complete,291985,1754,34,7.74,Maize,417.3,28.51,184.74,7.01,0.56,0.49,25.02,64.8,680.0,19.69,7.900919524316092,6.14464371009885,0.023
+Karnataka::chikballapur,Karnataka,29,Chikkaballapura,chikballapur,630,582,13.5803,77.8652,1,1,0,1,partial,288318,1110,0,,Maize,178.88,33.76,228.33,6.98,0.63,0.45,,,,,,,
+Karnataka::chikmagalur,Karnataka,29,Chikkamagaluru,chikmagalur,532,570,13.4358,75.7248,1,1,1,1,complete,246959,1650,86,5.61,Ragi,204.55,33.64,233.05,6.8,0.57,0.45,23.56,73.37,1173.3,19.02,6.853803934578431,4.8554302323215115,0.023
+Karnataka::chitradurga,Karnataka,29,Chitradurga,chitradurga,533,566,14.2536,76.5701,1,1,1,1,complete,459773,1749,53,8.53,Groundnut,200.81,34.63,223.97,7.0,0.43,0.46,26.64,58.57,478.6,19.95,9.469602230270834,7.213022750848864,0.023
+Karnataka::dakshin kannad,Karnataka,29,Dakshina Kannada,dakshin kannad,534,575,12.8653,75.284,1,1,0,1,partial,146479,655,0,,Arecanut,181.81,21.28,135.25,6.61,0.89,0.46,27.33,75.07,2479.8,18.81,,,
+Karnataka::davangere,Karnataka,29,Davanagere,davangere,535,567,14.3782,75.949,1,1,1,1,complete,300939,1859,71,4.88,Maize,376.75,33.65,292.7,6.99,0.65,0.45,26.0,60.83,535.5,19.91,5.62011361613005,3.5987352988916665,0.023000000000000003
+Karnataka::dharwad,Karnataka,29,Dharwad,dharwad,536,562,15.4093,75.1704,1,1,0,1,partial,223799,1741,0,,Gram,377.64,19.74,265.17,7.16,0.68,0.45,25.37,64.97,850.1,19.38,,,
+Karnataka::gadag,Karnataka,29,Gadag,gadag,537,561,15.487,75.6376,1,1,1,1,complete,236015,1629,25,8.48,Maize,376.66,19.57,229.54,7.0,0.51,2.2,26.11,60.37,627.8,19.38,8.736775372315218,7.527210149083333,0.023
+Karnataka::hassan,Karnataka,29,Hassan,hassan,539,574,12.9831,76.1088,1,1,1,1,complete,261420,1830,109,7.75,Maize,424.3,36.36,229.36,6.93,0.73,0.46,24.46,64.6,671.7,19.73,9.506726226071088,5.8284270631269095,0.023
+Karnataka::haveri,Karnataka,29,Haveri,haveri,540,564,14.7316,75.4599,1,1,1,1,complete,300470,1857,38,7.51,Maize,281.75,19.06,203.1,6.98,0.57,0.46,25.79,64.4,726.1,19.91,9.107377413840686,4.761024518639216,0.023
+Karnataka::kalaburagi,Karnataka,29,Kalaburagi,kalaburagi,538,579,17.2564,76.8798,1,1,1,1,complete,407120,1651,116,5.59,Tur,219.46,37.19,329.29,7.0,0.47,0.45,27.47,52.03,476.6,19.18,6.921081107804055,5.1020661036999995,0.13
+Karnataka::coorg,Karnataka,29,Kodagu,coorg,541,576,12.3489,75.7751,1,1,1,1,complete,137244,716,73,7.27,Black Pepper,383.23,27.8,235.11,6.97,0.72,0.45,24.72,76.07,1604.1,18.81,8.866729126810416,6.606637856029424,
+Karnataka::kolar,Karnataka,29,Kolar,kolar,542,581,13.1412,78.1703,1,1,1,1,complete,261726,1362,80,10.75,Ragi,191.57,32.87,188.7,6.87,0.35,0.49,24.78,65.0,679.9,19.43,13.246567706532485,9.156451542704545,0.023000000000000003
+Karnataka::koppal,Karnataka,29,Koppal,koppal,543,560,15.626,76.2023,1,1,1,1,complete,407820,1560,42,6.02,Maize,386.47,35.72,257.84,7.01,0.71,0.56,26.82,57.43,516.1,19.69,6.1201626010731704,4.822076935055556,0.023
+Karnataka::mandya,Karnataka,29,Mandya,mandya,544,573,12.5888,76.857,1,1,1,1,complete,264748,1646,65,4.59,Rice,206.16,31.23,224.46,6.89,0.63,0.5,25.79,61.8,647.5,19.73,5.077589746964102,3.530526051486979,0.023
+Karnataka::mysore,Karnataka,29,Mysuru,mysore,545,577,12.2267,76.4795,1,1,1,1,complete,244399,1701,73,6.16,Rice,175.75,33.34,231.55,6.87,0.54,0.52,24.59,70.63,1011.3,19.73,7.025592093028509,4.376004624559954,0.023
+Karnataka::raichur,Karnataka,29,Raichur,raichur,546,559,16.0701,76.8801,1,1,1,1,complete,324294,1485,73,4.79,Rice,175.34,18.35,184.68,7.02,0.36,2.4,28.19,52.23,377.8,19.66,5.043173486537672,3.767181811943687,0.023
+Karnataka::ramanagara,Karnataka,29,Ramanagara,ramanagara,,584,12.7087,77.3254,0,0,0,1,minimal,0,0,0,,,,,,,,,25.63,62.63,653.6,19.72,,,
+Karnataka::shimoga,Karnataka,29,Shivamogga,shimoga,547,568,14.0458,75.1754,1,1,1,1,complete,194915,1702,84,5.81,Rice,245.76,24.91,245.17,6.83,0.71,0.47,,,,,8.109687537089961,5.067162781483139,0.023
+Karnataka::tumkur,Karnataka,29,Tumakuru,tumkur,548,571,13.6189,77.0196,1,1,1,1,complete,328789,1831,92,11.0,Ragi,206.85,30.86,212.77,6.99,0.4,0.51,25.38,60.27,583.4,19.76,11.458223509891026,9.160890935490329,0.023
+Karnataka::udupi,Karnataka,29,Udupi,udupi,549,569,13.4999,74.9036,1,1,1,1,complete,163513,793,78,6.51,Rice,266.29,27.26,184.57,5.92,0.78,0.46,26.04,75.6,2445.5,19.42,8.841798789871952,5.776489725254115,0.023
+Karnataka::uttar kannad,Karnataka,29,Uttara Kannada,uttar kannad,550,563,14.8468,74.5748,1,1,1,1,complete,189053,1340,86,5.47,Rice,207.34,25.71,172.76,6.62,0.84,0.54,,,,,7.622818353740637,4.753467811374053,0.023000000000000003
+Karnataka::vijayanagara,Karnataka,29,Vijayanagara,vijayanagara,738,,14.4028,76.3131,1,1,0,1,partial,210922,161,0,,Maize,325.42,24.75,172.62,7.0,0.68,0.92,26.0,60.83,535.5,19.95,,,
+Karnataka::vijayapura,Karnataka,29,Vijayapura,vijayapura,530,557,16.8512,75.9204,1,1,1,1,complete,324806,1478,80,6.3,Tur,178.51,35.5,261.16,7.06,0.34,0.5,27.36,52.43,350.8,19.63,7.575480740305556,5.1736172707306585,0.0872
+Karnataka::yadgiri,Karnataka,29,Yadgir,yadgiri,635,580,16.5974,76.9222,1,1,0,1,partial,300499,921,0,,Cotton(Lint),207.03,29.59,307.58,7.08,0.6,0.47,28.28,51.43,396.1,19.66,,,
+Kerala::alappuzha,Kerala,32,Alappuzha,alappuzha,554,598,9.4431,76.463,1,1,1,1,complete,82754,517,80,3.1,Rice,175.0,36.78,129.1,6.91,0.66,0.47,28.44,76.2,2121.3,19.37,,2.625793666404762,
+Kerala::ernakulam,Kerala,32,Ernakulam,ernakulam,555,595,10.0878,76.6312,1,1,1,1,complete,87065,492,117,4.32,Coconut,175.0,34.23,192.59,6.59,0.82,0.48,23.68,80.77,1692.6,18.92,,4.411593533223142,0.023
+Kerala::idukki,Kerala,32,Idukki,idukki,556,596,9.821,77.1131,1,1,1,1,complete,92949,610,78,4.45,Black Pepper,175.0,28.59,237.41,5.91,0.87,0.47,23.68,80.77,1692.6,19.04,,3.332916668129762,
+Kerala::kannur,Kerala,32,Kannur,kannur,557,589,11.9281,75.5568,1,1,1,1,complete,86520,525,113,6.29,Coconut,175.0,31.42,187.47,6.47,0.81,0.45,25.78,77.17,1730.9,19.27,,6.355471985438095,
+Kerala::kasargod,Kerala,32,Kasaragod,kasargod,558,588,12.4375,75.1971,1,1,1,1,complete,82865,541,121,8.01,Coconut,175.0,23.28,157.19,6.19,0.87,0.5,27.72,76.43,2275.0,18.81,,8.124529042176011,
+Kerala::kollam,Kerala,32,Kollam,kollam,559,600,8.9577,76.9005,1,1,1,1,complete,84983,501,112,6.45,Coconut,175.0,35.48,190.67,6.48,0.68,0.47,26.6,79.0,1512.7,19.67,,5.385569798311965,
+Kerala::kottayam,Kerala,32,Kottayam,kottayam,560,597,9.6275,76.6596,1,1,1,1,complete,81396,479,108,4.26,Rice,175.0,33.36,203.7,6.43,0.81,0.46,25.34,79.73,1704.7,19.37,,3.939487179619391,
+Kerala::calicut,Kerala,32,Kozhikode,calicut,561,591,11.5194,75.836,1,1,1,1,complete,71127,481,88,4.48,Coconut,175.0,31.2,181.19,6.6,0.65,0.46,27.37,76.63,1790.5,19.27,,4.509155224455555,0.023000000000000003
+Kerala::malappuram,Kerala,32,Malappuram,malappuram,562,592,11.106,76.1768,1,1,1,1,complete,72608,512,130,7.05,Coconut,272.79,29.25,209.56,6.68,0.7,0.45,26.03,76.87,1561.1,18.66,,6.729996245669925,0.023000000000000003
+Kerala::palakkad,Kerala,32,Palakkad,palakkad,563,593,10.8243,76.5013,1,1,1,1,complete,83980,801,138,6.05,Rice,175.0,31.49,242.84,6.84,0.84,0.46,26.03,76.87,1561.1,18.92,,5.333583334346941,0.023000000000000003
+Kerala::pathanamthitta,Kerala,32,Pathanamthitta,pathanamthitta,564,599,9.2891,76.9061,1,1,1,1,complete,69350,491,79,4.7,Coconut,175.0,34.31,252.18,6.56,0.83,0.45,25.34,79.73,1704.7,19.37,,4.056326165980287,
+Kerala::thiruvananthapuram,Kerala,32,Thiruvananthapuram,thiruvananthapuram,565,601,8.6633,77.01,1,1,1,1,complete,80796,483,113,8.31,Coconut,175.0,35.4,230.11,6.8,0.78,0.49,27.66,77.67,1349.3,19.08,,7.620045561048828,
+Kerala::thrissur,Kerala,32,Thrissur,thrissur,566,594,10.4531,76.405,1,1,1,1,complete,80858,468,32,3.78,Coconut,175.0,36.28,188.86,6.89,0.55,0.46,27.63,77.0,1878.0,18.92,,3.999423098525641,0.023
+Kerala::wayanad,Kerala,32,Wayanad,wayanad,567,590,11.7388,76.1007,1,1,1,1,complete,87600,499,74,5.9,Rice,175.0,24.67,197.89,6.79,0.79,0.45,24.56,75.27,1279.4,18.66,,5.6734979612607725,0.023
+Ladakh::kargil,Ladakh,37,Kargil,kargil,6,004,33.8316,76.5022,1,1,0,1,partial,9795,139,0,,Barley,380.0,21.18,230.62,7.03,0.81,0.59,-4.68,70.2,428.3,17.09,,,
+Ladakh::leh ladakh,Ladakh,37,Leh,leh ladakh,9,003,34.8345,76.7253,1,1,0,1,partial,2903,254,0,,Barley,0.0,22.01,245.49,7.06,0.67,0.5,,,,,,,
+Lakshadweep::lakshadweep,Lakshadweep,31,Lakshadweep,lakshadweep,,587,8.2714,73.0418,0,0,0,1,minimal,0,0,0,,,,,,,,,28.56,76.77,964.5,19.84,,,
+Madhya Pradesh::agar malwa,Madhya Pradesh,23,Agar Malwa,agar malwa,667,724,23.8278,76.1032,1,1,1,1,complete,314625,331,15,7.41,Soybean,227.02,18.58,271.59,7.0,0.46,0.45,26.11,51.7,916.4,18.66,10.639226118482142,6.344202380536905,
+Madhya Pradesh::alirajpur,Madhya Pradesh,23,Alirajpur,alirajpur,639,465,22.3083,74.3306,1,1,1,1,complete,419901,532,15,6.43,Urad,267.63,26.18,195.73,6.83,0.69,1.5,27.05,51.7,631.4,19.18,8.554107132035714,5.924714281764286,
+Madhya Pradesh::anuppur,Madhya Pradesh,23,Anuppur,anuppur,390,461,23.0722,81.6306,1,1,1,1,complete,207777,736,21,5.29,Rice,216.56,30.54,188.54,7.0,0.65,0.46,24.02,58.6,1458.3,18.03,7.24403336259,4.6415333187,
+Madhya Pradesh::ashoknagar,Madhya Pradesh,23,Ashoknagar,ashoknagar,391,459,24.6157,77.8543,1,1,1,1,complete,264408,625,20,5.59,Soybean,187.41,18.64,205.66,7.0,0.55,0.45,25.55,54.5,1007.5,18.36,8.3890833234625,4.845000003445,
+Madhya Pradesh::balaghat,Madhya Pradesh,23,Balaghat,balaghat,392,457,21.8624,80.3415,1,1,1,1,complete,666424,973,39,4.56,Rice,331.44,22.0,284.93,7.0,0.83,0.57,25.43,54.6,1304.8,18.11,7.212203735303703,3.9213185131914816,
+Madhya Pradesh::barwani,Madhya Pradesh,23,Barwani,barwani,393,441,21.7563,75.0399,1,1,1,1,complete,501721,888,8,7.74,Wheat,244.09,18.27,223.04,7.0,0.71,0.86,27.16,50.9,617.7,19.09,10.746458331145833,7.1017500428,
+Madhya Pradesh::betul,Madhya Pradesh,23,Betul,betul,394,447,21.881,77.7613,1,1,1,1,complete,678209,927,32,7.74,Wheat,194.36,21.39,224.27,7.0,0.55,0.46,26.22,50.67,833.2,18.6,9.303611096672222,5.800994658780107,
+Madhya Pradesh::bhind,Madhya Pradesh,23,Bhind,bhind,395,420,26.3307,78.7276,1,1,1,1,complete,212896,707,15,14.7,Rapeseed & Mustard,176.5,16.94,286.06,7.0,0.38,0.45,26.0,53.87,912.1,17.58,13.522499899378204,12.729976231419048,
+Madhya Pradesh::bhopal,Madhya Pradesh,23,Bhopal,bhopal,396,444,23.5427,77.3673,1,1,1,1,complete,84604,717,23,5.24,Wheat,249.63,19.76,292.24,7.0,0.61,0.45,25.56,54.23,960.1,18.43,8.096233310563333,4.336019996828,
+Madhya Pradesh::burhanpur,Madhya Pradesh,23,Burhanpur,burhanpur,397,467,21.3763,76.3679,1,1,1,1,complete,92233,687,16,10.7,Cotton,195.93,17.4,266.26,7.0,0.55,0.45,27.12,51.6,778.1,18.99,13.599114550520833,10.05831242506875,
+Madhya Pradesh::chhattarpur,Madhya Pradesh,23,Chhatarpur,chhattarpur,398,425,24.8308,79.5814,1,1,1,1,complete,304228,908,34,6.99,Urad,197.67,24.77,276.18,7.0,0.51,0.45,25.88,56.23,1196.6,18.24,9.83810808967117,5.905454981394144,
+Madhya Pradesh::chhindwara,Madhya Pradesh,23,Chhindwara,chhindwara,399,455,22.1287,78.7826,1,1,1,1,complete,617172,1026,45,9.89,Maize,298.51,21.84,229.26,6.99,0.74,0.72,25.23,52.57,813.6,18.43,11.890833352862318,8.423294301492552,
+Madhya Pradesh::damoh,Madhya Pradesh,23,Damoh,damoh,400,428,23.7774,79.5176,1,1,1,1,complete,458436,870,24,7.71,Urad,317.23,16.69,229.19,6.99,0.71,0.8,25.6,55.2,1072.4,18.09,10.851340638663043,6.610946986582576,
+Madhya Pradesh::datia,Madhya Pradesh,23,Datia,datia,401,422,25.6829,78.546,1,1,1,1,complete,107804,764,12,9.82,Wheat,192.73,24.76,227.82,7.01,0.63,0.45,25.87,56.13,1021.9,17.86,12.054791688868056,8.963999987675,
+Madhya Pradesh::dewas,Madhya Pradesh,23,Dewas,dewas,402,437,22.765,76.4315,1,1,1,1,complete,451416,812,38,8.24,Soybean,238.22,18.79,193.93,7.01,0.57,0.56,25.76,52.67,908.0,18.85,11.708589806782053,6.637388881761538,
+Madhya Pradesh::dhar,Madhya Pradesh,23,Dhar,dhar,403,438,22.5721,75.1267,1,1,1,1,complete,911551,974,28,8.03,Wheat,290.59,19.54,232.78,7.0,0.79,0.45,26.77,51.73,649.3,18.94,12.145672074723118,6.438811814962903,
+Madhya Pradesh::dindori,Madhya Pradesh,23,Dindori,dindori,404,453,22.8956,81.1053,1,1,1,1,complete,364335,716,12,3.68,Rice,322.44,19.71,254.27,6.98,0.82,0.46,23.58,58.47,1382.8,17.69,5.525444447983333,3.512600013576667,
+Madhya Pradesh::guna,Madhya Pradesh,23,Guna,guna,406,458,24.5066,77.1927,1,1,1,1,complete,400216,771,22,10.19,Soybean,183.01,20.88,160.07,7.0,0.65,0.45,25.08,54.8,1050.7,18.36,14.317142894777776,10.727000022718181,
+Madhya Pradesh::gwalior,Madhya Pradesh,23,Gwalior,gwalior,407,421,26.0523,78.1522,1,1,1,1,complete,153730,723,23,12.44,Wheat,179.22,36.51,193.36,7.0,0.6,0.46,25.69,54.67,867.6,17.58,12.895624921070834,11.364793616862698,
+Madhya Pradesh::harda,Madhya Pradesh,23,Harda,harda,408,448,22.2421,77.1177,1,1,1,1,complete,232153,820,14,6.2,Soybean,235.23,35.3,229.18,7.0,0.81,0.46,27.19,50.87,851.3,18.68,8.913846175557692,5.357038435561538,
+Madhya Pradesh::hoshangabad,Madhya Pradesh,23,Hoshangabad,hoshangabad,,449,22.5982,78.0458,0,0,1,1,partial,0,0,20,6.23,,,,,,,,26.35,51.6,943.6,18.43,7.986944390249999,6.1031842053105265,
+Madhya Pradesh::indore,Madhya Pradesh,23,Indore,indore,410,439,22.7045,75.7652,1,1,1,1,complete,222639,720,43,7.81,Soybean,175.35,18.64,325.1,7.0,0.43,0.45,26.5,52.27,730.9,18.94,13.402965136096897,5.8976547796666665,
+Madhya Pradesh::jabalpur,Madhya Pradesh,23,Jabalpur,jabalpur,411,451,23.2172,80.0283,1,1,1,1,complete,364072,887,32,5.68,Wheat,322.2,26.73,300.98,7.0,0.83,0.45,25.39,55.03,1108.3,17.98,6.912676770810606,4.874060589958586,
+Madhya Pradesh::jhabua,Madhya Pradesh,23,Jhabua,jhabua,412,464,22.8695,74.6193,1,1,1,1,complete,360030,845,14,5.45,Soybean,279.45,21.2,202.71,7.0,0.75,2.38,26.76,51.83,647.7,19.18,8.13297618520238,3.764821407142857,
+Madhya Pradesh::katni,Madhya Pradesh,23,Katni,katni,413,450,23.7681,80.4092,1,1,1,1,complete,166559,847,17,7.37,Wheat,220.45,16.22,290.71,7.0,0.57,0.45,25.31,56.57,1340.9,17.98,9.669351893236112,7.020222248611111,
+Madhya Pradesh::khandwa,Madhya Pradesh,23,Khandwa,khandwa,405,466,21.9063,76.6376,1,1,1,1,complete,499420,987,30,4.99,Soybean,207.93,15.3,269.98,7.0,0.74,0.52,27.19,50.87,851.3,18.99,8.683833269333332,4.450988874549444,
+Madhya Pradesh::khargone,Madhya Pradesh,23,Khargone,khargone,414,440,21.9514,75.7845,1,1,1,1,complete,626717,893,26,6.06,Wheat,189.7,18.81,247.81,7.0,0.5,0.45,27.22,51.33,744.2,19.09,9.153148203685184,5.419111122240741,
+Madhya Pradesh::maihar,Madhya Pradesh,23,Maihar,maihar,784,,23.6353,78.1546,1,1,0,1,partial,138517,23,0,,Rice,229.49,34.17,309.73,7.01,0.47,0.45,,,,,,,
+Madhya Pradesh::mandla,Madhya Pradesh,23,Mandla,mandla,415,454,22.639,80.5472,1,1,1,1,complete,293221,866,31,3.63,Rice,248.64,23.22,250.76,6.77,0.65,0.46,24.83,55.3,1299.8,17.72,6.010833323787878,3.304015609990625,
+Madhya Pradesh::mandsaur,Madhya Pradesh,23,Mandsaur,mandsaur,416,433,24.2637,75.4466,1,1,1,1,complete,317683,778,42,10.81,Soybean,221.38,12.62,224.27,7.01,0.66,0.62,25.82,53.73,793.8,18.96,15.823674219399622,8.830251856678888,0.02
+Madhya Pradesh::mauganj,Madhya Pradesh,23,Mauganj,mauganj,766,,23.6353,78.1546,1,1,0,1,partial,185124,23,0,,Rice,214.99,18.16,196.97,7.0,0.53,0.46,,,,,,,
+Madhya Pradesh::morena,Madhya Pradesh,23,Morena,morena,417,419,26.3781,77.8638,1,1,1,1,complete,451664,693,15,15.55,Bajra,201.31,28.18,204.14,6.9,0.5,0.5,26.13,52.33,798.2,18.2,15.950059617869048,15.488892996067857,
+Madhya Pradesh::narmadapuram,Madhya Pradesh,23,Narmadapuram,narmadapuram,409,,23.6353,78.1546,1,1,0,1,partial,288488,936,0,,Wheat,220.93,19.2,277.2,7.0,0.49,0.45,,,,,,,
+Madhya Pradesh::narsinghpur,Madhya Pradesh,23,Narsinghpur,narsinghpur,418,452,22.9404,79.0784,1,1,1,1,complete,283857,880,22,8.31,Wheat,182.02,26.62,274.5,7.0,0.52,0.45,25.95,53.57,969.6,18.13,9.257938592561404,6.138026332552632,
+Madhya Pradesh::neemuch,Madhya Pradesh,23,Neemuch,neemuch,419,432,24.6423,75.0724,1,1,1,1,complete,217052,730,31,7.2,Soybean,282.84,12.85,292.72,7.0,0.73,0.46,25.67,52.57,789.6,18.96,11.174088530421875,5.709688907502223,
+Madhya Pradesh::niwari,Madhya Pradesh,23,Niwari,niwari,722,782,25.273,78.7637,1,1,0,1,partial,42503,118,0,,Wheat,232.8,27.13,234.37,7.02,0.55,0.56,25.87,56.13,1021.9,17.86,,,
+Madhya Pradesh::pandhurna,Madhya Pradesh,23,Pandhurna,pandhurna,785,,23.6353,78.1546,1,1,0,1,partial,118005,24,0,,Cotton,249.36,20.19,204.72,7.0,0.73,0.75,,,,,,,
+Madhya Pradesh::panna,Madhya Pradesh,23,Panna,panna,420,426,24.4595,80.184,1,1,1,1,complete,203257,838,27,7.07,Wheat,329.06,18.61,195.22,7.0,0.76,0.45,25.4,56.73,1343.1,17.78,10.0095833384375,5.637351206083333,
+Madhya Pradesh::raisen,Madhya Pradesh,23,Raisen,raisen,421,446,23.2533,78.0879,1,1,1,1,complete,492153,849,27,6.46,Wheat,203.47,18.09,250.31,7.0,0.55,0.61,25.62,53.93,1005.1,18.16,9.197019281054487,5.525089698338461,
+Madhya Pradesh::rajgarh,Madhya Pradesh,23,Rajgarh,rajgarh,422,442,23.8692,76.7469,1,1,1,1,complete,372397,753,26,7.45,Soybean,194.75,32.53,242.28,7.06,0.59,0.63,25.92,52.73,988.7,18.66,11.732317709786459,6.010515600259375,
+Madhya Pradesh::ratlam,Madhya Pradesh,23,Ratlam,ratlam,423,434,23.5085,75.1605,1,1,1,1,complete,501588,872,44,10.86,Soybean,192.04,17.75,310.74,7.0,0.53,0.46,25.95,52.43,720.2,18.87,19.339812973792515,8.07635816702305,
+Madhya Pradesh::rewa,Madhya Pradesh,23,Rewa,rewa,424,430,24.7929,81.6485,1,1,1,1,complete,396284,867,29,7.91,Wheat,243.46,19.64,232.82,7.0,0.67,0.46,26.09,56.27,1118.2,17.66,10.529635411559896,6.850531258679688,
+Madhya Pradesh::sagar,Madhya Pradesh,23,Sagar,sagar,425,427,23.9381,78.715,1,1,1,1,complete,317157,921,45,7.21,Wheat,342.14,13.75,173.86,7.0,0.71,0.47,25.37,54.77,1008.0,18.16,10.78280143298227,6.248210168819566,0.02
+Madhya Pradesh::satna,Madhya Pradesh,23,Satna,satna,426,429,24.5421,80.8409,1,1,1,1,complete,288812,874,48,6.86,Wheat,238.41,30.86,302.58,7.02,0.58,0.45,25.33,56.93,1391.0,17.78,10.457291667737179,5.877185898702243,0.02
+Madhya Pradesh::sehore,Madhya Pradesh,23,Sehore,sehore,427,445,23.0107,77.208,1,1,1,1,complete,398623,783,25,9.22,Soybean,272.03,16.88,286.65,7.0,0.74,0.47,26.15,52.6,965.1,18.43,12.934230813455127,6.96135997595,
+Madhya Pradesh::seoni,Madhya Pradesh,23,Seoni,seoni,428,456,22.3073,79.7117,1,1,1,1,complete,392318,974,39,4.55,Maize,272.6,25.46,312.39,6.99,0.73,0.56,25.42,54.87,1105.7,18.13,6.702601622607724,3.6695912588480155,
+Madhya Pradesh::shahdol,Madhya Pradesh,23,Shahdol,shahdol,429,460,23.6723,81.4546,1,1,1,1,complete,300561,892,28,6.79,Rice,196.21,13.13,315.76,6.92,0.49,0.45,24.93,56.83,1352.0,18.03,8.420618269999999,6.14445697904086,0.02
+Madhya Pradesh::shajapur,Madhya Pradesh,23,Shajapur,shajapur,430,436,23.3891,76.542,1,1,1,1,complete,309864,750,64,5.92,Soybean,201.53,29.27,168.7,7.0,0.54,0.52,25.97,51.7,930.9,18.66,10.26920569639974,2.699861096514899,
+Madhya Pradesh::sheopur,Madhya Pradesh,23,Sheopur,sheopur,431,418,25.7749,77.0312,1,1,1,1,complete,238076,676,18,10.6,Wheat,181.47,19.5,217.66,7.01,0.47,0.45,25.73,53.63,834.9,18.55,13.331302073895834,8.8835000226125,
+Madhya Pradesh::shivpuri,Madhya Pradesh,23,Shivpuri,shivpuri,432,423,25.3327,77.8669,1,1,1,1,complete,613726,847,36,7.1,Wheat,243.91,32.21,186.78,7.0,0.5,0.82,25.54,55.7,953.0,18.55,10.457928586185714,5.828999982433333,
+Madhya Pradesh::sidhi,Madhya Pradesh,23,Sidhi,sidhi,433,462,24.1513,81.8369,1,1,1,1,complete,334773,840,32,7.64,Wheat,284.25,33.01,192.08,6.82,0.6,0.45,24.98,56.8,1230.9,17.66,10.087214267935714,6.990714288597143,
+Madhya Pradesh::singrauli,Madhya Pradesh,23,Singrauli,singrauli,638,463,24.2629,82.4443,1,1,1,1,complete,238877,531,21,7.35,Rice,303.62,23.58,194.65,7.0,0.64,1.01,25.43,57.63,1186.6,17.45,9.645381921982638,6.684451396585416,
+Madhya Pradesh::tikamgarh,Madhya Pradesh,23,Tikamgarh,tikamgarh,434,424,24.8535,78.9896,1,1,1,1,complete,106640,834,23,6.43,Urad,223.36,24.16,237.37,7.0,0.54,0.46,25.66,56.43,1088.1,18.26,8.928000021366666,5.226613336532666,
+Madhya Pradesh::ujjain,Madhya Pradesh,23,Ujjain,ujjain,435,435,23.2867,75.6955,1,1,1,1,complete,460452,790,42,7.39,Soybean,185.44,25.02,310.05,7.0,0.58,0.45,,,,,12.42861789072561,5.262743903019512,
+Madhya Pradesh::umaria,Madhya Pradesh,23,Umaria,umaria,436,431,23.5669,80.9627,1,1,1,1,complete,157993,804,22,6.97,Rice,275.35,22.59,194.77,6.99,0.6,0.48,24.93,56.83,1352.0,17.98,8.12337119135985,5.788214279428571,
+Madhya Pradesh::vidisha,Madhya Pradesh,23,Vidisha,vidisha,437,443,23.8829,77.7732,1,1,1,1,complete,501761,787,31,5.9,Soybean,201.83,19.57,238.13,7.0,0.55,0.46,25.33,54.4,999.1,18.43,9.161178109393678,4.906849994516111,0.02
+Maharashtra::ahilyanagar,Maharashtra,27,Ahilyanagar,ahilyanagar,466,,19.4572,76.0161,1,1,0,1,partial,343330,1111,0,,Jowar,180.34,32.32,213.68,7.08,0.74,0.48,27.63,48.97,463.1,19.24,,,
+Maharashtra::ahmednagar,Maharashtra,27,Ahmednagar,ahmednagar,,522,19.1674,74.7178,0,0,0,1,minimal,0,0,0,,,,,,,,,26.93,49.53,292.7,19.37,,,
+Maharashtra::akola,Maharashtra,27,Akola,akola,467,501,20.7314,77.0762,1,1,0,1,partial,217869,712,0,,Soybean,176.43,30.47,302.38,7.03,0.39,0.46,27.51,49.9,586.1,18.91,,,
+Maharashtra::amravati,Maharashtra,27,Amravati,amravati,468,503,21.2541,77.5881,1,1,1,1,complete,270430,835,106,8.37,Cotton,177.99,16.75,311.67,7.01,0.42,0.48,26.16,50.57,691.8,18.6,10.426534641123762,7.218937086539116,0.02
+Maharashtra::aurangabad,Maharashtra,27,Aurangabad,aurangabad,,515,20.1089,75.3762,0,0,1,1,partial,0,0,50,7.46,,,,,,,,26.87,49.37,445.5,19.28,10.257151092519381,4.241504051256098,0.023
+Maharashtra::beed,Maharashtra,27,Beed,beed,470,523,18.984,75.7721,1,1,1,1,complete,242123,1021,58,6.75,Cotton,246.33,22.05,267.94,7.09,0.57,0.45,27.3,48.33,276.9,19.18,10.050977025465517,3.1712121161924243,0.023000000000000003
+Maharashtra::bhandara,Maharashtra,27,Bhandara,bhandara,471,506,21.0837,79.7555,1,1,1,1,complete,259548,624,40,5.13,Rice,191.7,14.58,292.19,6.91,0.58,0.45,,,,,8.793565883645348,3.761196591023505,
+Maharashtra::buldhana,Maharashtra,27,Buldhana,buldhana,472,500,20.5385,76.4327,1,1,0,1,partial,334146,947,0,,Soyabean,178.53,14.91,323.61,7.01,0.54,0.45,27.13,49.83,584.0,19.15,,,
+Maharashtra::chandrapur,Maharashtra,27,Chandrapur,chandrapur,473,509,20.0935,79.3873,1,1,1,1,complete,388264,786,76,4.88,Rice,203.38,17.96,228.26,7.0,0.46,0.45,27.8,54.9,928.2,18.37,7.655477802422222,3.750233346975556,0.0215
+Maharashtra::chhatrapati sambhajinagar,Maharashtra,27,Chhatrapati Sambhajinagar,chhatrapati sambhajinagar,469,,19.4572,76.0161,1,1,0,1,partial,252281,973,0,,Cotton,177.85,29.7,291.13,7.17,0.4,0.46,27.63,48.97,463.1,19.24,,,
+Maharashtra::dharashiv,Maharashtra,27,Dharashiv,dharashiv,488,,19.4572,76.0161,1,1,0,1,partial,247455,1039,0,,Soybean,179.73,10.83,298.02,7.0,0.38,0.45,27.63,48.97,463.1,19.24,,,
+Maharashtra::dhule,Maharashtra,27,Dhule,dhule,474,498,21.0967,74.5848,1,1,1,1,complete,236994,932,45,7.13,Cotton,178.31,19.72,326.82,7.0,0.41,0.45,27.12,50.47,505.6,19.18,8.870020322719512,4.855666683566667,0.02
+Maharashtra::gadchiroli,Maharashtra,27,Gadchiroli,gadchiroli,475,508,19.7925,80.2459,1,1,1,1,complete,295084,731,66,4.58,Rice,177.95,14.01,177.23,6.91,0.59,0.46,27.47,56.57,1165.7,18.16,7.6764087314285705,2.987398368382114,0.0215
+Maharashtra::gondia,Maharashtra,27,Gondia,gondia,476,507,21.1244,80.2317,1,1,1,1,complete,181733,544,34,5.09,Rice,219.27,19.29,212.72,7.0,0.59,0.45,27.15,55.2,1127.0,18.11,8.79919642766369,3.9729427178203127,0.02
+Maharashtra::hingoli,Maharashtra,27,Hingoli,hingoli,477,512,19.6492,76.9953,1,1,1,1,complete,180648,869,33,6.47,Soybean,288.41,16.12,291.69,7.0,0.42,0.45,27.54,50.53,556.3,19.24,10.428697876596354,4.1673655811451615,0.0212
+Maharashtra::jalgaon,Maharashtra,27,Jalgaon,jalgaon,478,499,20.8633,75.4675,1,1,1,1,complete,339476,902,47,8.73,Cotton,185.12,20.08,318.32,7.02,0.41,0.47,27.9,48.7,589.1,19.28,11.103442955129385,6.782333341371428,
+Maharashtra::jalna,Maharashtra,27,Jalna,jalna,479,514,19.8476,76.0595,1,1,1,1,complete,249995,951,56,6.27,Cotton,184.42,17.5,320.49,7.02,0.4,0.45,26.96,49.9,529.9,19.24,9.44677307353546,3.2478723426595746,0.023
+Maharashtra::kolhapur,Maharashtra,27,Kolhapur,kolhapur,480,530,16.4644,74.1564,1,1,1,1,complete,275238,960,47,3.83,Sugarcane,269.72,36.07,255.72,6.73,0.79,0.46,25.34,64.6,1040.5,19.28,4.576865067539683,3.608392850996032,0.13
+Maharashtra::latur,Maharashtra,27,Latur,latur,481,524,18.3692,76.8058,1,1,1,1,complete,267559,1046,46,7.54,Soybean,176.72,14.16,329.49,7.0,0.44,0.46,27.02,51.93,508.5,19.18,11.01585142839855,4.038369569764493,
+Maharashtra::mumbai,Maharashtra,27,Mumbai,mumbai,483,519,19.0499,72.8672,0,1,1,1,partial,0,3,18,3.38,Linseed,,,,,,,27.66,65.13,2305.9,19.27,4.913186261843137,3.114999999563725,
+Maharashtra::nagpur,Maharashtra,27,Nagpur,nagpur,484,505,21.2165,79.0701,1,1,1,1,complete,279225,849,87,5.6,Cotton,192.81,19.13,311.58,7.02,0.42,0.45,27.33,54.33,902.0,18.35,8.529630688839962,4.7591033802141345,0.02
+Maharashtra::nanded,Maharashtra,27,Nanded,nanded,485,511,19.121,77.6861,1,1,1,1,complete,341093,1042,65,5.91,Soybean,199.85,19.01,319.05,7.0,0.5,0.46,27.66,51.9,628.0,19.08,8.87162697915873,3.8020277761555556,0.02
+Maharashtra::nandurbar,Maharashtra,27,Nandurbar,nandurbar,486,497,21.4897,74.1368,1,1,1,1,complete,238509,958,28,8.11,Cotton,229.3,19.75,202.17,7.0,0.48,0.46,27.46,50.9,533.1,19.18,11.294281579399426,5.816964308529762,
+Maharashtra::nashik,Maharashtra,27,Nashik,nashik,487,516,20.2646,74.0288,1,1,1,1,complete,460024,1015,78,6.19,Maize,226.91,20.07,261.59,7.04,0.52,0.48,,,,,9.463105135640873,3.9098353913703705,0.023
+Maharashtra::osmanabad,Maharashtra,27,Osmanabad,osmanabad,,525,18.116,76.0966,0,0,1,1,partial,0,0,46,6.05,,,,,,,,27.28,50.23,373.3,19.18,8.963787844960228,3.3910975738008133,0.023
+Maharashtra::palghar,Maharashtra,27,Palghar,palghar,665,732,19.8597,73.0245,1,1,1,1,complete,111130,240,30,3.16,Rice,203.42,31.64,151.49,6.96,0.83,0.47,,,,,5.155595216505952,2.3877083263020835,
+Maharashtra::parbhani,Maharashtra,27,Parbhani,parbhani,489,513,19.2856,76.641,1,1,1,1,complete,254689,1029,41,7.33,Soybean,183.82,14.4,329.35,7.01,0.34,0.45,27.54,50.53,556.3,19.24,9.9514957293547,4.78946077475,
+Maharashtra::pune,Maharashtra,27,Pune,pune,490,521,18.5183,74.1331,1,1,1,1,complete,330187,1093,55,4.99,Sugarcane,218.44,20.88,267.05,7.01,0.44,0.46,26.19,55.03,676.7,19.36,6.641129614357408,3.1805253626141305,0.023000000000000003
+Maharashtra::raigad,Maharashtra,27,Raigad,raigad,491,520,18.5217,73.2427,1,1,1,1,complete,268108,481,36,2.18,Rice,332.05,22.12,272.21,6.94,0.73,0.49,27.44,67.7,2054.6,18.84,3.7756451661290327,1.4769642862797618,0.023
+Maharashtra::ratnagiri,Maharashtra,27,Ratnagiri,ratnagiri,492,528,17.2384,73.4983,1,1,1,1,complete,151515,497,75,5.84,Rice,315.09,21.22,277.08,6.96,0.9,0.46,26.11,67.5,1671.1,19.01,7.166666641122222,5.172717948698717,0.13
+Maharashtra::sangli,Maharashtra,27,Sangli,sangli,493,531,17.1511,74.7756,1,1,1,1,complete,269856,963,55,5.25,Jowar,183.7,24.18,267.16,7.15,0.62,0.5,26.51,55.0,425.1,19.38,6.023075396833333,3.034715448150407,0.13
+Maharashtra::satara,Maharashtra,27,Satara,satara,494,527,17.6526,74.2007,1,1,1,1,complete,341133,1033,65,5.0,Jowar,225.83,27.29,288.87,7.02,0.38,0.48,25.35,59.23,898.1,19.38,6.430944453173611,3.9858333489885056,0.023
+Maharashtra::sindhudurg,Maharashtra,27,Sindhudurg,sindhudurg,495,529,16.1242,73.8258,1,1,0,1,partial,141318,500,0,,Rice,223.98,19.45,306.38,6.37,0.88,0.46,27.25,71.6,1713.3,19.41,,,
+Maharashtra::solapur,Maharashtra,27,Solapur,solapur,496,526,17.8255,75.4748,1,1,1,1,complete,297951,1044,62,6.24,Jowar,178.71,14.53,274.37,7.02,0.48,0.47,27.85,48.63,272.4,19.55,8.62705807890909,3.7361025696384615,
+Maharashtra::thane,Maharashtra,27,Thane,thane,497,517,19.3178,73.266,1,1,1,1,complete,137176,548,40,2.96,Rice,217.04,27.8,239.38,7.0,0.77,0.45,27.85,61.17,2342.7,18.92,5.335405387002252,2.2733101869814814,0.023
+Maharashtra::wardha,Maharashtra,27,Wardha,wardha,498,504,20.7846,78.5959,1,1,1,1,complete,178267,664,77,5.28,Cotton,219.35,18.58,316.09,7.0,0.4,0.45,,,,,7.995081017945602,3.968370094593137,0.02
+Maharashtra::washim,Maharashtra,27,Washim,washim,499,502,20.244,77.2135,1,1,1,1,complete,219840,732,52,5.7,Soyabean,204.14,14.44,296.86,7.03,0.72,0.45,27.22,52.0,609.6,18.91,10.328996566363946,3.8286499977516666,0.02
+Maharashtra::yavatmal,Maharashtra,27,Yavatmal,yavatmal,500,510,20.0534,78.1328,1,1,1,1,complete,154109,731,96,5.48,Cotton,181.18,31.8,277.55,7.0,0.45,0.45,27.73,52.0,609.5,18.56,7.522542085324074,4.150508777417544,0.023
+Manipur::bishnupur,Manipur,14,Bishnupur,bishnupur,252,275,24.5291,93.7894,0,1,0,1,partial,0,497,0,,Rice,,,,,,,21.03,73.63,1229.7,16.42,,,
+Manipur::chandel,Manipur,14,Chandel,chandel,253,280,24.1576,94.0159,0,1,0,1,partial,0,497,0,,Rice,,,,,,,21.1,70.33,1073.7,16.12,,,
+Manipur::churachandpur,Manipur,14,Churachandpur,churachandpur,254,274,24.2928,93.6294,1,1,0,1,partial,3852,499,0,,Rice,193.53,18.8,90.43,6.81,0.6,1.73,21.03,73.63,1229.7,16.42,,,
+Manipur::imphal east,Manipur,14,Imphal East,imphal east,255,278,24.7961,94.0008,0,1,0,1,partial,0,475,0,,Rice,,,,,,,20.29,74.77,1224.7,16.12,,,
+Manipur::imphal west,Manipur,14,Imphal West,imphal west,256,277,24.7199,93.8763,0,1,0,1,partial,0,469,0,,Rice,,,,,,,21.03,73.63,1229.7,16.42,,,
+Manipur::jiribam,Manipur,14,Jiribam,jiribam,,766,24.6655,93.1565,0,0,0,1,minimal,0,0,0,,,,,,,,,23.11,74.27,1920.0,16.42,,,
+Manipur::kakching,Manipur,14,Kakching,kakching,,768,24.3991,93.917,0,0,0,1,minimal,0,0,0,,,,,,,,,21.03,73.63,1229.7,16.42,,,
+Manipur::kamjong,Manipur,14,Kamjong,kamjong,,770,24.8265,94.4357,0,0,0,1,minimal,0,0,0,,,,,,,,,19.69,72.57,1204.1,16.12,,,
+Manipur::kangpokpi,Manipur,14,Kangpokpi,kangpokpi,,767,24.9278,93.975,0,0,0,1,minimal,0,0,0,,,,,,,,,20.29,74.77,1224.7,16.42,,,
+Manipur::noney,Manipur,14,Noney,noney,,771,24.6418,93.4712,0,0,0,1,minimal,0,0,0,,,,,,,,,21.03,73.63,1229.7,16.42,,,
+Manipur::pherzawl,Manipur,14,Pherzawl,pherzawl,,772,24.3246,93.2304,0,0,0,1,minimal,0,0,0,,,,,,,,,23.11,74.27,1920.0,16.42,,,
+Manipur::senapati,Manipur,14,Senapati,senapati,257,272,25.4356,94.1136,0,1,0,1,partial,0,510,0,,Rice,,,,,,,18.24,74.13,1402.9,15.35,,,
+Manipur::tamenglong,Manipur,14,Tamenglong,tamenglong,258,273,25.0662,93.5331,0,1,0,1,partial,0,447,0,,Rice,,,,,,,20.29,74.77,1224.7,15.68,,,
+Manipur::tengnoupal,Manipur,14,Tengnoupal,tengnoupal,,769,24.4272,94.1866,0,0,0,1,minimal,0,0,0,,,,,,,,,23.34,67.6,1056.1,16.12,,,
+Manipur::thoubal,Manipur,14,Thoubal,thoubal,259,276,24.6185,94.0073,0,1,0,1,partial,0,475,0,,Rice,,,,,,,21.03,73.63,1229.7,16.12,,,
+Manipur::ukhrul,Manipur,14,Ukhrul,ukhrul,260,279,25.2631,94.4353,0,1,0,1,partial,0,479,0,,Rice,,,,,,,18.24,74.13,1402.9,15.35,,,
+Meghalaya::east garo hills,Meghalaya,17,East Garo Hills,east garo hills,273,294,25.6486,90.62,1,1,1,1,complete,26490,843,13,2.7,Rice,348.62,12.43,175.9,6.61,0.86,0.45,23.12,77.17,2708.5,14.87,,2.6267500131875,0.023
+Meghalaya::east jaintia hills,Meghalaya,17,East Jaintia Hills,east jaintia hills,657,714,25.2306,92.4695,1,1,1,1,complete,33830,567,2,0.56,Rice,353.75,17.52,191.65,5.82,0.88,0.45,23.37,78.53,3316.9,14.88,,0.5649999995,
+Meghalaya::east khasi hills,Meghalaya,17,East Khasi Hills,east khasi hills,274,298,25.3764,91.7419,1,1,0,1,partial,70646,554,0,,Rice,255.8,25.15,188.93,6.27,0.9,0.45,18.03,81.93,3338.7,14.56,,,
+Meghalaya::eastern west khasi hills,Meghalaya,17,Eastern West Khasi Hills,eastern west khasi hills,740,,25.5163,91.1728,1,1,0,1,partial,22299,1,0,,Rapeseed & Mustard,250.96,24.64,222.81,6.36,0.89,0.45,19.09,82.23,3350.7,14.56,,,
+Meghalaya::north garo hills,Meghalaya,17,North Garo Hills,north garo hills,656,712,25.8399,90.7095,1,1,0,1,partial,29967,416,0,,Rice,298.18,13.45,184.34,6.38,0.78,0.45,24.14,78.57,2005.2,14.87,,,
+Meghalaya::ribhoi,Meghalaya,17,Ribhoi,ribhoi,276,297,25.8806,91.8888,1,1,1,1,complete,43037,564,10,5.85,Rice,222.49,19.03,223.09,6.38,0.88,0.45,22.93,77.43,1776.9,14.56,,2.4320000054,
+Meghalaya::south garo hills,Meghalaya,17,South Garo Hills,south garo hills,277,295,25.3089,90.6096,1,1,1,1,complete,31134,787,1,3.24,Rice,358.97,13.54,173.39,6.38,0.87,0.45,23.12,77.17,2708.5,14.87,,,
+Meghalaya::south west garo hills,Meghalaya,17,South West Garo Hills,south west garo hills,663,711,25.4388,89.9682,1,1,0,1,partial,26204,427,0,,Rice,317.57,12.48,166.64,6.24,0.82,0.45,24.03,77.3,2423.4,15.3,,,
+Meghalaya::south west khasi hills,Meghalaya,17,South West Khasi Hills,south west khasi hills,658,713,25.3225,91.2034,1,1,0,1,partial,15911,258,0,,Rice,246.05,24.38,198.94,6.42,0.89,0.45,19.09,82.23,3350.7,14.56,,,
+Meghalaya::west garo hills,Meghalaya,17,West Garo Hills,west garo hills,278,293,25.5922,90.2071,1,1,1,1,complete,61484,867,20,2.83,Rice,343.61,12.07,175.72,6.47,0.85,0.45,24.03,77.3,2423.4,14.87,,2.24468332996,0.043
+Meghalaya::west jaintia hills,Meghalaya,17,West Jaintia Hills,west jaintia hills,275,299,25.4394,92.2715,1,1,0,1,partial,55261,279,0,,Rice,320.26,21.0,196.45,5.82,0.88,0.45,20.07,80.23,2250.1,14.88,,,
+Meghalaya::west khasi hills,Meghalaya,17,West Khasi Hills,west khasi hills,279,296,25.6012,91.2112,1,1,1,1,complete,27808,610,1,0.71,Rice,265.24,20.27,205.06,6.32,0.9,0.45,19.09,82.23,3350.7,14.56,,0.6199999868000001,
+Mizoram::aizawl,Mizoram,15,Aizawl,aizawl,261,261,23.826,92.8805,1,1,0,1,partial,17502,499,0,,Rice,179.7,19.07,125.24,6.17,0.91,2.4,21.64,74.57,1776.8,16.51,,,
+Mizoram::champhai,Mizoram,15,Champhai,champhai,262,262,23.516,93.235,1,1,0,1,partial,15692,438,0,,Rice,181.3,19.45,136.86,6.21,0.87,0.45,20.63,74.67,1664.8,16.38,,,
+Mizoram::hnahthial,Mizoram,15,Hnahthial,hnahthial,726,994,22.9508,92.9855,1,1,0,1,partial,13996,75,0,,Rice,205.67,14.78,128.72,6.25,0.75,2.4,20.78,72.6,1781.3,17.07,,,
+Mizoram::khawzawl,Mizoram,15,Khawzawl,khawzawl,728,996,23.4743,93.2074,1,1,0,1,partial,14702,69,0,,Rice,177.6,19.72,127.94,6.33,0.89,0.0,20.63,74.67,1664.8,16.38,,,
+Mizoram::kolasib,Mizoram,15,Kolasib,kolasib,263,263,24.2437,92.7056,1,1,0,1,partial,26713,564,0,,Rice,295.62,26.56,266.62,6.43,0.89,0.76,23.49,78.03,2594.2,16.09,,,
+Mizoram::lawngtlai,Mizoram,15,Lawngtlai,lawngtlai,264,264,22.3888,92.7286,1,1,0,1,partial,15626,397,0,,Rice,205.0,14.4,143.37,6.34,0.77,0.0,24.42,74.07,3273.0,17.07,,,
+Mizoram::lunglei,Mizoram,15,Lunglei,lunglei,265,265,23.0017,92.6697,1,1,0,1,partial,16077,574,0,,Rice,192.49,12.27,117.16,6.44,0.79,2.4,24.25,73.9,2897.0,16.51,,,
+Mizoram::mamit,Mizoram,15,Mamit,mamit,266,266,23.8018,92.4666,1,1,0,1,partial,19241,434,0,,Rice,290.51,17.83,263.35,6.51,0.88,2.4,23.49,78.03,2594.2,16.51,,,
+Mizoram::saiha,Mizoram,15,Saiha,saiha,,267,22.4473,93.0115,0,0,0,1,minimal,0,0,0,,,,,,,,,20.91,72.43,2190.7,16.8,,,
+Mizoram::saitual,Mizoram,15,Saitual,saitual,727,,23.2891,92.8849,1,1,0,1,partial,15982,74,0,,Rice,186.82,17.65,116.55,6.39,0.91,1.1,,,,,,,
+Mizoram::serchhip,Mizoram,15,Serchhip,serchhip,268,268,23.241,92.9589,1,1,0,1,partial,16268,275,0,,Rice,183.32,22.77,108.92,6.36,0.85,0.0,20.78,72.6,1781.3,16.51,,,
+Mizoram::siaha,Mizoram,15,Siaha,siaha,267,,23.2891,92.8849,1,1,0,1,partial,16125,281,0,,Rice,204.42,15.95,155.99,5.95,0.74,0.45,,,,,,,
+Nagaland::chumoukedima,Nagaland,13,Chumoukedima,chumoukedima,758,,26.0588,94.4374,1,1,0,1,partial,60143,90,0,,Rice,267.7,19.34,225.01,6.16,0.64,0.47,20.2,73.9,1623.6,15.38,,,
+Nagaland::dimapur,Nagaland,13,Dimapur,dimapur,244,265,25.8359,93.8262,1,1,1,1,complete,792,864,16,5.67,Rice,184.32,24.0,308.79,6.21,0.74,0.45,22.84,73.03,1319.1,15.68,,4.21780001628,0.023
+Nagaland::kiphire,Nagaland,13,Kiphire,kiphire,614,269,25.8147,94.826,1,1,1,1,complete,101447,526,1,0.9,Rice,331.01,30.95,200.01,6.15,0.62,0.46,,,,,,,
+Nagaland::kohima,Nagaland,13,Kohima,kohima,245,270,25.7565,94.0999,1,1,1,1,complete,101894,821,3,0.0,Rice,277.75,21.85,142.08,5.97,0.81,0.54,20.2,73.9,1623.6,15.35,,,
+Nagaland::longleng,Nagaland,13,Longleng,longleng,615,268,26.5773,94.7886,1,1,0,1,partial,59420,473,0,,Rice,403.0,26.09,222.52,5.84,0.57,0.51,19.73,76.2,1873.8,15.38,,,
+Nagaland::meluri,Nagaland,13,Meluri,meluri,788,,26.0588,94.4374,1,0,0,1,partial,37199,0,0,,,345.4,24.42,208.19,6.71,0.83,0.45,20.2,73.9,1623.6,15.38,,,
+Nagaland::mokokchung,Nagaland,13,Mokokchung,mokokchung,246,262,26.464,94.5478,1,1,1,1,complete,183407,875,1,0.0,Rice,314.47,15.73,176.46,5.73,0.82,0.45,22.67,75.0,1770.9,15.38,,,
+Nagaland::mon,Nagaland,13,Mon,mon,247,261,26.693,95.0104,1,1,1,1,complete,155543,899,1,0.0,Rice,370.66,25.98,188.23,5.98,0.74,0.62,19.73,76.2,1873.8,14.53,,,
+Nagaland::niuland,Nagaland,13,Niuland,niuland,764,,26.0588,94.4374,1,1,0,1,partial,57070,88,0,,Rice,272.84,16.43,220.57,6.09,0.57,0.45,20.2,73.9,1623.6,15.38,,,
+Nagaland::noklak,Nagaland,13,Noklak,noklak,736,,26.0588,94.4374,1,1,0,1,partial,50286,85,0,,Rice,265.48,16.53,199.37,6.55,0.86,0.48,20.2,73.9,1623.6,15.38,,,
+Nagaland::peren,Nagaland,13,Peren,peren,613,271,25.4968,93.6338,1,1,1,1,complete,80857,566,1,0.28,Rice,523.73,7.15,131.98,6.37,0.87,0.55,20.4,74.07,1210.2,15.68,,,
+Nagaland::phek,Nagaland,13,Phek,phek,248,266,25.6251,94.5331,1,1,0,1,partial,119374,875,0,,Rice,281.08,13.89,212.66,5.8,0.8,0.45,,,,,,,
+Nagaland::shamator,Nagaland,13,Shamator,shamator,765,,26.0588,94.4374,1,1,0,1,partial,37048,67,0,,Rice,321.12,22.88,206.91,6.55,0.74,0.45,20.2,73.9,1623.6,15.38,,,
+Nagaland::tseminyu,Nagaland,13,Tseminyu,tseminyu,757,,26.0588,94.4374,1,1,0,1,partial,40850,71,0,,Rice,233.0,37.14,122.8,6.08,0.91,0.45,20.2,73.9,1623.6,15.38,,,
+Nagaland::tuensang,Nagaland,13,Tuensang,tuensang,249,267,26.1997,94.8581,1,1,1,1,complete,81428,774,2,0.72,Rice,236.18,18.83,221.96,6.27,0.74,0.45,17.54,76.1,1742.9,15.38,,,
+Nagaland::wokha,Nagaland,13,Wokha,wokha,250,264,26.2067,94.2027,1,1,1,1,complete,142774,904,2,0.0,Rice,527.45,7.61,129.79,6.05,0.82,0.45,20.2,73.9,1623.6,15.38,,,
+Nagaland::zunheboto,Nagaland,13,Zunheboto,zunheboto,251,263,25.9768,94.4851,1,1,0,1,partial,163198,814,0,,Rice,362.24,28.85,253.42,5.83,0.83,0.47,,,,,,,
+Odisha::angul,Odisha,21,Angul,angul,344,384,21.0654,84.9172,1,1,0,1,partial,168588,812,0,,Rice,197.35,24.56,250.77,6.66,0.66,0.45,26.39,65.5,1706.5,17.11,,,
+Odisha::anugola,Odisha,21,Anugola,anugola,344,,20.5186,84.6118,0,1,0,1,partial,0,242,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::balangir,Odisha,21,Balangir,balangir,345,393,20.5643,83.2591,1,1,1,1,complete,326363,1029,96,3.09,Rice,205.6,18.41,193.92,6.94,0.6,0.45,26.41,61.8,1424.2,17.08,,2.9299329266341463,
+Odisha::balasore,Odisha,21,Balasore,balasore,346,377,21.5411,86.9508,1,1,1,1,complete,278985,642,57,3.19,Rice,178.21,18.17,175.42,6.69,0.46,0.46,25.96,75.57,2233.0,16.0,,2.7326818070136363,
+Odisha::baragada,Odisha,21,Baragada,baragada,347,,20.5186,84.6118,0,1,0,1,partial,0,244,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::bargarh,Odisha,21,Bargarh,bargarh,347,370,21.2012,83.3377,1,1,1,1,complete,340448,779,94,2.5,Rice,208.24,28.04,246.81,6.48,0.57,0.47,26.2,62.0,1538.4,17.35,,2.5910527414550635,
+Odisha::bhadrak,Odisha,21,Bhadrak,bhadrak,348,378,20.9745,86.6383,1,1,1,1,complete,164561,601,38,2.22,Rice,245.89,25.24,204.96,6.76,0.56,0.45,26.32,77.6,2447.0,16.43,,1.1608796239166665,
+Odisha::boudh,Odisha,21,Boudh,boudh,349,391,20.6296,84.125,1,1,0,1,partial,124147,927,0,,Rice,215.27,28.37,219.35,6.87,0.56,0.48,25.83,62.77,1594.0,16.74,,,
+Odisha::cuttack,Odisha,21,Cuttack,cuttack,350,381,20.4271,85.7398,1,1,1,1,complete,282027,741,106,2.29,Rice,231.77,19.98,176.14,6.39,0.57,0.46,26.58,71.3,1714.1,16.44,,2.193404765197619,
+Odisha::debagada,Odisha,21,Debagada,debagada,351,,20.5186,84.6118,0,1,0,1,partial,0,206,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::deogarh,Odisha,21,Deogarh,deogarh,351,373,21.462,84.8081,1,1,1,1,complete,62602,755,12,3.2,Rice,181.67,7.74,228.69,6.73,0.66,0.47,25.66,65.57,1803.2,17.11,5.107272752454545,2.2337500139,
+Odisha::dhenkanal,Odisha,21,Dhenkanal,dhenkanal,352,383,20.8352,85.5651,1,1,1,1,complete,169680,984,46,3.47,Rice,176.46,21.9,237.96,6.49,0.38,0.45,,,,,,3.2394918609898373,
+Odisha::gajapati,Odisha,21,Gajapati,gajapati,353,389,19.2193,84.17,1,1,1,1,complete,53841,864,41,3.33,Rice,254.8,25.42,226.95,6.64,0.81,0.45,26.15,73.27,1520.2,16.74,,2.6039656902166666,
+Odisha::ganjam,Odisha,21,Ganjam,ganjam,354,388,19.5954,84.6068,1,1,1,1,complete,517489,1026,104,2.44,Rice,297.93,20.4,196.73,6.8,0.58,0.56,,,,,,2.2410973780677903,
+Odisha::jagatsinghpur,Odisha,21,Jagatsinghpur,jagatsinghpur,355,380,20.2269,86.3764,1,1,1,1,complete,151631,631,32,1.83,Rice,213.03,35.05,161.74,6.45,0.53,0.45,26.67,77.5,2045.1,16.43,,1.3935256269615386,
+Odisha::jajpur,Odisha,21,Jajpur,jajpur,356,382,20.8613,86.1624,1,1,1,1,complete,109756,762,65,3.24,Rice,211.0,16.93,199.6,6.41,0.43,0.45,26.27,72.33,1956.8,16.43,,3.605190968741319,
+Odisha::jharsuguda,Odisha,21,Jharsuguda,jharsuguda,357,371,21.7985,83.9086,1,1,1,1,complete,52461,785,22,2.97,Rice,191.04,31.86,284.69,5.91,0.65,0.47,25.82,62.4,1626.3,17.35,4.850000030583334,2.7370833304907407,
+Odisha::kalahandi,Odisha,21,Kalahandi,kalahandi,358,395,19.8679,83.1395,1,1,1,1,complete,393287,999,50,3.1,Rice,300.54,22.39,205.21,6.88,0.53,0.46,25.99,62.3,1325.0,16.73,,2.992960519989035,
+Odisha::kandhamal,Odisha,21,Kandhamal,kandhamal,359,390,20.0828,84.0425,1,1,1,1,complete,105842,681,30,5.2,Rice,318.71,14.97,205.77,6.02,0.37,0.45,25.32,63.37,1378.4,16.74,,5.412083344636364,
+Odisha::kandhamala,Odisha,21,Kandhamala,kandhamala,359,,20.5186,84.6118,0,1,0,1,partial,0,177,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::kataka,Odisha,21,Kataka,kataka,350,,20.5186,84.6118,0,1,0,1,partial,0,176,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::kendrapada,Odisha,21,Kendrapada,kendrapada,360,,20.5186,84.6118,0,1,0,1,partial,0,151,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::kendrapara,Odisha,21,Kendrapara,kendrapara,360,379,20.5628,86.5888,1,1,1,1,complete,166164,509,44,2.22,Rice,196.29,16.62,190.48,6.13,0.36,0.45,26.66,77.93,2439.9,16.43,,2.0315804637155175,
+Odisha::keonjhar,Odisha,21,Kendujhar,keonjhar,361,375,21.4999,85.7371,1,1,1,1,complete,219602,1047,93,3.53,Rice,208.31,14.18,154.2,6.85,0.56,0.46,25.08,68.83,1942.1,16.22,,2.943990602875587,0.02
+Odisha::khurda,Odisha,21,Khordha,khurda,362,386,20.0481,85.4454,1,1,1,1,complete,107311,829,94,3.43,Rice,247.19,9.79,179.27,6.27,0.63,0.5,,,,,4.4066667556666665,3.4629909859993244,0.023
+Odisha::koraput,Odisha,21,Koraput,koraput,363,398,18.8171,82.7376,1,1,1,1,complete,298155,1007,66,3.96,Rice,291.92,12.79,229.72,6.32,0.5,0.45,24.08,66.8,1742.8,17.2,,3.9070292227959063,
+Odisha::malkangiri,Odisha,21,Malkangiri,malkangiri,364,399,18.2592,81.9612,1,1,1,1,complete,159708,778,41,2.51,Rice,198.05,32.84,216.32,6.53,0.46,0.47,25.94,65.9,1637.8,17.61,,1.418650010945,
+Odisha::mayurbhanj,Odisha,21,Mayurbhanj,mayurbhanj,365,376,21.9306,86.3071,1,1,1,1,complete,271972,1039,99,3.62,Rice,326.89,8.1,153.23,6.06,0.55,0.45,24.23,70.93,2090.3,16.0,,3.1063506391906923,0.023
+Odisha::nabarangpur,Odisha,21,Nabarangapur,nabarangpur,366,397,19.6102,82.2922,1,1,1,1,complete,145784,846,32,3.25,Rice,175.47,19.23,213.0,6.38,0.37,0.46,24.72,65.67,1663.3,17.46,,3.0094666554200002,
+Odisha::nayagada,Odisha,21,Nayagada,nayagada,367,,20.5186,84.6118,0,1,0,1,partial,0,191,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::nayagarh,Odisha,21,Nayagarh,nayagarh,367,385,20.2189,84.9866,1,1,1,1,complete,155030,723,58,2.74,Rice,183.28,31.86,166.28,6.75,0.51,0.46,26.91,67.63,1623.9,16.74,4.480000019,2.2182007599545455,
+Odisha::nuapada,Odisha,21,Nuapada,nuapada,368,394,20.5494,82.5806,1,1,1,1,complete,111866,937,38,3.19,Rice,349.8,24.65,190.19,7.0,0.59,0.45,25.57,61.97,1534.9,17.5,,3.1036133458353334,
+Odisha::puri,Odisha,21,Puri,puri,369,387,19.898,85.7525,1,1,1,1,complete,215398,592,104,2.51,Rice,214.24,21.69,170.47,6.57,0.58,0.5,26.82,73.6,1816.0,16.87,,2.5379092768240508,
+Odisha::rayagada,Odisha,21,Rayagada,rayagada,370,396,19.3551,83.5251,1,1,1,1,complete,101080,1039,23,2.97,Rice,272.12,11.36,191.04,6.72,0.41,0.45,25.47,65.13,1322.8,16.73,,3.070113631318182,
+Odisha::sambalpur,Odisha,21,Sambalpur,sambalpur,371,372,21.4811,84.3226,1,1,1,1,complete,255200,925,91,2.92,Rice,279.4,22.7,231.82,6.47,0.56,0.48,26.08,63.43,1739.7,17.11,5.11642859172449,2.6369999986314583,
+Odisha::sonepur,Odisha,21,Sonepur,sonepur,372,,20.5186,84.6118,1,1,0,1,partial,237437,643,0,,Rice,250.99,31.4,229.2,6.84,0.45,0.46,25.83,62.77,1594.0,16.74,,,
+Odisha::sonapur,Odisha,21,Subarnapur,sonapur,372,392,20.9169,83.8411,0,1,0,1,partial,0,152,0,,Rice,,,,,,,26.86,61.2,1629.6,17.08,,,
+Odisha::sundaragada,Odisha,21,Sundaragada,sundaragada,373,,20.5186,84.6118,0,1,0,1,partial,0,266,0,,Rice,,,,,,,25.83,62.77,1594.0,16.74,,,
+Odisha::sundargarh,Odisha,21,Sundargarh,sundargarh,373,374,22.0567,84.5288,1,1,1,1,complete,299650,870,91,3.43,Rice,282.41,21.72,201.24,6.99,0.49,0.45,25.63,63.53,1679.0,17.2,4.820266687239999,3.0988781997008545,
+Puducherry::karaikal,Puducherry,34,Karaikal,karaikal,598,637,10.9284,79.796,1,1,0,1,partial,18430,347,0,,Rice,175.11,28.04,209.85,7.02,0.74,0.69,28.48,75.57,1009.0,19.37,,,
+Puducherry::mahe,Puducherry,34,Mahe,mahe,,636,11.7257,75.5468,0,1,0,1,partial,0,2,0,,Urad,,,,,,,27.37,76.63,1790.5,19.27,,,
+Puducherry::puducherry,Puducherry,34,Puducherry,puducherry,600,635,11.9028,79.7784,1,1,0,1,partial,28002,1054,0,,Rice,175.0,26.07,150.29,6.99,0.0,0.59,28.37,74.57,962.2,19.31,,,
+Puducherry::yanam,Puducherry,34,Yanam,yanam,,634,16.7214,82.2251,0,1,0,1,partial,0,52,0,,Rice,,,,,,,,,,,,,
+Punjab::amritsar,Punjab,03,Amritsar,amritsar,27,049,31.711,74.9203,1,1,1,1,complete,90450,351,46,14.44,Wheat,175.0,14.13,148.91,7.02,0.51,0.45,24.74,50.43,973.9,17.08,15.081041572783334,15.27661864547436,0.018
+Punjab::barnala,Punjab,03,Barnala,barnala,605,054,30.3978,75.4739,1,1,1,1,complete,78577,208,23,31.42,Rice,0.0,9.27,123.27,7.12,0.38,0.45,25.29,46.57,612.4,17.55,38.742564177435895,38.028166692041665,
+Punjab::bathinda,Punjab,03,Bathinda,bathinda,28,046,30.2136,75.0882,1,1,1,1,complete,226475,330,82,17.66,Wheat,209.69,17.84,92.74,7.16,0.5,0.52,26.26,41.67,454.8,17.55,18.912618970992856,18.1619102393859,0.13
+Punjab::faridkot,Punjab,03,Faridkot,faridkot,29,045,30.5855,74.7845,1,1,1,1,complete,101905,243,39,9.06,Rice,175.0,24.87,177.74,7.02,0.68,0.77,25.82,43.93,543.9,17.67,8.433857085071429,8.70466668670303,
+Punjab::fatehgarh sahib,Punjab,03,Fatehgarh Sahib,fatehgarh sahib,30,040,30.6746,76.3467,1,1,1,1,complete,54743,205,43,22.96,Rice,175.0,22.61,135.31,7.0,0.4,0.45,,,,,23.40685707724762,23.42233328415116,0.13
+Punjab::fazilka,Punjab,03,Fazilka,fazilka,651,701,30.274,74.1803,1,1,1,1,complete,82506,189,60,6.25,Wheat,0.0,25.47,214.61,7.03,0.65,0.9,26.35,41.13,484.2,17.67,6.596927146192709,5.679467407827899,
+Punjab::ferozepur,Punjab,03,Ferozepur,ferozepur,31,043,30.9069,74.7426,1,1,1,1,complete,161108,307,27,12.35,Wheat,0.0,23.87,196.27,7.08,0.68,0.47,25.34,46.77,708.8,17.67,13.832692241307692,12.219156161635416,
+Punjab::gurdaspur,Punjab,03,Gurdaspur,gurdaspur,32,035,31.9377,75.3132,1,1,1,1,complete,18386,286,62,8.62,Wheat,0.0,19.8,144.97,7.01,0.54,0.48,23.95,51.73,1571.1,16.92,9.411581880748587,8.504477457553378,
+Punjab::hoshiarpur,Punjab,03,Hoshiarpur,hoshiarpur,33,038,31.5459,75.8884,1,1,1,1,complete,4740,353,84,17.74,Wheat,0.0,0.0,0.0,7.01,0.57,0.45,24.38,51.9,1158.4,16.92,18.83094085260215,18.64384013593716,
+Punjab::jalandhar,Punjab,03,Jalandhar,jalandhar,34,037,31.2432,75.5486,1,1,1,1,complete,34177,301,59,24.65,Rice,0.0,23.17,95.26,7.0,0.37,0.45,24.88,49.23,796.2,16.92,26.029259232126986,25.71824168910986,
+Punjab::kapurthala,Punjab,03,Kapurthala,kapurthala,35,036,31.3493,75.4496,1,1,1,1,complete,22254,219,35,18.37,Rice,175.0,16.38,106.78,7.01,0.55,0.46,24.38,51.9,1158.4,16.92,18.236910571674795,18.768325391511112,0.018
+Punjab::ludhiana,Punjab,03,Ludhiana,ludhiana,36,041,30.7832,75.8647,1,1,1,1,complete,60173,340,78,19.53,Rice,175.0,25.78,110.82,7.0,0.58,0.45,24.88,49.23,796.2,17.55,20.046227957907895,19.820647722533145,
+Punjab::malerkotla,Punjab,03,Malerkotla,malerkotla,737,,30.8873,75.4903,1,1,0,1,partial,55511,41,0,,Rice,175.0,27.23,94.85,7.05,0.59,0.45,24.88,49.23,796.2,17.55,,,
+Punjab::mansa,Punjab,03,Mansa,mansa,37,047,29.9124,75.423,1,1,1,1,complete,56980,327,43,15.7,Wheat,0.0,25.24,110.58,7.39,0.62,0.45,25.74,44.2,524.5,17.47,16.65546867790625,15.772820086852631,0.13
+Punjab::moga,Punjab,03,Moga,moga,38,042,30.7267,75.1717,1,1,1,1,complete,119619,277,35,27.54,Rice,0.0,23.3,249.12,7.47,0.66,1.26,25.82,43.93,543.9,17.55,27.69583327369048,27.822568725960785,
+Punjab::pathankot,Punjab,03,Pathankot,pathankot,662,773,32.2962,75.6215,1,1,1,1,complete,8416,131,29,6.42,Wheat,175.0,17.98,106.0,7.0,0.62,0.45,19.85,54.0,1649.1,16.82,7.944827588522989,5.465999979790555,
+Punjab::patiala,Punjab,03,Patiala,patiala,41,048,30.2415,76.3556,1,1,1,1,complete,103250,305,8,35.93,Rice,175.0,15.89,93.49,7.07,0.52,0.47,25.19,47.6,696.4,17.92,33.145000075999995,34.53749990472222,
+Punjab::rupnagar,Punjab,03,Rupnagar,rupnagar,42,051,31.076,76.4645,1,1,0,1,partial,19285,290,0,,Wheat,175.0,17.37,84.81,7.0,0.45,0.45,,,,,,,
+Punjab::s a s nagar,Punjab,03,S.A.S. Nagar,s a s nagar,608,052,30.6753,76.7564,1,1,0,1,partial,6282,221,0,,Wheat,175.0,20.25,93.09,0.0,0.0,0.0,23.85,51.13,1137.5,17.92,,,
+Punjab::sangrur,Punjab,03,Sangrur,sangrur,43,053,30.2088,75.8951,1,1,1,1,complete,257035,388,53,35.13,Wheat,175.0,22.58,137.81,7.04,0.59,0.45,,,,,36.186999879249996,36.07194297747348,0.13
+Punjab::shahid bhagat singh nagar,Punjab,03,Shahid Bhagat Singh Nagar,shahid bhagat singh nagar,40,039,31.1314,76.1081,1,1,0,1,partial,60992,227,0,,Wheat,175.24,14.55,85.78,7.0,0.54,0.45,24.6,49.97,951.8,17.4,,,
+Punjab::sri muktsar sahib,Punjab,03,Sri Muktsar Sahib,sri muktsar sahib,39,044,30.2974,74.5572,1,1,0,1,partial,44438,318,0,,Wheat,0.0,12.97,155.42,7.23,0.38,0.46,26.35,41.13,484.2,17.67,,,
+Punjab::tarn taran,Punjab,03,Tarn Taran,tarn taran,609,050,31.3324,74.8323,1,1,1,1,complete,92659,218,54,18.78,Wheat,175.05,17.71,111.21,7.07,0.54,0.47,24.74,50.43,973.9,17.08,19.674444468585857,19.22865959675,0.018
+Rajasthan::ajmer,Rajasthan,08,Ajmer,ajmer,86,119,26.1338,74.615,1,1,1,1,complete,163921,904,278,10.56,Gram,175.0,30.97,249.71,7.17,0.36,0.72,25.89,45.53,471.1,19.27,12.460277918570794,8.23437758727388,
+Rajasthan::alwar,Rajasthan,08,Alwar,alwar,87,104,27.6258,76.6026,1,1,1,1,complete,174209,899,58,35.22,Bajra,189.64,32.79,186.31,7.04,0.37,0.94,26.13,46.47,720.9,17.61,35.52061239623129,39.46890375612519,0.13
+Rajasthan::balotra,Rajasthan,08,Balotra,balotra,775,,26.1965,74.7926,1,1,0,1,partial,22184,15,0,,Bajra,0.0,26.53,287.74,8.09,0.34,0.45,26.04,47.2,560.5,19.27,,,
+Rajasthan::banswara,Rajasthan,08,Banswara,banswara,88,125,23.4698,74.3615,1,1,1,1,complete,167807,900,50,4.21,Maize,175.0,30.65,246.26,7.0,0.56,0.46,27.0,50.83,658.9,19.22,7.042608001506173,3.517748292815986,0.02383333333333333
+Rajasthan::baran,Rajasthan,08,Baran,baran,89,128,24.9886,76.8455,1,1,1,1,complete,115606,873,28,6.41,Soybean,180.39,34.49,254.78,7.0,0.53,0.52,25.65,54.23,966.2,18.65,7.006570466820514,4.871106650883999,
+Rajasthan::barmer,Rajasthan,08,Barmer,barmer,90,115,25.7678,71.558,1,1,1,1,complete,53657,599,90,32.82,Bajra,175.0,37.72,205.23,7.38,0.34,0.49,27.8,37.63,268.9,20.18,34.49619901445732,33.71003790427677,
+Rajasthan::beawar,Rajasthan,08,Beawar,beawar,774,,26.1965,74.7926,1,1,0,1,partial,53793,18,0,,Moong,175.0,24.47,258.67,7.4,0.36,0.6,26.04,47.2,560.5,19.27,,,
+Rajasthan::bharatpur,Rajasthan,08,Bharatpur,bharatpur,91,105,27.2157,77.251,1,1,1,1,complete,138862,905,50,13.44,Rapeseed & Mustard,176.46,34.18,217.33,7.01,0.34,0.55,26.08,50.13,789.2,17.3,15.303011434791665,14.414760484532293,0.13
+Rajasthan::bhilwara,Rajasthan,08,Bhilwara,bhilwara,92,122,25.4904,74.8267,1,1,1,1,complete,154439,1002,74,9.98,Maize,175.0,28.75,318.57,7.09,0.58,0.91,26.16,48.07,591.3,19.25,13.081036031493245,8.4574999654725,0.023
+Rajasthan::bikaner,Rajasthan,08,Bikaner,bikaner,93,101,28.1273,73.2965,1,1,1,1,complete,165661,731,82,44.95,Guarseed,175.0,33.98,292.49,7.2,0.34,0.45,27.7,34.37,281.5,19.27,35.0677284918078,34.2629999583773,0.13
+Rajasthan::bundi,Rajasthan,08,Bundi,bundi,94,121,25.4753,75.7647,1,1,1,1,complete,132433,919,255,9.73,Wheat,0.0,36.0,298.56,7.04,0.55,0.52,,,,,11.024824159558243,8.57460216294563,
+Rajasthan::chittorgarh,Rajasthan,08,Chittorgarh,chittorgarh,95,126,24.8264,74.9099,1,1,1,1,complete,157695,991,30,9.01,Maize,175.0,23.94,229.63,7.16,0.54,0.69,25.76,50.57,705.4,19.07,11.641925327752874,6.451845664266666,
+Rajasthan::churu,Rajasthan,08,Churu,churu,96,102,28.2263,74.6193,1,1,1,1,complete,197426,609,222,25.22,Moong,175.0,11.48,205.51,7.02,0.36,0.48,26.78,38.5,420.2,18.97,25.22892659140863,24.44087247596498,
+Rajasthan::dausa,Rajasthan,08,Dausa,dausa,97,109,26.8484,76.5489,1,1,1,1,complete,254318,765,37,27.14,Bajra,175.0,35.63,218.86,7.07,0.34,0.46,25.81,46.67,666.4,18.5,25.965926057055555,23.52917279300247,0.13
+Rajasthan::deeg,Rajasthan,08,Deeg,deeg,767,,26.1965,74.7926,1,1,0,1,partial,99396,15,0,,Rapeseed & Mustard,176.32,33.41,213.6,7.01,0.34,0.58,26.04,47.2,560.5,19.27,,,
+Rajasthan::dholpur,Rajasthan,08,Dholpur,dholpur,98,106,26.6784,77.7099,1,1,1,1,complete,115312,838,27,14.38,Bajra,175.73,37.45,254.85,7.01,0.34,0.45,26.06,51.73,840.3,18.2,15.146666729121527,12.568375089883332,0.13
+Rajasthan::didwana kuchaman,Rajasthan,08,Didwana-Kuchaman,didwana kuchaman,768,,26.1965,74.7926,1,1,0,1,partial,44189,16,0,,Moong,0.0,34.25,256.9,7.28,0.43,0.69,26.04,47.2,560.5,19.27,,,
+Rajasthan::dungarpur,Rajasthan,08,Dungarpur,dungarpur,99,124,23.7359,73.8732,1,1,1,1,complete,151885,854,32,5.71,Wheat,175.0,33.73,217.53,7.01,0.52,0.45,27.4,49.77,608.5,19.57,7.759419204621212,4.115802056057292,0.02
+Rajasthan::ganganagar,Rajasthan,08,Ganganagar,ganganagar,100,099,29.3867,73.6602,1,1,1,1,complete,281108,856,44,12.79,Rapeseed & Mustard,175.0,27.46,323.5,7.01,0.34,0.82,27.43,35.5,318.8,18.13,13.002829477565893,13.235142220495122,0.13
+Rajasthan::hanumangarh,Rajasthan,08,Hanumangarh,hanumangarh,101,100,29.3042,74.64,1,1,1,1,complete,329784,798,24,16.44,Guarseed,175.0,32.9,313.78,7.1,0.35,0.62,27.02,37.63,358.9,17.78,18.11243589770513,18.363117304562962,
+Rajasthan::jaipur,Rajasthan,08,Jaipur,jaipur,102,110,27.0469,75.7266,1,1,1,1,complete,305918,888,158,35.07,Bajra,175.0,28.32,223.85,7.08,0.35,0.53,25.61,45.33,613.5,18.78,34.686948062482344,31.22002325232296,0.13
+Rajasthan::jaisalmer,Rajasthan,08,Jaisalmer,jaisalmer,103,114,27.0131,71.1928,1,1,1,1,complete,133594,569,249,39.43,Guarseed,175.0,36.5,227.98,7.98,0.34,0.45,27.96,34.47,225.4,20.06,39.520138789825985,39.09184705312766,
+Rajasthan::jalore,Rajasthan,08,Jalore,jalore,104,116,25.0401,72.1037,1,1,1,1,complete,118334,847,40,32.54,Bajra,175.0,35.72,225.59,7.35,0.41,0.49,28.4,40.53,312.3,20.26,31.7721489335307,33.67258036640803,0.13
+Rajasthan::jhalawar,Rajasthan,08,Jhalawar,jhalawar,105,129,24.2625,76.2097,1,1,1,1,complete,119858,910,270,8.79,Soybean,175.0,35.26,326.66,7.0,0.43,0.46,26.15,53.07,886.6,18.65,11.145808291159023,6.106493057543308,0.02
+Rajasthan::jhunjhunu,Rajasthan,08,Jhunjhunu,jhunjhunu,106,103,28.1196,75.5084,1,1,1,1,complete,220974,754,30,62.23,Bajra,175.0,35.04,249.04,7.19,0.34,0.47,25.98,41.37,554.5,18.57,61.92724973825,61.95587959007407,
+Rajasthan::jodhpur,Rajasthan,08,Jodhpur,jodhpur,107,113,26.6822,72.8103,1,1,1,1,complete,151548,704,104,36.44,Bajra,175.0,32.84,261.04,7.64,0.34,0.54,27.59,37.2,282.4,20.34,33.712433865780305,31.48553888727671,0.13
+Rajasthan::karauli,Rajasthan,08,Karauli,karauli,108,107,26.5331,76.9704,1,1,1,1,complete,142220,871,31,14.04,Bajra,0.0,36.47,307.37,7.0,0.53,0.49,25.92,50.6,762.6,18.5,15.11940006457,14.2228641467,
+Rajasthan::khairthal tijara,Rajasthan,08,Khairthal-Tijara,khairthal tijara,770,,26.1965,74.7926,1,1,0,1,partial,60343,14,0,,Bajra,175.0,35.27,221.06,7.09,0.34,0.46,26.04,47.2,560.5,19.27,,,
+Rajasthan::kota,Rajasthan,08,Kota,kota,109,127,25.1829,76.1426,1,1,1,1,complete,91852,863,199,9.82,Soybean,189.64,34.14,299.84,7.03,0.49,0.58,26.17,53.4,842.7,18.73,11.879365288033013,7.482084625035234,
+Rajasthan::kotputli behror,Rajasthan,08,Kotputli-Behror,kotputli behror,782,,26.1965,74.7926,1,1,0,1,partial,72360,15,0,,Bajra,175.0,33.28,219.11,7.07,0.34,0.61,26.04,47.2,560.5,19.27,,,
+Rajasthan::nagaur,Rajasthan,08,Nagaur,nagaur,110,112,27.0933,74.2744,1,1,1,1,complete,137088,786,53,40.14,Moong,0.0,33.99,265.72,7.32,0.34,0.49,26.33,41.83,477.1,19.35,44.16081256355417,39.803808704715685,0.13
+Rajasthan::pali,Rajasthan,08,Pali,pali,111,118,25.6856,73.4929,1,1,1,1,complete,97648,868,34,9.74,Moong,0.0,30.61,286.16,7.35,0.34,0.54,26.34,43.47,368.6,19.49,10.323194374794445,7.986455568985556,0.023
+Rajasthan::phalodi,Rajasthan,08,Phalodi,phalodi,772,,26.1965,74.7926,1,1,0,1,partial,61481,14,0,,Bajra,175.0,34.42,246.11,7.78,0.34,0.53,26.04,47.2,560.5,19.27,,,
+Rajasthan::pratapgarh,Rajasthan,08,Pratapgarh,pratapgarh,629,131,24.0333,74.6552,1,1,1,1,complete,79410,589,16,5.05,Soybean,175.0,34.53,269.19,7.0,0.46,0.63,26.8,49.83,673.7,19.07,8.23187496896875,3.935285710453571,
+Rajasthan::rajsamand,Rajasthan,08,Rajsamand,rajsamand,112,123,25.4017,74.0135,1,1,1,1,complete,209638,910,280,10.37,Maize,175.0,24.13,323.2,7.03,0.42,0.6,26.34,43.47,368.6,19.25,12.96923045791797,7.407451488434453,0.043
+Rajasthan::salumbar,Rajasthan,08,Salumbar,salumbar,777,,26.1965,74.7926,1,1,0,1,partial,89697,21,0,,Wheat,0.0,20.35,203.22,7.05,0.39,0.51,26.04,47.2,560.5,19.27,,,
+Rajasthan::sawai madhopur,Rajasthan,08,Sawai Madhopur,sawai madhopur,113,108,26.2004,76.4876,1,1,1,1,complete,142465,904,27,10.13,Rapeseed & Mustard,175.0,30.5,263.55,7.03,0.34,0.93,25.92,52.23,773.5,18.5,10.122993799296296,7.169833284722222,
+Rajasthan::sikar,Rajasthan,08,Sikar,sikar,114,111,27.6448,75.3284,1,1,1,1,complete,197422,790,236,37.13,Bajra,175.0,35.64,311.44,7.04,0.35,0.53,25.4,43.67,588.6,18.78,36.61108038840351,37.824778771738195,
+Rajasthan::sirohi,Rajasthan,08,Sirohi,sirohi,115,117,24.7266,72.7632,1,1,1,1,complete,106902,907,28,11.75,Castorseed,175.0,35.02,257.06,7.12,0.43,0.52,27.24,44.87,439.5,19.41,15.928913073934782,9.271007919509524,
+Rajasthan::tonk,Rajasthan,08,Tonk,tonk,116,120,26.1235,75.7127,1,1,1,1,complete,176932,947,26,7.5,Rapeseed & Mustard,226.66,36.91,306.53,7.07,0.38,0.48,26.05,49.6,653.4,19.03,9.034927609177537,6.415113629713637,
+Rajasthan::udaipur,Rajasthan,08,Udaipur,udaipur,117,130,24.3954,73.6813,1,1,1,1,complete,214466,1003,63,5.94,Maize,175.0,26.41,165.36,7.12,0.45,0.46,,,,,8.520750017896429,4.786063891649722,0.0475
+Sikkim::east sikkim,Sikkim,11,East Sikkim,east sikkim,,244,27.264,88.6797,0,0,0,1,minimal,0,0,0,,,,,,,,,7.35,78.2,1745.8,13.39,,,
+Sikkim::gangtok,Sikkim,11,Gangtok,gangtok,225,,27.4023,88.4429,1,1,0,1,partial,131413,292,0,,Maize,360.48,32.15,215.82,6.31,0.66,0.45,7.35,78.2,1745.8,13.39,,,
+Sikkim::gyalshing,Sikkim,11,Gyalshing,gyalshing,228,,27.4023,88.4429,1,1,0,1,partial,167750,285,0,,Maize,337.58,28.12,186.03,6.51,0.84,0.46,7.35,78.2,1745.8,13.39,,,
+Sikkim::mangan,Sikkim,11,Mangan,mangan,226,,27.4023,88.4429,1,1,0,1,partial,77568,278,0,,Maize,326.23,33.97,198.22,6.57,0.61,0.76,7.35,78.2,1745.8,13.39,,,
+Sikkim::namchi,Sikkim,11,Namchi,namchi,227,,27.4023,88.4429,1,1,0,1,partial,246192,290,0,,Maize,271.66,32.98,282.16,6.45,0.89,0.46,7.35,78.2,1745.8,13.39,,,
+Sikkim::north sikkim,Sikkim,11,North Sikkim,north sikkim,,241,27.7032,88.5261,0,0,0,1,minimal,0,0,0,,,,,,,,,7.35,78.2,1745.8,13.39,,,
+Sikkim::pakyong,Sikkim,11,Pakyong,pakyong,741,,27.4023,88.4429,1,1,0,1,partial,137241,28,0,,Maize,375.75,31.89,208.41,6.45,0.64,0.45,7.35,78.2,1745.8,13.39,,,
+Sikkim::soreng,Sikkim,11,Soreng,soreng,742,,27.4023,88.4429,1,1,0,1,partial,136332,22,0,,Maize,294.61,32.65,202.89,5.86,0.63,0.49,7.35,78.2,1745.8,13.39,,,
+Sikkim::south sikkim,Sikkim,11,South Sikkim,south sikkim,,243,27.2917,88.3864,0,0,0,1,minimal,0,0,0,,,,,,,,,5.45,78.67,1683.4,13.39,,,
+Sikkim::west sikkim,Sikkim,11,West Sikkim,west sikkim,,242,27.3504,88.1794,0,0,0,1,minimal,0,0,0,,,,,,,,,5.45,78.67,1683.4,13.39,,,
+Tamil Nadu::ariyalur,Tamil Nadu,33,Ariyalur,ariyalur,610,616,11.1517,79.2296,1,1,1,1,complete,135796,757,19,31.98,Rice,175.23,18.47,189.51,7.0,0.34,0.45,28.51,70.77,954.8,19.31,35.932187507631944,33.64407369193056,0.023
+Tamil Nadu::chengalpattu,Tamil Nadu,33,Chengalpattu,chengalpattu,730,0,12.6639,79.9919,1,1,0,1,partial,199668,183,0,,Rice,178.14,19.22,142.45,6.95,0.41,0.48,28.34,72.77,1069.4,19.32,,,
+Tamil Nadu::chennai,Tamil Nadu,33,Chennai,chennai,568,603,13.0049,80.2125,0,1,1,1,partial,0,58,16,3.88,Rice,,,,,,,,,,,4.583416698510715,2.8723809529583333,
+Tamil Nadu::coimbatore,Tamil Nadu,33,Coimbatore,coimbatore,569,632,10.7911,76.9844,1,1,1,1,complete,127655,1265,72,13.46,Coconut,176.39,18.57,321.11,7.1,0.37,0.53,25.51,72.03,1043.9,18.92,15.477350217594202,12.503500000690117,
+Tamil Nadu::cuddalore,Tamil Nadu,33,Cuddalore,cuddalore,570,617,11.5447,79.459,1,1,1,1,complete,408390,1091,75,30.59,Rice,175.28,28.43,220.55,7.01,0.35,0.52,28.5,69.9,900.2,19.31,33.53655388304857,30.44331274116334,0.023
+Tamil Nadu::dharmapuri,Tamil Nadu,33,Dharmapuri,dharmapuri,571,630,12.0595,78.2076,1,1,1,1,complete,179694,1217,37,9.38,Jowar,175.45,25.83,244.15,7.02,0.36,0.5,26.93,63.3,682.1,19.53,9.338046289925,7.066284343080391,
+Tamil Nadu::dindigul,Tamil Nadu,33,Dindigul,dindigul,572,612,10.3714,77.8202,1,1,1,1,complete,193896,1398,48,8.46,Jowar,178.87,15.86,290.82,6.99,0.34,0.48,27.86,66.73,924.0,19.42,9.379282924646125,7.979105068772101,
+Tamil Nadu::erode,Tamil Nadu,33,Erode,erode,573,610,11.4551,77.4454,1,1,1,1,complete,155473,1316,111,7.59,Rice,175.62,15.87,305.54,7.01,0.38,0.53,,,,,7.346596328869725,7.208585440940303,0.023
+Tamil Nadu::kallakurichi,Tamil Nadu,33,Kallakurichi,kallakurichi,729,729,11.7843,78.9905,1,1,0,1,partial,249373,215,0,,Rice,176.3,25.25,276.58,7.01,0.42,0.5,27.07,66.63,756.1,19.36,,,
+Tamil Nadu::kanchipuram,Tamil Nadu,33,Kancheepuram,kanchipuram,574,604,12.8182,79.829,1,1,1,1,complete,151138,876,67,3.98,Rice,175.58,22.14,210.84,6.97,0.35,0.45,28.33,71.53,1145.2,19.32,5.417322202817222,3.099844087357527,0.023
+Tamil Nadu::kanyakumari,Tamil Nadu,33,Kanyakumari,kanyakumari,575,629,8.3007,77.3888,1,1,1,1,complete,59300,501,22,6.99,Rice,186.17,33.74,202.05,6.71,0.38,0.51,26.71,76.07,920.1,19.08,7.750657864885964,5.1071666069958335,
+Tamil Nadu::karur,Tamil Nadu,33,Karur,karur,576,613,10.8349,78.103,1,1,1,1,complete,115100,1146,26,11.98,Jowar,175.39,20.69,265.9,7.04,0.37,0.48,,,,,13.18582061366795,9.004000739206207,
+Tamil Nadu::krishnagiri,Tamil Nadu,33,Krishnagiri,krishnagiri,577,631,12.4994,77.9957,1,1,1,1,complete,210809,1040,47,9.71,Ragi,175.08,24.88,197.93,7.0,0.43,0.46,25.88,64.33,708.9,19.72,9.366924666015873,8.907381868614584,0.023
+Tamil Nadu::madurai,Tamil Nadu,33,Madurai,madurai,578,623,9.9498,78.017,1,1,1,1,complete,242168,1215,60,6.48,Rice,175.59,23.96,281.43,7.01,0.49,0.48,27.87,67.87,960.3,19.77,7.219874275861111,5.749004047940387,
+Tamil Nadu::mayiladuthurai,Tamil Nadu,33,Mayiladuthurai,mayiladuthurai,735,,11.1016,78.5494,1,1,0,1,partial,144011,145,0,,Rice,176.64,25.66,255.27,7.0,0.38,0.48,28.13,67.63,819.7,19.36,,,
+Tamil Nadu::nagapattinam,Tamil Nadu,33,Nagapattinam,nagapattinam,579,618,10.8351,79.6861,1,1,1,1,complete,141416,627,23,5.81,Rice,175.51,23.54,208.77,7.0,0.38,0.49,28.51,70.77,954.8,19.37,6.47400000488,5.677717346113872,
+Tamil Nadu::namakkal,Tamil Nadu,33,Namakkal,namakkal,580,609,11.2913,78.0963,1,1,1,1,complete,221363,1253,56,6.84,Jowar,175.96,25.13,293.56,7.19,0.38,0.48,27.98,62.57,640.6,19.36,7.611269440126945,6.158518510986999,0.023
+Tamil Nadu::nilgiris,Tamil Nadu,33,Nilgiris,nilgiris,,611,11.4426,76.6211,0,0,1,1,partial,0,0,11,5.5,,,,,,,,24.57,68.77,792.8,18.66,5.7463666884,5.526823718050476,0.023
+Tamil Nadu::perambalur,Tamil Nadu,33,Perambalur,perambalur,581,615,11.3079,78.8653,1,1,1,1,complete,101373,1103,21,5.28,Maize,175.23,14.71,261.41,7.1,0.35,0.46,,,,,5.730315805610527,4.171132860850878,
+Tamil Nadu::pudukkottai,Tamil Nadu,33,Pudukkottai,pudukkottai,582,621,10.2756,78.9334,1,1,1,1,complete,286932,1075,40,7.68,Rice,175.87,18.13,194.7,7.0,0.35,0.46,28.51,68.07,892.9,19.73,6.891490999156757,7.7724438384457875,0.023
+Tamil Nadu::ramanathapuram,Tamil Nadu,33,Ramanathapuram,ramanathapuram,583,626,9.4792,78.7461,1,1,1,1,complete,266547,780,26,4.91,Rice,175.51,20.04,313.65,6.94,0.34,0.56,28.74,71.57,910.4,19.77,4.7942333072766665,3.9984135567660495,
+Tamil Nadu::ranipet,Tamil Nadu,33,Ranipet,ranipet,731,0,13.0064,79.4531,1,1,0,1,partial,160566,225,0,,Rice,176.07,27.12,165.63,7.07,0.42,0.48,27.64,67.9,838.4,18.84,,,
+Tamil Nadu::salem,Tamil Nadu,33,Salem,salem,584,608,11.6432,78.3155,1,1,1,1,complete,267397,1331,53,7.42,Jowar,175.92,20.88,270.77,7.07,0.34,0.48,27.98,62.57,640.6,19.36,8.349303050563636,6.2760999836755555,
+Tamil Nadu::sivaganga,Tamil Nadu,33,Sivaganga,sivaganga,585,622,9.9434,78.5575,1,1,1,1,complete,305147,1077,17,10.17,Rice,175.94,19.48,257.11,7.01,0.35,0.49,28.64,69.17,923.3,19.77,11.984900084721668,6.646771897207018,
+Tamil Nadu::tenkasi,Tamil Nadu,33,Tenkasi,tenkasi,733,0,9.0896,77.455,1,1,0,1,partial,132474,255,0,,Rice,175.37,34.46,307.63,7.0,0.38,0.47,26.91,73.9,910.7,19.04,,,
+Tamil Nadu::thanjavur,Tamil Nadu,33,Thanjavur,thanjavur,586,620,10.7052,79.2698,1,1,1,1,complete,388704,951,23,3.84,Rice,176.26,21.22,225.64,7.0,0.44,0.47,28.64,71.83,1012.7,19.37,4.721799972788333,3.329160369402256,
+Tamil Nadu::the nilgiris,Tamil Nadu,33,The Nilgiris,the nilgiris,587,,11.1016,78.5494,1,1,0,1,partial,15349,523,0,,Potato,231.81,34.14,272.0,6.39,0.75,0.46,28.13,67.63,819.7,19.36,,,
+Tamil Nadu::theni,Tamil Nadu,33,Theni,theni,588,624,9.8696,77.4313,1,1,1,1,complete,83551,1253,38,13.06,Rice,176.05,24.67,279.83,7.01,0.35,0.49,24.62,71.47,1005.3,19.04,13.182143450012404,11.360026068985487,
+Tamil Nadu::thiruvallur,Tamil Nadu,33,Thiruvallur,thiruvallur,589,602,13.2087,79.8647,1,1,1,1,complete,294288,950,44,5.34,Rice,175.34,28.93,167.85,6.84,0.35,0.5,28.33,71.53,1145.2,18.84,5.791236445871705,4.098146356693089,0.023
+Tamil Nadu::thiruvarur,Tamil Nadu,33,Thiruvarur,thiruvarur,590,619,10.7649,79.5503,1,1,1,1,complete,294176,635,11,5.75,Rice,175.24,28.52,249.8,7.02,0.36,0.52,,,,,8.11824990500625,6.249666719608334,
+Tamil Nadu::tuticorin,Tamil Nadu,33,Thoothukkudi,tuticorin,594,627,8.9423,78.0211,1,1,1,1,complete,283779,1051,38,5.44,Urad,175.08,19.72,303.65,7.1,0.37,0.5,28.56,71.83,789.7,19.97,5.527666642957143,4.101274502933824,
+Tamil Nadu::trichy,Tamil Nadu,33,Tiruchirappalli,trichy,591,614,10.8346,78.5488,1,1,1,1,complete,245278,1214,54,6.23,Rice,176.07,24.57,284.55,7.04,0.35,0.48,,,,,6.823418305283007,4.797110107120139,
+Tamil Nadu::tirunelveli,Tamil Nadu,33,Tirunelveli,tirunelveli,592,628,8.6181,77.5521,1,1,1,1,complete,119107,1199,57,5.81,Rice,191.45,23.68,259.06,7.0,0.51,0.52,26.71,76.07,920.1,19.08,6.51955354963244,5.667688661584906,
+Tamil Nadu::tirupathur,Tamil Nadu,33,Tirupathur,tirupathur,732,0,12.6025,78.6546,1,1,0,1,partial,120548,251,0,,Groundnut,175.64,29.78,206.43,7.03,0.35,0.5,,,,,,,
+Tamil Nadu::tiruppur,Tamil Nadu,33,Tiruppur,tiruppur,634,633,10.7936,77.375,1,1,1,1,complete,171884,818,34,7.06,Jowar,179.68,16.66,315.23,7.15,0.36,0.47,27.88,63.67,784.5,19.42,5.9161197870208335,4.846895214404127,
+Tamil Nadu::thiruvannamalai,Tamil Nadu,33,Tiruvannamalai,thiruvannamalai,593,606,12.4089,79.1825,1,1,1,1,complete,529854,1204,48,5.85,Rice,178.69,22.26,186.82,7.0,0.36,0.46,27.96,68.4,852.6,19.32,7.104113835014227,5.423410609056504,0.023
+Tamil Nadu::vellore,Tamil Nadu,33,Vellore,vellore,595,605,12.8936,78.9647,1,1,1,1,complete,151705,1173,74,7.75,Rice,175.57,15.67,225.73,7.08,0.46,0.51,,,,,8.213508758780995,6.684567577914865,
+Tamil Nadu::villupuram,Tamil Nadu,33,Viluppuram,villupuram,596,607,12.0736,79.5671,1,1,1,1,complete,398362,1176,50,5.06,Rice,175.62,27.65,207.93,6.99,0.41,0.48,28.38,68.8,861.6,19.32,5.988763922630555,4.374617980060766,0.023
+Tamil Nadu::virudhunagar,Tamil Nadu,33,Virudhunagar,virudhunagar,597,625,9.5013,77.942,1,1,1,1,complete,277862,1222,31,5.67,Rice,175.85,14.96,270.61,7.18,0.41,0.49,28.5,69.3,883.3,19.04,5.825684541479167,5.4484999908222225,
+Telangana::adilabad,Telangana,36,Adilabad,adilabad,501,532,19.539,78.5607,1,1,1,1,complete,54955,1371,122,8.43,Cotton,312.82,35.51,268.79,7.01,0.59,0.46,27.45,54.4,732.6,18.71,12.940700283177872,7.336548727448113,0.02
+Telangana::bhadradri kothagudem,Telangana,36,Bhadradri Kothagudem,bhadradri kothagudem,690,753,17.6851,80.763,1,1,0,1,partial,54208,387,0,,Rice,183.45,34.59,232.37,7.07,0.45,0.46,,,,,,,
+Telangana::hanumakonda,Telangana,36,Hanumakonda,hanumakonda,686,,17.8147,78.92,1,1,0,1,partial,24395,378,0,,Rice,264.42,35.99,305.35,7.0,0.49,0.48,,,,,,,
+Telangana::hyderabad,Telangana,36,Hyderabad,hyderabad,507,536,17.3969,78.4621,0,1,1,1,partial,0,11,22,8.63,,,,,,,,26.5,59.07,549.5,18.9,12.282675444166665,6.382055561405556,
+Telangana::jagitial,Telangana,36,Jagitial,jagitial,681,,17.8147,78.92,1,1,0,1,partial,61265,327,0,,Rice,252.36,33.45,166.48,7.46,0.48,0.45,,,,,,,
+Telangana::jagtial,Telangana,36,Jagtial,jagtial,,737,18.8275,78.9056,0,0,0,1,minimal,0,0,0,,,,,,,,,27.61,53.87,725.2,18.98,,,
+Telangana::jangaon,Telangana,36,Jangaon,jangaon,,752,17.7211,79.2826,0,0,1,1,partial,0,0,19,11.92,,,,,,,,27.68,59.63,558.8,18.64,14.469473725999999,9.957631616473686,
+Telangana::jangoan,Telangana,36,Jangoan,jangoan,689,,17.8147,78.92,1,1,0,1,partial,56779,464,0,,Rice,183.19,36.48,276.03,7.04,0.36,0.45,,,,,,,
+Telangana::jayashankar bhupalapally,Telangana,36,Jayashankar Bhupalapally,jayashankar bhupalapally,687,750,18.4998,79.8798,1,1,0,1,partial,65927,357,0,,Rice,197.83,36.06,291.2,7.0,0.39,0.45,28.11,58.9,967.8,18.69,,,
+Telangana::jogulamba gadwal,Telangana,36,Jogulamba Gadwal,jogulamba gadwal,695,744,16.076,77.831,1,1,0,1,partial,72751,476,0,,Rice,193.16,37.96,200.72,6.99,0.4,0.45,28.29,55.47,383.8,19.69,,,
+Telangana::kamareddy,Telangana,36,Kamareddy,kamareddy,685,736,18.3103,78.0655,1,1,1,1,complete,36626,442,17,13.08,Rice,217.9,34.28,217.07,7.0,0.64,0.45,27.39,53.73,668.3,18.98,16.53441176470588,11.219411764705882,
+Telangana::karimnagar,Telangana,36,Karimnagar,karimnagar,508,534,18.3747,79.2331,1,1,1,1,complete,46847,1207,95,5.7,Rice,175.11,37.8,284.09,6.98,0.7,0.46,,,,,8.215352224898625,4.3149925927946295,0.023
+Telangana::khammam,Telangana,36,Khammam,khammam,509,541,17.1943,80.413,1,1,1,1,complete,91298,1250,113,6.3,Rice,194.4,36.94,296.79,7.19,0.4,0.45,28.02,67.57,1000.6,18.18,8.531327435800884,5.65903703941734,0.0658
+Telangana::komaram bheem,Telangana,36,Komaram Bheem,komaram bheem,,733,19.3536,79.3744,0,0,0,1,minimal,0,0,0,,,,,,,,,27.77,55.17,924.5,18.62,,,
+Telangana::kumuram bheem asifabad,Telangana,36,Kumuram Bheem Asifabad,kumuram bheem asifabad,699,,17.8147,78.92,1,1,0,1,partial,43380,430,0,,Cotton,317.06,34.86,221.78,7.01,0.63,0.45,,,,,,,
+Telangana::mahabubabad,Telangana,36,Mahabubabad,mahabubabad,688,751,17.6775,79.9367,1,1,1,1,complete,47841,387,25,6.14,Rice,201.98,36.93,263.29,6.92,0.38,0.45,27.79,63.3,757.1,18.64,9.478500058675,5.00800000934,
+Telangana::mahabubnagar,Telangana,36,Mahabubnagar,mahabubnagar,512,538,16.7386,78.0089,1,1,1,1,complete,25658,1401,154,8.71,Rice,197.16,37.5,199.56,7.0,0.48,0.5,27.4,56.77,431.5,19.12,11.740025059409776,6.888619844600343,0.09266666666666667
+Telangana::mancherial,Telangana,36,Mancherial,mancherial,684,735,19.0169,79.4503,1,1,1,1,complete,32848,375,13,6.25,Rice,316.54,33.71,251.88,7.0,0.63,0.45,28.08,55.07,882.0,18.62,8.832692347923077,4.690384583115385,
+Telangana::medak,Telangana,36,Medak,medak,513,535,17.9494,78.2736,1,1,1,1,complete,17408,1473,114,10.9,Rice,175.73,35.33,293.69,6.97,0.76,0.45,26.71,56.37,645.6,18.9,14.709912250228802,9.355355212671212,0.023
+Telangana::medchal malkajgiri,Telangana,36,Medchal Malkajgiri,medchal malkajgiri,700,742,17.5464,78.5464,1,1,0,1,partial,32832,248,0,,Rice,481.11,31.9,287.97,7.03,0.47,0.8,26.5,59.07,549.5,18.9,,,
+Telangana::mulugu,Telangana,36,Mulugu,mulugu,720,780,18.2473,80.2821,1,1,1,1,complete,15878,224,22,7.96,Rice,197.07,37.75,244.57,7.01,0.39,0.45,27.72,61.73,828.1,18.05,10.166190505119047,7.094090926454545,
+Telangana::nagarkurnool,Telangana,36,Nagarkurnool,nagarkurnool,694,746,16.3848,78.6312,1,1,1,1,complete,17900,482,26,10.08,Rice,185.9,37.95,238.15,7.01,0.46,0.45,,,,,10.7228847055,9.450384603,
+Telangana::nalgonda,Telangana,36,Nalgonda,nalgonda,514,539,16.8443,79.1656,1,1,1,1,complete,35688,1152,153,5.71,Rice,233.28,36.04,188.26,7.08,0.43,0.47,28.28,59.9,499.6,18.65,7.357882138701168,4.175167868889643,0.13
+Telangana::narayanpet,Telangana,36,Narayanpet,narayanpet,721,781,16.6529,77.5516,1,1,1,1,complete,90386,339,11,11.78,Rice,177.01,34.49,285.56,7.03,0.43,0.46,28.05,53.37,421.9,19.69,12.83318168509091,11.539545448454545,
+Telangana::nirmal,Telangana,36,Nirmal,nirmal,680,734,19.1182,78.4147,1,1,1,1,complete,21605,412,7,7.8,Rice,180.76,28.83,150.43,6.89,0.64,1.38,,,,,10.77142858557143,6.415714221642857,
+Telangana::nizamabad,Telangana,36,Nizamabad,nizamabad,516,533,18.6956,78.2166,1,1,1,1,complete,25459,1349,85,7.72,Rice,190.01,36.95,243.52,7.02,0.5,0.45,27.39,53.73,668.3,18.98,11.397205190961538,5.427619884344445,0.023000000000000003
+Telangana::peddapalli,Telangana,36,Peddapalli,peddapalli,682,738,18.6251,79.4758,1,1,0,1,partial,32689,318,0,,Rice,175.0,37.52,253.63,6.98,0.68,0.45,,,,,,,
+Telangana::rajanna sircilla,Telangana,36,Rajanna Sircilla,rajanna sircilla,683,739,18.4182,78.7504,1,1,0,1,partial,17816,371,0,,Rice,175.46,37.51,265.95,6.9,0.64,0.45,27.42,54.63,696.3,18.98,,,
+Telangana::rangareddy,Telangana,36,Ranga Reddy,rangareddy,518,537,17.1711,78.4119,1,1,1,1,complete,44947,1476,122,9.59,Rice,230.55,29.98,173.17,6.82,0.57,0.46,26.37,58.43,502.3,18.9,13.395582575264749,8.171342036383479,0.023
+Telangana::sangareddy,Telangana,36,Sangareddy,sangareddy,691,740,17.7819,77.8916,1,1,0,1,partial,46179,499,0,,Cotton,176.21,27.58,287.0,7.0,0.59,0.45,26.71,56.37,645.6,19.06,,,
+Telangana::siddipet,Telangana,36,Siddipet,siddipet,692,741,18.0204,78.8672,1,1,1,1,complete,51081,496,34,14.55,Rice,178.2,31.87,294.49,6.96,0.6,0.45,26.68,57.47,639.8,18.98,16.65367653789706,13.033382336470588,
+Telangana::suryapet,Telangana,36,Suryapet,suryapet,696,748,17.0897,79.7506,1,1,1,1,complete,57696,365,25,8.82,Rice,262.94,36.24,162.96,7.02,0.48,0.45,28.36,63.8,717.9,18.64,10.489799997719999,6.96840003356,
+Telangana::vikarabad,Telangana,36,Vikarabad,vikarabad,698,743,17.2005,77.749,1,1,1,1,complete,47720,506,28,13.4,Rice,175.79,37.15,287.6,7.0,0.43,0.47,27.46,54.2,510.8,19.06,15.343392913035714,12.399999929339286,
+Telangana::wanaparthy,Telangana,36,Wanaparthy,wanaparthy,693,745,16.278,78.0378,1,1,1,1,complete,60909,442,9,6.18,Rice,211.19,37.93,206.29,7.0,0.44,0.45,27.4,56.77,431.5,19.12,7.397222161055556,4.8683334177777775,
+Telangana::warangal rural,Telangana,36,Warangal Rural,warangal rural,,749,17.9524,79.7171,0,0,1,1,partial,0,0,105,6.3,,,,,,,,27.72,61.73,828.1,18.64,9.305038190332569,4.20909722540052,0.023
+Telangana::warangal urban,Telangana,36,Warangal Urban,warangal urban,522,540,18.0668,79.4773,1,1,1,1,complete,33182,1256,5,6.87,Rice,208.14,35.95,287.29,7.0,0.47,0.45,27.5,59.0,653.7,18.69,9.421944402152777,5.4883000526800005,
+Telangana::yadadri bhuvanagiri,Telangana,36,Yadadri Bhuvanagiri,yadadri bhuvanagiri,697,747,17.4313,78.9833,1,1,0,1,partial,113662,402,0,,Rice,225.97,36.66,121.9,7.22,0.43,0.45,26.5,59.07,549.5,18.9,,,
+Tripura::dhalai,Tripura,16,Dhalai,dhalai,269,291,23.8395,91.9304,1,1,1,1,complete,101045,746,10,2.94,Rice,212.52,32.42,181.66,5.71,0.87,0.45,24.49,77.77,2673.4,16.44,,3.7038750206750004,
+Tripura::gomati,Tripura,16,Gomati,gomati,654,709,23.5187,91.6383,1,1,0,1,partial,127156,495,0,,Rice,239.0,20.31,178.74,6.1,0.6,0.5,24.24,78.6,2701.7,16.44,,,
+Tripura::khowai,Tripura,16,Khowai,khowai,652,708,23.9161,91.646,1,1,0,1,partial,61541,491,0,,Rice,257.47,21.22,186.28,6.15,0.49,0.45,24.49,77.77,2673.4,16.44,,,
+Tripura::north tripura,Tripura,16,North Tripura,north tripura,270,292,24.1257,92.1987,1,1,1,1,complete,92024,742,24,2.76,Rice,355.59,18.56,187.37,5.83,0.85,0.45,23.49,78.03,2594.2,16.09,,3.0913750052625,
+Tripura::sepahijala,Tripura,16,Sepahijala,sepahijala,653,,23.7826,91.7234,1,1,0,1,partial,74991,479,0,,Rice,231.7,21.15,178.73,5.99,0.41,0.45,24.49,77.77,2673.4,16.44,,,
+Tripura::sipahijala,Tripura,16,Sipahijala,sipahijala,,707,23.6024,91.3769,0,0,0,1,minimal,0,0,0,,,,,,,,,24.72,79.07,2708.5,16.44,,,
+Tripura::south tripura,Tripura,16,South Tripura,south tripura,271,290,23.2033,91.5735,1,1,1,1,complete,53087,745,18,3.64,Rice,238.74,22.6,181.94,5.92,0.44,0.45,24.61,78.9,3164.2,16.44,,2.2205555817583336,
+Tripura::unakoti,Tripura,16,Unakoti,unakoti,655,,23.7826,91.7234,1,1,0,1,partial,24647,489,0,,Rice,358.55,18.2,187.18,5.82,0.86,0.46,24.49,77.77,2673.4,16.44,,,
+Tripura::unokoti,Tripura,16,Unokoti,unokoti,,710,24.1857,92.0323,0,0,0,1,minimal,0,0,0,,,,,,,,,24.49,77.77,2673.4,16.09,,,
+Tripura::west tripura,Tripura,16,West Tripura,west tripura,272,289,23.8695,91.391,1,1,1,1,complete,86461,721,6,7.21,Rice,258.62,19.59,184.86,6.12,0.47,0.45,24.94,77.27,2719.3,16.44,,8.670333353666665,
+Uttar Pradesh::agra,Uttar Pradesh,09,Agra,agra,118,146,27.03,78.1018,1,1,1,1,complete,287861,904,15,17.05,Wheat,175.88,20.66,250.92,7.0,0.35,0.51,26.11,50.7,755.0,16.94,20.598958345979167,19.25457403844074,
+Uttar Pradesh::aligarh,Uttar Pradesh,09,Aligarh,aligarh,119,143,27.9371,78.0436,1,1,1,1,complete,215980,947,13,7.06,Wheat,204.91,10.96,104.34,7.39,0.39,0.53,25.44,51.1,855.9,16.94,7.8084999331,7.127777781972223,
+Uttar Pradesh::ambedkar nagar,Uttar Pradesh,09,Ambedkar Nagar,ambedkar nagar,121,178,26.4281,82.7139,1,1,1,1,complete,172515,882,16,4.77,Rice,175.8,14.04,182.72,7.04,0.35,0.46,25.94,55.93,1081.3,16.36,5.788571425904762,3.7727857291642857,0.13
+Uttar Pradesh::amethi,Uttar Pradesh,09,Amethi,amethi,640,706,26.2895,81.637,1,1,0,1,partial,248711,539,0,,Rice,179.4,16.41,169.44,7.05,0.42,0.47,25.91,55.43,1031.8,16.83,,,
+Uttar Pradesh::amroha,Uttar Pradesh,09,Amroha,amroha,154,137,28.814,78.3397,1,1,1,1,complete,107960,677,12,13.58,Wheat,175.84,17.88,179.2,7.0,0.43,0.46,24.77,53.47,1142.3,16.64,13.491166588666667,13.567499936444444,
+Uttar Pradesh::auraiya,Uttar Pradesh,09,Auraiya,auraiya,122,162,26.6331,79.46,1,1,1,1,complete,134366,894,12,6.25,Wheat,177.46,23.59,188.9,7.0,0.35,0.45,25.99,54.1,1057.3,17.59,8.09185194087037,5.918962955038889,
+Uttar Pradesh::ayodhya,Uttar Pradesh,09,Ayodhya,ayodhya,140,177,26.6517,82.0489,1,1,1,1,complete,211082,901,15,4.6,Rice,179.67,14.26,166.61,7.0,0.35,0.46,25.91,55.43,1031.8,16.36,5.5966666262333336,3.887303030318182,0.13
+Uttar Pradesh::azamgarh,Uttar Pradesh,09,Azamgarh,azamgarh,123,191,26.0796,83.0783,1,1,1,1,complete,421902,1011,23,4.04,Rice,175.16,19.99,188.21,7.01,0.34,0.45,26.04,56.73,1051.5,16.06,5.953859659245614,3.2308947469850877,
+Uttar Pradesh::baghpat,Uttar Pradesh,09,Baghpat,baghpat,124,139,29.0593,77.3013,1,1,1,1,complete,108102,713,2,25.83,Sugarcane,186.31,17.26,183.05,7.0,0.36,0.45,24.81,52.43,1168.9,16.79,26.465000155,27.2258330975,
+Uttar Pradesh::bahraich,Uttar Pradesh,09,Bahraich,bahraich,125,180,27.7247,81.4947,1,1,1,1,complete,268792,989,18,4.45,Wheat,175.08,17.12,181.36,7.0,0.35,0.45,,,,,4.573166668383333,3.4695151704969693,0.13
+Uttar Pradesh::ballia,Uttar Pradesh,09,Ballia,ballia,126,193,25.856,84.0967,1,1,1,1,complete,326206,897,22,3.52,Wheat,183.48,24.99,183.89,7.0,0.35,0.46,26.1,57.43,896.1,16.31,5.560606075,2.817507573223485,0.023
+Uttar Pradesh::balrampur,Uttar Pradesh,09,Balrampur,balrampur,127,182,27.4508,82.4047,1,1,1,1,complete,171369,797,19,3.41,Rice,175.62,18.74,169.57,7.0,0.38,0.45,,,,,4.530555555731481,2.9541578854026316,
+Uttar Pradesh::banda,Uttar Pradesh,09,Banda,banda,128,170,25.4098,80.4968,1,1,1,1,complete,153428,883,21,7.26,Wheat,175.65,26.1,179.25,7.0,0.4,0.45,26.23,56.67,1326.2,16.91,7.833703685166666,4.979013870195833,
+Uttar Pradesh::bara banki,Uttar Pradesh,09,Bara Banki,bara banki,129,,27.0296,80.4715,1,1,0,1,partial,287974,985,0,,Rice,183.93,17.85,176.71,7.01,0.4,0.46,25.58,54.97,1312.1,16.78,,,
+Uttar Pradesh::barabanki,Uttar Pradesh,09,Barabanki,barabanki,,176,26.9532,81.3334,0,0,1,1,partial,0,0,31,4.77,,,,,,,,25.59,55.63,1222.2,16.83,6.606742425863637,4.120282618682609,0.13
+Uttar Pradesh::bareilly,Uttar Pradesh,09,Bareilly,bareilly,130,150,28.4738,79.4352,1,1,1,1,complete,287685,931,19,5.65,Rice,175.97,13.62,181.1,7.0,0.35,0.48,24.91,54.8,1412.8,16.53,5.643111109777777,4.890705123660256,
+Uttar Pradesh::basti,Uttar Pradesh,09,Basti,basti,131,185,26.8233,82.6137,1,1,1,1,complete,267602,857,10,3.07,Rice,175.48,24.15,167.6,7.0,0.34,0.45,25.65,56.87,1176.7,16.36,4.63729167975,2.8087499916,
+Uttar Pradesh::bhadohi,Uttar Pradesh,09,Bhadohi,bhadohi,179,198,25.336,82.4552,1,1,1,1,complete,108000,756,5,7.04,Wheat,175.0,12.37,209.78,7.0,0.34,0.45,,,,,9.888333400666667,4.505999994050001,0.13
+Uttar Pradesh::bijnor,Uttar Pradesh,09,Bijnor,bijnor,132,134,29.3775,78.4171,1,1,1,1,complete,210488,786,13,8.11,Sugarcane,176.19,16.46,187.9,7.0,0.37,0.46,24.56,53.3,1169.1,17.15,9.456904727880953,8.023428516564286,0.13
+Uttar Pradesh::budaun,Uttar Pradesh,09,Budaun,budaun,133,149,28.0855,79.0544,1,1,1,1,complete,288054,1007,17,10.83,Wheat,175.12,15.4,160.18,7.0,0.36,0.45,25.3,52.6,1016.8,16.53,13.47814827203704,14.85881241109375,0.13
+Uttar Pradesh::bulandshahar,Uttar Pradesh,09,Bulandshahr,bulandshahar,134,142,28.3549,78.0355,1,1,0,1,partial,307205,970,0,,Wheat,189.87,22.13,189.72,7.0,0.36,0.45,,,,,,,
+Uttar Pradesh::chandauli,Uttar Pradesh,09,Chandauli,chandauli,135,196,25.1825,83.2306,1,1,1,1,complete,172790,836,10,4.95,Rice,175.65,10.75,183.99,7.0,0.34,0.45,25.82,57.97,1070.7,16.24,7.655555530574073,3.6879833536216666,0.023
+Uttar Pradesh::chitrakoot,Uttar Pradesh,09,Chitrakoot,chitrakoot,136,171,25.2051,81.1135,1,1,1,1,complete,89931,796,12,10.36,Wheat,175.23,16.51,219.62,7.0,0.38,0.45,,,,,13.425555608518518,9.367166712288888,0.13
+Uttar Pradesh::deoria,Uttar Pradesh,09,Deoria,deoria,137,190,26.3778,83.8466,1,1,1,1,complete,307031,892,10,3.0,Rice,176.32,15.95,183.28,7.0,0.45,0.45,25.91,57.23,1115.2,16.06,4.187222255537037,2.506592554775926,0.13
+Uttar Pradesh::etah,Uttar Pradesh,09,Etah,etah,138,201,27.5124,78.7149,1,1,1,1,complete,153593,969,19,7.61,Wheat,197.0,18.95,201.47,7.0,0.37,0.45,,,,,9.0816666126,8.265583361291666,
+Uttar Pradesh::etawah,Uttar Pradesh,09,Etawah,etawah,139,161,26.741,79.0639,1,1,1,1,complete,153454,879,10,10.64,Wheat,245.62,23.17,195.84,7.0,0.38,0.45,25.99,54.1,1057.3,17.59,13.66416638311111,14.041309441095239,0.13
+Uttar Pradesh::farrukhabad,Uttar Pradesh,09,Farrukhabad,farrukhabad,141,159,27.4335,79.4343,1,1,1,1,complete,126067,989,8,12.35,Wheat,175.12,20.19,192.6,7.0,0.34,0.45,25.56,52.8,1179.9,16.83,8.7374998535,9.200999999399999,
+Uttar Pradesh::fatehpur,Uttar Pradesh,09,Fatehpur,fatehpur,142,172,25.8405,80.8163,1,1,1,1,complete,251999,996,16,10.41,Wheat,175.0,26.92,201.23,7.01,0.34,0.49,25.94,56.53,1263.5,16.91,10.137121186060606,8.823038461069231,
+Uttar Pradesh::firozabad,Uttar Pradesh,09,Firozabad,firozabad,143,147,27.1869,78.5561,1,1,1,1,complete,172649,952,16,9.58,Wheat,175.72,21.36,212.88,7.0,0.38,0.46,25.88,52.57,887.0,16.94,12.932708114979167,11.871537014462964,
+Uttar Pradesh::gautam budh nagar,Uttar Pradesh,09,Gautam Buddha Nagar,gautam budh nagar,144,141,28.3786,77.5365,1,1,0,1,partial,52748,647,0,,Wheat,210.03,15.86,198.22,7.0,0.39,0.78,25.25,50.7,1041.6,17.07,,,
+Uttar Pradesh::ghaziabad,Uttar Pradesh,09,Ghaziabad,ghaziabad,145,140,28.7621,77.43,1,1,1,1,complete,71992,678,7,12.89,Wheat,227.8,16.68,186.0,7.0,0.42,0.5,24.81,52.43,1168.9,17.07,16.02583335241667,15.74199991875,
+Uttar Pradesh::ghazipur,Uttar Pradesh,09,Ghazipur,ghazipur,146,195,25.5807,83.4942,1,1,1,1,complete,307126,936,28,5.47,Rice,175.32,14.06,187.37,7.01,0.35,0.45,26.25,57.27,975.5,16.24,7.2200877167192985,3.9724602977658727,
+Uttar Pradesh::gonda,Uttar Pradesh,09,Gonda,gonda,147,183,27.0753,82.0728,1,1,1,1,complete,307205,927,13,3.5,Rice,175.4,16.96,158.72,7.0,0.37,0.45,,,,,4.743703746777778,3.001555549072222,
+Uttar Pradesh::gorakhpur,Uttar Pradesh,09,Gorakhpur,gorakhpur,148,188,26.6541,83.3527,1,1,1,1,complete,383869,941,7,4.06,Rice,176.03,14.34,176.76,7.0,0.43,0.45,26.03,55.73,1048.7,16.06,5.7611109945,3.6991666278000004,0.13
+Uttar Pradesh::hamirpur,Uttar Pradesh,09,Hamirpur,hamirpur,149,168,25.8053,79.879,1,1,1,1,complete,125975,876,17,11.35,Wheat,175.12,21.05,185.17,7.0,0.37,0.45,,,,,9.371666648166666,9.990116573546667,
+Uttar Pradesh::hapur,Uttar Pradesh,09,Hapur,hapur,661,705,28.6924,77.8803,1,1,0,1,partial,71928,374,0,,Sugarcane,205.19,19.64,190.46,7.0,0.39,0.45,25.08,52.3,1025.8,17.07,,,
+Uttar Pradesh::hardoi,Uttar Pradesh,09,Hardoi,hardoi,150,155,27.3115,80.1702,1,1,1,1,complete,364791,1040,34,4.68,Wheat,175.43,31.83,187.52,7.0,0.39,0.45,25.38,54.5,1412.9,16.78,5.4947101560797105,4.207077379799999,
+Uttar Pradesh::hathras,Uttar Pradesh,09,Hathras,hathras,163,144,27.5999,78.2081,1,1,1,1,complete,134326,912,13,9.92,Wheat,176.48,17.77,197.11,7.0,0.34,0.45,25.82,50.53,762.6,16.94,9.873888963277778,9.152055593133333,0.13
+Uttar Pradesh::jalaun,Uttar Pradesh,09,Jalaun,jalaun,151,165,26.0912,79.4334,1,1,1,1,complete,172758,853,30,10.05,Wheat,175.45,17.44,324.43,7.0,0.39,0.45,26.21,54.73,1033.7,17.59,10.64783951408642,7.524613054973214,
+Uttar Pradesh::jaunpur,Uttar Pradesh,09,Jaunpur,jaunpur,152,194,25.7233,82.6142,1,1,1,1,complete,402924,954,36,5.52,Wheat,176.1,16.22,182.76,7.02,0.35,0.46,26.32,56.57,1116.8,16.46,6.269637660891305,5.083298812125287,0.023
+Uttar Pradesh::jhansi,Uttar Pradesh,09,Jhansi,jhansi,153,166,25.4333,78.8724,1,1,1,1,complete,143961,929,23,7.23,Wheat,176.2,13.3,274.01,7.0,0.41,0.46,25.87,56.13,1021.9,17.86,8.224117607156861,6.606798223508773,
+Uttar Pradesh::kannauj,Uttar Pradesh,09,Kannauj,kannauj,155,160,27.0001,79.6373,1,1,1,1,complete,153589,942,9,11.87,Maize,175.17,18.25,183.37,7.0,0.39,0.45,25.79,53.1,1109.0,16.83,11.0756666714,10.66285708975,
+Uttar Pradesh::kanpur dehat,Uttar Pradesh,09,Kanpur Dehat,kanpur dehat,156,163,26.4462,79.8502,1,1,1,1,complete,191981,865,9,9.31,Wheat,175.35,16.62,188.19,7.0,0.34,0.45,25.89,54.67,1213.4,17.59,8.773333430333333,7.727979170858333,
+Uttar Pradesh::kanpur,Uttar Pradesh,09,Kanpur Nagar,kanpur,157,164,26.4715,80.1384,1,1,1,1,complete,191935,1036,20,11.56,Wheat,175.16,17.18,179.82,7.0,0.35,0.5,25.89,54.67,1213.4,16.95,7.231794852782051,8.06474365740641,
+Uttar Pradesh::kasganj,Uttar Pradesh,09,Kasganj,kasganj,633,202,27.7415,78.8669,1,1,0,1,partial,125765,592,0,,Wheat,187.35,16.66,189.07,7.0,0.34,0.45,25.63,51.93,907.6,16.94,,,
+Uttar Pradesh::kaushambi,Uttar Pradesh,09,Kaushambi,kaushambi,158,174,25.5303,81.4016,1,1,1,1,complete,153606,974,13,13.07,Wheat,175.02,17.61,275.42,7.0,0.34,0.45,26.31,56.07,1198.8,17.03,14.768888908333333,12.549076897307692,0.033
+Uttar Pradesh::kushinagar,Uttar Pradesh,09,Kushinagar,kushinagar,160,189,26.8554,83.9182,1,1,1,1,complete,268667,962,9,2.07,Rice,176.27,19.19,177.47,7.01,0.4,0.46,25.4,60.03,1382.7,16.06,3.671000003733333,1.90920000195,
+Uttar Pradesh::lakhimpur kheri,Uttar Pradesh,09,Lakhimpur Kheri,lakhimpur kheri,159,153,28.0853,80.6007,1,1,1,1,complete,287986,1031,15,3.81,Sugarcane,176.03,18.31,188.88,7.01,0.35,0.46,25.11,56.43,1590.5,16.46,4.583888906018519,3.3312500042799997,
+Uttar Pradesh::lalitpur,Uttar Pradesh,09,Lalitpur,lalitpur,161,167,24.707,78.578,1,1,1,1,complete,107997,856,17,5.04,Urad,195.99,14.89,279.04,7.0,0.54,0.45,25.45,55.83,1088.9,18.26,6.6729999138333325,4.175833344377778,
+Uttar Pradesh::lucknow,Uttar Pradesh,09,Lucknow,lucknow,162,157,26.8551,80.8633,1,1,1,1,complete,153608,934,42,14.76,Wheat,186.61,17.04,244.02,7.0,0.64,0.53,25.58,54.97,1312.1,16.95,14.799567896166666,13.691724255273718,0.13
+Uttar Pradesh::maharajganj,Uttar Pradesh,09,Maharajganj,maharajganj,,187,27.1889,83.5254,0,0,1,1,partial,0,0,8,2.3,,,,,,,,25.4,60.03,1382.7,16.67,4.291999966333334,1.90799999772,
+Uttar Pradesh::mahoba,Uttar Pradesh,09,Mahoba,mahoba,165,169,25.3522,79.7127,1,1,1,1,complete,71998,789,12,5.87,Gram,175.0,22.64,235.43,7.0,0.35,0.45,26.1,56.97,1257.0,17.7,8.030555592425927,5.555318139562122,
+Uttar Pradesh::mahrajganj,Uttar Pradesh,09,Mahrajganj,mahrajganj,164,,27.0296,80.4715,1,1,0,1,partial,230329,879,0,,Rice,176.02,13.46,177.69,7.0,0.52,0.45,25.58,54.97,1312.1,16.78,,,
+Uttar Pradesh::mainpuri,Uttar Pradesh,09,Mainpuri,mainpuri,166,148,27.1923,79.0631,1,1,1,1,complete,172681,954,21,5.85,Wheat,175.91,24.32,256.41,7.01,0.39,0.72,25.79,53.1,1109.0,16.83,6.087380959928572,4.89624999114375,
+Uttar Pradesh::mathura,Uttar Pradesh,09,Mathura,mathura,167,145,27.6023,77.6397,1,1,1,1,complete,191908,802,7,7.25,Wheat,175.44,26.77,194.96,7.19,0.42,0.51,25.95,49.63,793.7,17.3,5.576000086066666,6.680749980716667,
+Uttar Pradesh::mau,Uttar Pradesh,09,Mau,mau,168,192,26.075,83.6083,1,1,1,1,complete,172666,859,12,4.0,Wheat,175.46,21.47,189.41,7.0,0.34,0.46,26.01,57.37,1022.0,16.06,5.245624989354166,3.2638124610791666,
+Uttar Pradesh::meerut,Uttar Pradesh,09,Meerut,meerut,169,138,29.0413,77.7941,1,1,1,1,complete,230468,828,11,12.75,Sugarcane,214.98,16.34,200.15,7.0,0.4,0.46,24.81,52.43,1168.9,16.79,12.586060705848485,12.47734845875303,
+Uttar Pradesh::mirzapur,Uttar Pradesh,09,Mirzapur,mirzapur,170,199,24.9742,82.6043,1,1,1,1,complete,230249,882,16,7.17,Wheat,175.11,14.51,220.46,7.0,0.41,0.45,26.09,56.83,1140.3,17.45,8.327083440708334,5.914766643418889,0.13
+Uttar Pradesh::moradabad,Uttar Pradesh,09,Moradabad,moradabad,171,135,28.8627,78.7871,1,1,1,1,complete,153507,888,20,11.41,Rice,175.95,23.41,168.98,7.0,0.42,0.46,24.77,53.83,1273.0,16.64,12.541499903,11.318740759483333,
+Uttar Pradesh::muzaffarnagar,Uttar Pradesh,09,Muzaffarnagar,muzaffarnagar,172,133,29.4118,77.7147,1,1,1,1,complete,173143,848,21,10.51,Sugarcane,175.82,24.49,152.62,7.0,0.41,0.45,,,,,12.102083324444445,11.513680512479167,
+Uttar Pradesh::pilibhit,Uttar Pradesh,09,Pilibhit,pilibhit,173,151,28.5191,79.995,1,1,1,1,complete,126006,871,11,3.4,Rice,175.08,17.08,172.14,7.0,0.4,0.45,24.68,57.27,1658.7,16.53,4.281666676136364,3.1044444496694443,
+Uttar Pradesh::pratapgarh,Uttar Pradesh,09,Pratapgarh,pratapgarh,174,173,25.8689,81.8814,1,1,1,1,complete,326324,918,37,5.83,Wheat,175.6,23.36,188.99,7.0,0.35,0.45,26.0,56.2,1058.3,17.03,7.364731181010752,4.774102942593138,
+Uttar Pradesh::prayagraj,Uttar Pradesh,09,Prayagraj,prayagraj,120,175,25.3123,81.9542,1,1,1,1,complete,441541,911,25,5.19,Wheat,175.29,22.6,285.21,7.01,0.35,0.47,26.31,56.2,1094.0,17.03,6.944916701466667,4.5436388714263884,
+Uttar Pradesh::raebareli,Uttar Pradesh,09,Rae Bareli,raebareli,175,158,26.2066,81.1463,1,1,0,1,partial,345538,1004,0,,Wheat,176.21,11.65,200.19,7.03,0.37,0.94,25.92,56.6,1155.1,16.83,,,
+Uttar Pradesh::rampur,Uttar Pradesh,09,Rampur,rampur,176,136,28.7885,79.1,1,1,1,1,complete,108062,865,7,5.62,Rice,175.05,23.4,175.95,7.0,0.42,0.45,24.3,54.63,1516.5,16.53,7.220000061555556,5.892000030075,
+Uttar Pradesh::saharanpur,Uttar Pradesh,09,Saharanpur,saharanpur,177,132,29.9773,77.5343,1,1,1,1,complete,211125,787,20,9.05,Sugarcane,175.48,18.96,169.37,7.0,0.36,0.46,24.13,53.5,1394.9,16.79,10.334814808907407,8.594558874759803,
+Uttar Pradesh::sambhal,Uttar Pradesh,09,Sambhal,sambhal,659,754,28.4572,78.566,1,1,0,1,partial,154626,444,0,,Wheat,175.67,17.99,197.83,7.0,0.43,0.48,24.98,53.53,1154.4,16.64,,,
+Uttar Pradesh::sant kabir nagar,Uttar Pradesh,09,Sant Kabir Nagar,sant kabir nagar,178,186,26.7446,83.0165,1,1,1,1,complete,172793,840,3,2.95,Rice,175.5,21.89,179.6,7.0,0.34,0.45,,,,,4.493333379333333,2.472000009,
+Uttar Pradesh::shahjahanpur,Uttar Pradesh,09,Shahjahanpur,shahjahanpur,180,152,27.9471,79.8572,1,1,0,1,partial,287940,1027,0,,Rice,175.19,14.83,188.13,7.0,0.35,0.45,25.1,55.1,1540.7,16.83,,,
+Uttar Pradesh::shamli,Uttar Pradesh,09,Shamli,shamli,660,704,29.5043,77.2661,1,1,0,1,partial,89984,358,0,,Sugarcane,175.12,20.95,160.91,7.0,0.51,0.45,24.47,53.7,1262.2,16.79,,,
+Uttar Pradesh::shrawasti,Uttar Pradesh,09,Shrawasti,shrawasti,181,181,27.7028,81.936,1,1,1,1,complete,89997,823,15,3.29,Rice,175.4,15.99,169.51,7.0,0.37,0.45,25.27,57.47,1421.3,16.78,4.142692296948718,2.354192287234615,
+Uttar Pradesh::siddharthnagar,Uttar Pradesh,09,Siddharthnagar,siddharthnagar,182,184,27.2333,82.8469,1,1,1,1,complete,268794,748,13,2.79,Rice,175.48,16.25,189.64,7.0,0.48,0.45,25.66,57.6,1196.6,16.96,4.342575748818182,2.577287879815152,0.13
+Uttar Pradesh::sitapur,Uttar Pradesh,09,Sitapur,sitapur,183,154,27.4641,80.8802,1,1,1,1,complete,363572,1040,30,5.28,Rice,175.67,16.33,184.91,7.01,0.35,0.46,25.29,55.73,1436.6,16.78,6.530454560863637,5.026559992518,0.13
+Uttar Pradesh::sonbhadra,Uttar Pradesh,09,Sonbhadra,sonbhadra,184,200,24.4953,83.049,1,1,1,1,complete,192779,886,21,5.94,Wheat,175.41,18.55,191.6,7.01,0.39,0.46,25.46,59.07,1126.7,17.09,9.613999964266666,5.373608337715834,0.075
+Uttar Pradesh::sultanpur,Uttar Pradesh,09,Sultanpur,sultanpur,185,179,26.2267,82.272,1,1,1,1,complete,267000,984,47,5.52,Wheat,176.85,21.81,181.07,7.0,0.38,0.46,26.04,56.47,1082.7,16.36,6.953137247794118,4.8851068330534195,0.13
+Uttar Pradesh::unnao,Uttar Pradesh,09,Unnao,unnao,186,156,26.6292,80.5366,1,1,1,1,complete,307198,1002,32,5.49,Wheat,175.29,17.88,270.97,7.0,0.38,0.48,25.8,55.33,1249.4,16.95,6.068888884305555,5.602500005576001,
+Uttar Pradesh::varanasi,Uttar Pradesh,09,Varanasi,varanasi,187,197,25.3935,82.9356,1,1,1,1,complete,153571,902,15,7.88,Wheat,175.12,14.95,191.0,7.03,0.35,0.46,26.35,56.47,1058.1,16.46,10.981818199893938,7.07004552904697,
+Uttarakhand::almora,Uttarakhand,05,Almora,almora,45,064,29.6969,79.5571,1,1,0,1,partial,131858,702,0,,Ragi,192.74,25.67,258.2,7.0,0.81,0.46,19.84,57.27,1555.4,17.09,,,
+Uttarakhand::bageshwar,Uttarakhand,05,Bageshwar,bageshwar,46,063,29.9731,79.8266,1,1,0,1,partial,96914,633,0,,Wheat,208.36,20.96,241.69,6.99,0.83,0.46,12.04,57.97,1222.9,17.09,,,
+Uttarakhand::chamoli,Uttarakhand,05,Chamoli,chamoli,47,057,30.4839,79.5718,1,1,0,1,partial,97457,701,0,,Wheat,181.04,30.19,212.16,7.0,0.78,0.46,6.63,58.67,1017.1,15.4,,,
+Uttarakhand::champawat,Uttarakhand,05,Champawat,champawat,48,065,29.2254,80.0424,1,1,1,1,complete,63367,811,4,13.2,Wheat,185.24,27.96,252.49,6.88,0.9,0.45,23.4,57.43,1707.8,17.53,17.7024999175,11.725833307666667,
+Uttarakhand::dehradun,Uttarakhand,05,Dehradun,dehradun,49,060,30.4728,77.9688,1,1,1,1,complete,204775,925,53,20.42,Wheat,220.44,29.93,184.17,7.0,0.82,0.45,17.78,56.9,1372.5,17.39,22.130287441214083,18.479236456877576,0.13
+Uttarakhand::haridwar,Uttarakhand,05,Haridwar,haridwar,50,068,29.8733,78.0445,1,1,1,1,complete,179158,778,43,10.07,Sugarcane,183.09,22.18,212.23,7.01,0.5,0.56,22.97,53.57,1293.3,17.15,11.6512499965375,8.867368336473685,
+Uttarakhand::nainital,Uttarakhand,05,Nainital,nainital,51,066,29.3442,79.4669,1,1,1,1,complete,114165,912,21,39.43,Wheat,202.77,20.86,225.1,6.95,0.87,0.46,19.84,57.27,1555.4,17.09,28.926250012433332,48.518381353035714,
+Uttarakhand::pauri garhwal,Uttarakhand,05,Pauri Garhwal,pauri garhwal,52,061,29.9174,78.7471,1,1,0,1,partial,169370,750,0,,Ragi,200.13,19.78,170.24,6.97,0.68,0.56,18.78,57.17,1425.6,17.15,,,
+Uttarakhand::pithoragarh,Uttarakhand,05,Pithoragarh,pithoragarh,53,062,30.1088,80.2951,1,1,0,1,partial,121861,756,0,,Rice,177.72,15.15,203.14,6.78,0.87,0.45,12.04,57.97,1222.9,18.1,,,
+Uttarakhand::rudraprayag,Uttarakhand,05,Rudraprayag,rudraprayag,54,058,30.5193,79.0864,1,1,0,1,partial,64386,601,0,,Wheat,175.0,20.49,265.37,6.98,0.89,0.49,6.63,58.67,1017.1,15.4,,,
+Uttarakhand::tehri garhwal,Uttarakhand,05,Tehri Garhwal,tehri garhwal,55,059,30.4674,78.5378,1,1,0,1,partial,123838,727,0,,Wheat,175.0,29.64,250.84,7.0,0.8,0.46,13.35,56.9,1286.9,17.01,,,
+Uttarakhand::udam singh nagar,Uttarakhand,05,Udham Singh Nagar,udam singh nagar,56,067,29.0432,79.4471,1,1,1,1,complete,245060,846,48,4.52,Rice,184.12,24.2,149.65,7.0,0.45,1.96,24.3,54.63,1516.5,17.09,6.651557979559783,3.8901915026769505,
+Uttarakhand::uttarkashi,Uttarakhand,05,Uttarkashi,uttarkashi,57,056,31.0024,78.6711,1,1,0,1,partial,155621,710,0,,Rice,176.05,19.63,193.15,6.92,0.78,0.46,0.45,67.37,902.7,17.64,,,
+West Bengal::alipurduar,West Bengal,19,Alipurduar,alipurduar,664,774,26.6351,89.469,1,1,0,1,partial,187730,435,0,,Rice,258.85,32.55,145.38,6.39,0.68,0.48,23.67,75.33,2647.9,14.52,,,
+West Bengal::bankura,West Bengal,19,Bankura,bankura,305,339,23.0963,87.1493,1,1,1,1,complete,519684,1180,142,3.76,Rice,359.48,28.36,222.65,6.58,0.78,0.45,24.97,73.0,1627.6,15.78,10.2749998575,3.729546539121922,
+West Bengal::birbhum,West Bengal,19,Birbhum,birbhum,307,334,23.9953,87.649,1,1,1,1,complete,495480,1060,167,7.93,Rice,274.98,30.46,202.65,6.58,0.51,0.45,25.3,68.93,1415.0,15.78,,6.426283777811261,
+West Bengal::koch bihar,West Bengal,19,Cooch Behar,koch bihar,308,329,26.3244,89.3814,1,1,1,1,complete,341202,1182,36,2.45,Rice,262.87,33.04,166.58,6.23,0.68,0.53,23.67,75.33,2647.9,14.52,,2.5335937568265625,
+West Bengal::dakshin dinajpur,West Bengal,19,Dakshin Dinajpur,dakshin dinajpur,310,331,25.3545,88.541,1,1,0,1,partial,185094,728,0,,Rice,314.58,29.4,221.48,6.35,0.57,0.46,,,,,,,
+West Bengal::darjeeling,West Bengal,19,Darjeeling,darjeeling,309,327,26.8433,88.2654,1,1,1,1,complete,199211,1091,38,3.19,Rice,364.84,22.1,191.89,6.25,0.89,0.45,17.92,73.8,2095.4,14.51,,3.422553319136,
+West Bengal::hooghly,West Bengal,19,Hooghly,hooghly,312,338,22.9034,88.0064,1,1,1,1,complete,599687,848,65,10.49,Rice,336.06,37.55,283.55,6.71,0.64,0.5,25.47,73.5,1635.4,15.48,,9.837923615886458,0.043
+West Bengal::howrah,West Bengal,19,Howrah,howrah,313,341,22.4942,88.1047,1,1,1,1,complete,374205,693,42,5.32,Rice,373.25,37.98,271.64,6.81,0.82,0.61,,,,,,5.466699993374445,
+West Bengal::jalpaiguri,West Bengal,19,Jalpaiguri,jalpaiguri,314,328,26.7086,88.7709,1,1,1,1,complete,223425,1233,55,3.59,Rice,359.82,10.84,192.86,6.03,0.89,0.45,24.16,73.13,2760.2,14.51,,3.8839105498495936,
+West Bengal::jhargram,West Bengal,19,Jhargram,jhargram,703,776,22.3744,86.92,1,1,1,1,complete,219221,308,15,5.85,Rice,404.36,35.88,215.18,6.13,0.74,0.45,25.19,73.87,1815.2,16.2,,5.272888912153704,
+West Bengal::kalimpong,West Bengal,19,Kalimpong,kalimpong,702,775,27.0257,88.6321,1,1,0,1,partial,75995,153,0,,Maize,376.22,36.59,179.11,6.43,0.91,0.45,18.18,76.2,2545.4,13.39,,,
+West Bengal::kolkata,West Bengal,19,Kolkata,kolkata,,342,22.5658,88.3351,0,0,0,1,minimal,0,0,0,,,,,,,,,,,,,,,
+West Bengal::malda,West Bengal,19,Malda,malda,316,332,25.1443,88.0386,1,1,1,1,complete,373123,1017,95,4.53,Rice,187.23,33.28,82.62,6.88,0.5,0.52,25.25,69.8,1427.8,15.33,,3.904730982920468,
+West Bengal::murshidabad,West Bengal,19,Murshidabad,murshidabad,319,333,24.2401,88.1474,1,1,1,1,complete,717463,1151,173,9.13,Rice,290.33,35.68,193.48,6.96,0.5,0.45,25.56,69.83,1478.5,15.37,4.840000153,9.466732888668872,0.0246
+West Bengal::nadia,West Bengal,19,Nadia,nadia,320,336,23.4955,88.5152,1,1,1,1,complete,518406,1074,114,4.11,Rice,215.39,29.53,229.07,7.0,0.54,0.46,25.41,73.23,1879.1,15.43,,4.1010381089642856,0.043
+West Bengal::north twenty four parganas,West Bengal,19,North 24 Parganas,north twenty four parganas,303,337,22.7043,88.6985,1,1,1,1,complete,542971,901,126,4.8,Rice,335.32,35.59,228.84,6.92,0.74,0.74,25.6,74.8,2078.4,15.48,5.219999895,4.269235298413726,
+West Bengal::paschim bardhaman,West Bengal,19,Paschim Bardhaman,paschim bardhaman,704,777,23.6639,87.1418,1,1,1,1,complete,191454,259,48,2.92,Rice,266.73,26.04,199.15,6.77,0.56,0.45,25.04,70.37,1497.7,15.78,,2.8224837349650405,0.043
+West Bengal::paschim medinipur,West Bengal,19,Paschim Medinipur,paschim medinipur,318,344,22.4227,87.4426,1,1,0,1,partial,559349,1171,0,,Rice,308.71,24.4,241.62,6.19,0.68,0.57,25.19,76.33,1756.9,15.94,,,
+West Bengal::purba bardhaman,West Bengal,19,Purba Bardhaman,purba bardhaman,306,335,23.4002,87.9322,1,1,1,1,complete,572331,1106,125,10.04,Rice,273.52,35.98,230.51,6.68,0.64,0.45,25.53,71.37,1548.7,15.78,,10.08815205313625,0.043
+West Bengal::purba medinipur,West Bengal,19,Purba Medinipur,purba medinipur,317,345,22.0789,87.7722,1,1,0,1,partial,512587,639,0,,Rice,380.17,30.54,215.31,6.76,0.79,0.46,25.48,77.5,2148.2,15.94,,,
+West Bengal::purulia,West Bengal,19,Purulia,purulia,321,340,23.2785,86.3996,1,1,1,1,complete,417521,1292,99,3.23,Rice,283.98,34.4,236.77,6.99,0.51,0.45,24.7,67.7,1390.2,16.2,2.75,3.235248856772603,0.06475
+West Bengal::south twenty four parganas,West Bengal,19,South 24 Parganas,south twenty four parganas,304,343,22.0137,88.5562,1,1,1,1,complete,610903,793,116,8.05,Rice,329.82,29.49,276.3,6.78,0.64,1.17,25.87,75.93,2292.9,15.48,,7.193622210505334,0.02
+West Bengal::uttar dinajpur,West Bengal,19,Uttar Dinajpur,uttar dinajpur,311,330,25.8963,88.1413,1,1,1,1,complete,266332,1112,2,2.32,Rice,299.12,31.47,206.74,6.31,0.53,0.45,24.55,72.3,1860.7,15.33,,2.1119999999999997,

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Banana">
+  <rect width="120" height="120" rx="20" fill="#F1F7E8"/>
+  <circle cx="60" cy="60" r="46" fill="#FFFFFF" opacity="0.6"/>
+  
+        <path d="M60 104 C58 76, 58 50, 62 28" stroke="#237A4B" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M60 44 C36 28, 22 38, 26 52 C40 50, 52 48, 60 44Z" fill="#237A4B"/>
+        <path d="M62 42 C86 24, 98 34, 94 48 C80 46, 70 46, 62 42Z" fill="#68A96B"/>
+        <path d="M56 58 C46 66, 44 82, 54 88 C58 78, 60 68, 56 58Z" fill="#E5C135"/>
+        <path d="M64 58 C74 66, 76 82, 66 88 C62 78, 60 68, 64 58Z" fill="#E5C135"/>
+        
+</svg>
