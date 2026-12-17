@@ -12,6 +12,7 @@ import {
 } from 'recharts';
 import { api } from '../api/client';
 import { LoadingSkeleton, EmptyStateCard, StatusBadge } from '../components/common/StateViews';
+import { useLanguage } from '../i18n/LanguageContext';
 import type { NutrientMetric, SoilResponse } from '../types';
 
 interface SoilAnalysisPageProps {
@@ -60,6 +61,7 @@ export const SoilAnalysisPage: React.FC<SoilAnalysisPageProps> = ({
   selectedState,
   selectedDistrict,
 }) => {
+  const { t } = useLanguage();
   const [data, setData] = useState<SoilResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -244,10 +246,10 @@ export const SoilAnalysisPage: React.FC<SoilAnalysisPageProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
         <div className="agri-card p-5">
           <h3 className="text-sm font-semibold text-[#164B35]">
-            Macronutrient & Organic Carbon Status Distribution (%)
+            {t('macroDistTitle')}
           </h3>
           <p className="text-xs text-[#68766B] mb-3">
-            Exact Soil Health Card sample proportions (Low / Medium / High)
+            {t('macroDistSub')}
           </p>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
@@ -270,10 +272,10 @@ export const SoilAnalysisPage: React.FC<SoilAnalysisPageProps> = ({
 
         <div className="agri-card p-5">
           <h3 className="text-sm font-semibold text-[#164B35]">
-            Available Micronutrient Sufficiency (%)
+            {t('microDistTitle')}
           </h3>
           <p className="text-xs text-[#68766B] mb-3">
-            Sulphur, Zinc, Boron, Iron, Manganese & Copper SHC sufficiency rates
+            {t('microDistSub')}
           </p>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">

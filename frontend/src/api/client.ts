@@ -9,6 +9,7 @@ import type {
   WeatherResponse,
 } from '../types';
 
+const API_BASE = ((import.meta as unknown as { env?: Record<string, string> }).env?.VITE_API_BASE_URL || '').replace(/\/+$/, '');
 const memoryCache = new Map<string, { ts: number; data: unknown }>();
 const CACHE_TTL_MS = 5 * 60 * 1000;
 
@@ -18,7 +19,7 @@ async function cachedGet<T>(url: string, ttlMs = CACHE_TTL_MS): Promise<T> {
   if (hit && now - hit.ts < ttlMs) {
     return hit.data as T;
   }
-  const resp = await fetch(url);
+  const resp = await fetch(`${API_BASE}${url}`);
   if (!resp.ok) {
     const msg = await resp.text();
     throw new Error(msg || `Request failed (${resp.status})`);
@@ -29,7 +30,7 @@ async function cachedGet<T>(url: string, ttlMs = CACHE_TTL_MS): Promise<T> {
 }
 
 async function postJson<T>(url: string, body: Record<string, unknown>): Promise<T> {
-  const resp = await fetch(url, {
+  const resp = await fetch(`${API_BASE}${url}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body),

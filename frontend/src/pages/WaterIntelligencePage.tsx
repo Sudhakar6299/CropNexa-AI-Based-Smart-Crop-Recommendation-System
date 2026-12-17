@@ -22,6 +22,7 @@ import {
 import { api } from '../api/client';
 import { KpiCard, LoadingSkeleton, StatusBadge, EmptyStateCard } from '../components/common/StateViews';
 import { TechnicalDetails } from '../components/common/TechnicalDetails';
+import { useLanguage } from '../i18n/LanguageContext';
 import type { WaterResponse } from '../types';
 
 interface WaterIntelligencePageProps {
@@ -49,6 +50,7 @@ export const WaterIntelligencePage: React.FC<WaterIntelligencePageProps> = ({
   selectedDistrict,
   selectedSeason,
 }) => {
+  const { t, tCrop } = useLanguage();
   const [cropName, setCropName] = useState('Rice');
   const [farmPondMm, setFarmPondMm] = useState(0);
   const [canalMm, setCanalMm] = useState(0);
@@ -94,15 +96,15 @@ export const WaterIntelligencePage: React.FC<WaterIntelligencePageProps> = ({
             <div className="flex items-center gap-2">
               <Sliders className="w-4 h-4 text-[#3186C8]" />
               <h2 className="text-base font-bold uppercase tracking-wide text-[#164B35]">
-                SMART WATER PLANNER
+                {t('smartWaterPlanner')}
               </h2>
             </div>
             <p className="text-xs text-[#68766B] mt-0.5">
-              Compare local rainwater and your available irrigation sources against crop water requirements.
+              {t('smartWaterSub')}
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <label className="text-xs font-semibold text-[#243329]">Target Crop:</label>
+            <label className="text-xs font-semibold text-[#243329]">{t('targetCrop')}</label>
             <select
               aria-label="Target Crop for Water Assessment"
               value={cropName}
@@ -110,7 +112,7 @@ export const WaterIntelligencePage: React.FC<WaterIntelligencePageProps> = ({
               className="px-3 py-1.5 text-xs font-medium bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg"
             >
               {CROP_OPTIONS.map((c) => (
-                <option key={c} value={c}>{c}</option>
+                <option key={c} value={c}>{tCrop(c)}</option>
               ))}
             </select>
           </div>
@@ -157,7 +159,7 @@ export const WaterIntelligencePage: React.FC<WaterIntelligencePageProps> = ({
             onClick={fetchWater}
             className="px-5 py-2.5 rounded-xl bg-[#3186C8] text-white text-xs font-bold uppercase tracking-wide hover:bg-[#22679E] transition shadow-sm"
           >
-            CALCULATE WATER NEEDS
+            {t('calculateWaterNeeds')}
           </button>
         </div>
       </div>
@@ -191,35 +193,31 @@ export const WaterIntelligencePage: React.FC<WaterIntelligencePageProps> = ({
           {/* 4 Summary Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
             <KpiCard
-              title="Water Available"
+              title={t('waterAvailable')}
               value={data.total_available_mm}
               unit="mm"
-              description="Rainwater + your entered irrigation sources"
+              description={t('rainwaterMeasured')}
               icon={Droplets}
               accent="blue"
             />
             <KpiCard
-              title="Water Needed by Crop"
+              title={t('waterNeededByCrop')}
               value={data.crop_water_demand_mm}
               unit="mm"
-              description={`Seasonal water need for ${data.crop_name} (${data.season})`}
+              description={tCrop(data.crop_name)}
               icon={CloudRain}
               accent="blue"
             />
             <KpiCard
-              title="Extra Water Needed"
+              title={t('extraWaterNeeded')}
               value={data.estimated_deficit_mm}
               unit="mm"
-              description={
-                data.estimated_deficit_mm > 0
-                  ? 'Additional irrigation needed to avoid crop stress'
-                  : 'No extra irrigation deficit estimated'
-              }
+              description={data.estimated_deficit_mm > 0 ? `${data.estimated_deficit_mm} mm` : '0 mm'}
               icon={Waves}
               accent={data.estimated_deficit_mm > 150 ? 'red' : data.estimated_deficit_mm > 0 ? 'amber' : 'green'}
             />
             <KpiCard
-              title="Groundwater Level"
+              title={t('groundwaterLevel')}
               value={gw?.mean_depth_m ?? 'N/A'}
               unit={gw?.mean_depth_m !== null ? 'm below ground' : ''}
               description={

@@ -14,6 +14,7 @@ import {
 import { api } from '../api/client';
 import { LoadingSkeleton, StatusBadge, EmptyStateCard } from '../components/common/StateViews';
 import { TechnicalDetails } from '../components/common/TechnicalDetails';
+import { useLanguage } from '../i18n/LanguageContext';
 import type { ExplainableAIResponse, RecommendationResponse } from '../types';
 
 interface ExplainableAIPageProps {
@@ -27,6 +28,7 @@ export const ExplainableAIPage: React.FC<ExplainableAIPageProps> = ({
   selectedDistrict,
   selectedSeason,
 }) => {
+  const { t, tCrop, tSeason } = useLanguage();
   const [xai, setXai] = useState<ExplainableAIResponse | null>(null);
   const [rec, setRec] = useState<RecommendationResponse | null>(null);
   const [selectedRankIdx, setSelectedRankIdx] = useState(0);
@@ -72,13 +74,10 @@ export const ExplainableAIPage: React.FC<ExplainableAIPageProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <div>
               <h2 className="text-base font-bold uppercase tracking-wide text-[#164B35]">
-                WHY THIS CROP?
+                {t('navExplainable')}
               </h2>
               <p className="text-xs text-[#68766B] mt-0.5">
-                Simple breakdown for{' '}
-                <span className="font-semibold text-[#243329]">
-                  {selectedDistrict ? `${selectedDistrict}, ${selectedState}` : selectedState} ({selectedSeason})
-                </span>
+                {selectedDistrict ? `${selectedDistrict}, ${selectedState}` : selectedState} ({tSeason(selectedSeason)})
               </p>
             </div>
 
@@ -93,7 +92,7 @@ export const ExplainableAIPage: React.FC<ExplainableAIPageProps> = ({
                       : 'bg-[#F5F8F2] text-[#243329] border-[#E4EAE2] hover:bg-[#E7F0E4]'
                   }`}
                 >
-                  #{r.rank} {r.crop_name} ({r.suitability_score_pct}%)
+                  #{r.rank} {tCrop(r.crop_name)} ({r.suitability_score_pct}%)
                 </button>
               ))}
             </div>

@@ -17,6 +17,7 @@ import {
 } from 'recharts';
 import { api } from '../api/client';
 import { KpiCard, LoadingSkeleton, EmptyStateCard, StatusBadge } from '../components/common/StateViews';
+import { useLanguage } from '../i18n/LanguageContext';
 import type { HistoricalInsightsResponse } from '../types';
 
 interface HistoricalInsightsPageProps {
@@ -28,6 +29,7 @@ export const HistoricalInsightsPage: React.FC<HistoricalInsightsPageProps> = ({
   selectedState,
   selectedDistrict,
 }) => {
+  const { t, tCrop, tSeason } = useLanguage();
   const [cropFilter, setCropFilter] = useState<string>('All Crops');
   const [seasonFilter, setSeasonFilter] = useState<string>('All Seasons');
   const [yearFilter, setYearFilter] = useState<string>('All Years');
@@ -78,9 +80,9 @@ export const HistoricalInsightsPage: React.FC<HistoricalInsightsPageProps> = ({
             onChange={(e) => setCropFilter(e.target.value)}
             className="px-3 py-1.5 text-xs font-medium bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg"
           >
-            <option value="All Crops">All Crops (Top 45)</option>
+            <option value="All Crops">{t('allCrops')}</option>
             {data?.filters.crops.map((c) => (
-              <option key={c} value={c}>{c}</option>
+              <option key={c} value={c}>{tCrop(c)}</option>
             ))}
           </select>
 
@@ -90,9 +92,9 @@ export const HistoricalInsightsPage: React.FC<HistoricalInsightsPageProps> = ({
             onChange={(e) => setSeasonFilter(e.target.value)}
             className="px-3 py-1.5 text-xs font-medium bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg"
           >
-            <option value="All Seasons">All Seasons</option>
+            <option value="All Seasons">{t('allSeasons')}</option>
             {data?.filters.seasons.map((sn) => (
-              <option key={sn} value={sn}>{sn}</option>
+              <option key={sn} value={sn}>{tSeason(sn)}</option>
             ))}
           </select>
 
@@ -102,7 +104,7 @@ export const HistoricalInsightsPage: React.FC<HistoricalInsightsPageProps> = ({
             onChange={(e) => setYearFilter(e.target.value)}
             className="px-3 py-1.5 text-xs font-medium bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg"
           >
-            <option value="All Years">All Years (1997–2025)</option>
+            <option value="All Years">{t('allYears')}</option>
             {data?.filters.years.map((y) => (
               <option key={y} value={y}>{y}</option>
             ))}
@@ -130,33 +132,33 @@ export const HistoricalInsightsPage: React.FC<HistoricalInsightsPageProps> = ({
           {/* KPIs */}
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
             <KpiCard
-              title="Total Production"
+              title={t('totalProduction')}
               value={(s!.total_production_tonnes / 1_000_000).toFixed(2)}
               unit="M Tonnes"
-              description={`Across ${s!.total_records.toLocaleString()} official district-season records`}
+              description={`${s!.total_records.toLocaleString()} records`}
               icon={Wheat}
               accent="green"
             />
             <KpiCard
-              title="Cultivated Area"
+              title={t('cultivatedArea')}
               value={(s!.total_area_ha / 1_000_000).toFixed(2)}
               unit="M Hectares"
-              description={`Coverage span: ${s!.year_span || 'N/A'}`}
+              description={`${s!.year_span || 'N/A'}`}
               icon={Map}
               accent="brown"
             />
             <KpiCard
-              title="Weighted Mean Yield"
+              title={t('weightedMeanYield')}
               value={s!.avg_yield_t_ha ?? 'N/A'}
               unit="Tonnes/Ha"
-              description="Computed directly from SUM(production) / SUM(area)"
+              description="SUM(production) / SUM(area)"
               icon={TrendingUp}
               accent="green"
             />
             <KpiCard
-              title="Leading Crop (Volume)"
-              value={s!.top_crop || 'N/A'}
-              description="Highest cumulative reported tonnage in selected scope"
+              title={t('leadingCrop')}
+              value={s!.top_crop ? tCrop(s!.top_crop) : 'N/A'}
+              description={t('leadingCrop')}
               icon={BarChart3}
               accent="amber"
             />

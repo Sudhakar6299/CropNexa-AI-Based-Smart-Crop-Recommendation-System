@@ -3,6 +3,7 @@ import { geoMercator, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 import { ArrowLeft, Layers, MapPin } from 'lucide-react';
 import { api } from '../../api/client';
+import { useLanguage } from '../../i18n/LanguageContext';
 import type { DistrictSummary, StateSummary } from '../../types';
 
 interface IndiaMapProps {
@@ -24,6 +25,7 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
   onSelectState,
   onSelectDistrict,
 }) => {
+  const { t } = useLanguage();
   const [topoData, setTopoData] = useState<any>(null);
   const [metric, setMetric] = useState<MapMetric>('completeness');
   const [hovered, setHovered] = useState<{
@@ -152,7 +154,7 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
         <div>
           <div className="flex items-center gap-2">
             <h2 className="text-base font-semibold text-[#164B35]">
-              {isDistrictView ? `${selectedState} — District Map` : 'Interactive India Agricultural Map'}
+              {isDistrictView ? `${selectedState} — ${t('districtMapSuffix')}` : t('indiaMapTitle')}
             </h2>
             {isDistrictView && (
               <button
@@ -163,14 +165,12 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
                 className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#F5F8F2] border border-[#E4EAE2] text-xs font-medium text-[#164B35] hover:bg-[#E7F0E4]"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
-                All India
+                {t('allIndia')}
               </button>
             )}
           </div>
           <p className="text-xs text-[#68766B] mt-0.5">
-            {isDistrictView
-              ? 'Click any district polygon to update Soil, Weather, Water, and AI Crop Recommendations.'
-              : 'All 28 States & 8 Union Territories. Click a State/UT to inspect districts.'}
+            {isDistrictView ? t('mapSubDistrict') : t('mapSubAllIndia')}
           </p>
         </div>
 
@@ -182,10 +182,10 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
             onChange={(e) => setMetric(e.target.value as MapMetric)}
             className="bg-transparent text-xs font-medium text-[#243329] focus:outline-none"
           >
-            <option value="completeness">Data Completeness</option>
-            <option value="shc">Soil Health Card Coverage</option>
-            <option value="groundwater">Groundwater Depth / Stations</option>
-            <option value="crops">Crop Production Coverage</option>
+            <option value="completeness">{t('mapMetricCompleteness')}</option>
+            <option value="shc">{t('mapMetricShc')}</option>
+            <option value="groundwater">{t('mapMetricGroundwater')}</option>
+            <option value="crops">{t('mapMetricCrops')}</option>
           </select>
         </div>
       </div>
@@ -319,14 +319,14 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
             </>
           ) : (
             <>
-              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#164B35]" />High / Complete</span>
-              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#68A96B]" />Good Coverage</span>
-              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#E6A23C]" />Partial Data</span>
-              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#ECEFEA] border border-[#CBD6C9]" />Missing Source Data</span>
+              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#164B35]" />{t('legendHigh')}</span>
+              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#68A96B]" />{t('legendGood')}</span>
+              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#E6A23C]" />{t('legendPartial')}</span>
+              <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-[#ECEFEA] border border-[#CBD6C9]" />{t('legendMissing')}</span>
             </>
           )}
         </div>
-        <span>Source: Census/LGD Boundaries + Official Datasets</span>
+        <span>{t('mapSourceFooter')}</span>
       </div>
     </div>
   );

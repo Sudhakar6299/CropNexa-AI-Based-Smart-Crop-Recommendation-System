@@ -123,7 +123,7 @@ export const Layout: React.FC<LayoutProps> = ({
           className="flex items-center gap-1.5 text-xs font-semibold text-[#243329] mb-1.5"
         >
           <Globe className="w-3.5 h-3.5 text-[#237A4B]" />
-          <span>Select Language</span>
+          <span>{t(language, 'selectLanguage')}</span>
         </label>
         <select
           id="language-selector"
@@ -175,10 +175,10 @@ export const Layout: React.FC<LayoutProps> = ({
               <div className="flex items-center gap-2 text-xs">
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#237A4B]/10 text-[#164B35] font-semibold border border-[#237A4B]/20">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#237A4B]" />
-                  28 States + 8 UTs
+                  {t(language, 'statesBadge')}
                 </span>
                 <span className="hidden sm:inline text-[#68766B] font-medium">
-                  All India Agricultural Decision Support
+                  {t(language, 'allIndiaSupport')}
                 </span>
               </div>
             </div>
@@ -229,10 +229,10 @@ export const Layout: React.FC<LayoutProps> = ({
                   onChange={(e) => onSeasonChange(e.target.value)}
                   className="bg-transparent text-xs font-medium text-[#243329] focus:outline-none"
                 >
-                  <option value="Kharif">Kharif (Monsoon)</option>
-                  <option value="Rabi">Rabi (Winter)</option>
-                  <option value="Summer">Summer / Zaid</option>
-                  <option value="Whole Year">Whole Year</option>
+                  <option value="Kharif">{t(language, 'seasonKharif')}</option>
+                  <option value="Rabi">{t(language, 'seasonRabi')}</option>
+                  <option value="Summer">{t(language, 'seasonSummer')}</option>
+                  <option value="Whole Year">{t(language, 'seasonWholeYear')}</option>
                 </select>
               </div>
             </div>

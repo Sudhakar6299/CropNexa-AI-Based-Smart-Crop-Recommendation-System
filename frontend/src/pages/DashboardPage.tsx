@@ -24,7 +24,7 @@ import { api } from '../api/client';
 import { KpiCard, LoadingSkeleton, StatusBadge, EmptyStateCard } from '../components/common/StateViews';
 import { IndiaMap } from '../components/map/IndiaMap';
 import type { DistrictSummary, LanguageCode, PageId, StateSummary } from '../types';
-import { t } from '../i18n/translations';
+import { useLanguage } from '../i18n/LanguageContext';
 
 interface DashboardPageProps {
   states: StateSummary[];
@@ -49,6 +49,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
   onSelectDistrict,
   onNavigate,
 }) => {
+  const { t, tCrop, tSeason, tInsightCategory } = useLanguage();
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -101,12 +102,12 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
         <div>
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#D3EBD9] font-medium">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Welcome to KrishiDrishti AI</span>
+            <span>{t('welcomeTitle')}</span>
             <span>·</span>
             <MapPin className="w-3.5 h-3.5" />
-            <span>{selectedDistrict ? `${selectedDistrict}, ${selectedState}` : selectedState}</span>
+            <span>{selectedDistrict ? `${selectedDistrict}, ${selectedState === 'All India' ? t('allIndia') : selectedState}` : (selectedState === 'All India' ? t('allIndia') : selectedState)}</span>
             <span>·</span>
-            <span>{selectedSeason} Season</span>
+            <span>{tSeason(selectedSeason)}</span>
             {data.scope?.district_meta?.lgd_district_code && (
               <>
                 <span>·</span>
@@ -116,20 +117,20 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           </div>
           <h2 className="text-lg sm:text-xl font-bold mt-1.5">
             {topCrop
-              ? `Best Crop Match: ${topCrop.crop_name} (${topCrop.suitability_score_pct}% Crop Suitability)`
-              : 'All-India Smart Farming Overview'}
+              ? `${t('bestCropMatch')}: ${tCrop(topCrop.crop_name)} (${topCrop.suitability_score_pct}% ${t('cropSuitability')})`
+              : t('appSubtitle')}
           </h2>
           <p className="text-xs sm:text-sm text-[#E4F2E7] mt-1 max-w-2xl">
             {topCrop
-              ? `Soil Match is ${topCrop.soil_suitability_pct}% and Weather Match is ${topCrop.weather_suitability_pct}%. Click below to customize your field & irrigation details.`
-              : 'Combining authentic Soil Health Card records, NASA POWER climate observations, groundwater levels, and AI crop guidance.'}
+              ? t('heroMatchDesc', { soil: topCrop.soil_suitability_pct, weather: topCrop.weather_suitability_pct })
+              : t('descDashboard')}
           </p>
         </div>
         <button
           onClick={() => onNavigate('recommendation')}
           className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-[#164B35] text-xs font-bold hover:bg-[#F5F8F2] transition shrink-0 self-start md:self-center shadow-sm"
         >
-          Find Best Crops
+          {t('findBestCrops')}
           <ArrowRight className="w-4 h-4" />
         </button>
       </div>
@@ -137,45 +138,48 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
       {/* KPI Row */}
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
         <KpiCard
-          title="India-Wide Coverage"
+          title={t('indiaCoverage')}
           value={`${cov.shc_covered_districts || 0}`}
-          unit={`/ ${cov.total_districts_tracked || 0} districts`}
-          description={`${cov.total_states_and_uts || 36} States & UTs · ${cov.complete_districts || 0} full multi-source districts`}
+          unit={`/ ${cov.total_districts_tracked || 0}`}
+          description={`${cov.total_states_and_uts || 36} ${t('statesBadge')} · ${cov.complete_districts || 0}`}
           icon={MapPin}
           accent="green"
         />
         <KpiCard
-          title={t(language, 'soilHealthSummary')}
+          title={t('soilHealthSummary')}
           value={phNutrient?.estimated_value ?? 'N/A'}
           unit={phNutrient ? `pH (${phNutrient.dominant_level})` : ''}
           description={
             soil.data_available
-              ? `Nitrogen is mostly ${nNutrient?.dominant_level || 'N/A'} (${soil.total_samples?.toLocaleString()} lab samples)`
-              : 'Soil lab records unavailable here'
+              ? t('soilKpiDesc', {
+                  level: nNutrient?.dominant_level || 'N/A',
+                  samples: soil.total_samples?.toLocaleString() || '0',
+                })
+              : t('noData')
           }
           icon={Layers}
           accent="brown"
         />
         <KpiCard
-          title={t(language, 'weatherSummary')}
+          title={t('weatherSummary')}
           value={weather.summary?.total_rainfall_mm ?? 'N/A'}
           unit={weather.summary?.total_rainfall_mm !== null ? 'mm / yr' : ''}
           description={
             weather.data_available
-              ? `Avg ${weather.summary.avg_temp_c} °C · ${weather.summary.avg_humidity_pct}% humidity · ${weather.summary.rainy_days} rainy days`
-              : 'Weather observations unavailable'
+              ? `${weather.summary.avg_temp_c} °C · ${weather.summary.avg_humidity_pct}% · ${weather.summary.rainy_days} d`
+              : t('noData')
           }
           icon={CloudRain}
           accent="blue"
         />
         <KpiCard
-          title={t(language, 'waterSummary')}
+          title={t('waterSummary')}
           value={`${water.water_suitability_pct ?? 0}%`}
-          unit="rainwater match"
+          unit={t('waterMatch')}
           description={
             water.groundwater_context?.data_available
-              ? `Groundwater level: ${water.groundwater_context.mean_depth_m} m below ground`
-              : 'No local groundwater well records found'
+              ? t('groundwaterKpiDesc', { depth: water.groundwater_context.mean_depth_m })
+              : t('noGroundwaterDesc')
           }
           icon={Droplets}
           accent={water.water_suitability_pct >= 70 ? 'blue' : 'amber'}
@@ -200,17 +204,17 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
             <div className="flex items-center justify-between mb-3">
               <div>
                 <h3 className="text-base font-semibold text-[#164B35]">
-                  {t(language, 'top3Crops')}
+                  {t('top3Crops')}
                 </h3>
                 <p className="text-xs text-[#68766B]">
-                  {t(language, 'suitabilityScore')} vs. {t(language, 'modelProbability')}
+                  {t('cropSuitability')} vs. {t('aiConfidence')}
                 </p>
               </div>
               <button
                 onClick={() => onNavigate('recommendation')}
                 className="text-xs font-semibold text-[#237A4B] hover:underline"
               >
-                Open Planner →
+                {t('openPlanner')}
               </button>
             </div>
 
@@ -228,10 +232,10 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-2">
                       <span className="text-sm font-semibold text-[#243329] truncate">
-                        #{crop.rank} {crop.crop_name}
+                        #{crop.rank} {tCrop(crop.crop_name)}
                       </span>
                       <span className="text-xs font-bold text-[#237A4B] tabular-nums">
-                        {crop.suitability_score_pct}% Match
+                        {crop.suitability_score_pct}% {t('matchSuffix')}
                       </span>
                     </div>
                     <div className="mt-1.5 w-full h-2 rounded-full bg-[#E4EAE2] overflow-hidden">
@@ -241,8 +245,8 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                       />
                     </div>
                     <div className="mt-1.5 flex items-center justify-between text-[11px] text-[#68766B]">
-                      <span>AI Confidence: {crop.model_probability_pct}%</span>
-                      <span>Water Needed: {crop.water_req_mm} mm</span>
+                      <span>{t('aiConfidenceShort')}: {crop.model_probability_pct}%</span>
+                      <span>{t('waterNeeded')}: {crop.water_req_mm} mm</span>
                     </div>
                   </div>
                 </div>
@@ -252,7 +256,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
 
           <div className="agri-card p-5 flex-1">
             <h3 className="text-base font-semibold text-[#164B35] mb-3">
-              Recent Agricultural Insights
+              {t('recentInsights')}
             </h3>
             <div className="space-y-2.5">
               {(data.insights || []).map((ins: any, idx: number) => (
@@ -267,7 +271,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                   )}
                   <div>
                     <span className="text-[11px] font-semibold uppercase tracking-wide text-[#68766B]">
-                      {ins.category}
+                      {tInsightCategory(ins.category)}
                     </span>
                     <p className="text-xs text-[#243329] mt-0.5 leading-relaxed">{ins.message}</p>
                   </div>
@@ -284,9 +288,9 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           <div className="flex items-center justify-between mb-3">
             <div>
               <h3 className="text-sm font-semibold text-[#164B35]">
-                Monthly Rainfall Pattern
+                {t('monthlyRainfallPattern')}
               </h3>
-              <p className="text-xs text-[#68766B]">Satellite-based monthly rainfall (mm)</p>
+              <p className="text-xs text-[#68766B]">{t('monthlyRainfallSub')}</p>
             </div>
             <StatusBadge status="NASA POWER" tone="blue" />
           </div>
@@ -329,10 +333,10 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           <div className="flex items-center justify-between mb-3">
             <div>
               <h3 className="text-sm font-semibold text-[#164B35]">
-                Commonly Grown Crops Nearby (2018+)
+                {t('commonlyGrownCrops')}
               </h3>
               <p className="text-xs text-[#68766B]">
-                Reported cultivated area (hectares)
+                {t('commonlyGrownSub')}
               </p>
             </div>
             <StatusBadge status="MoAFW Records" tone="green" />

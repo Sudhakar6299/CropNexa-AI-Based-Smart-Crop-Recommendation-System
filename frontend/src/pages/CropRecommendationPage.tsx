@@ -24,7 +24,7 @@ import { api } from '../api/client';
 import { LoadingSkeleton, StatusBadge, EmptyStateCard } from '../components/common/StateViews';
 import { TechnicalDetails } from '../components/common/TechnicalDetails';
 import type { LanguageCode, RecommendationResponse } from '../types';
-import { t } from '../i18n/translations';
+import { useLanguage } from '../i18n/LanguageContext';
 
 interface CropRecommendationPageProps {
   selectedState: string;
@@ -33,36 +33,59 @@ interface CropRecommendationPageProps {
   language: LanguageCode;
 }
 
-function buildFarmerWhyText(rec: RecommendationResponse['recommendations'][0]): string {
+function buildFarmerWhyText(
+  rec: RecommendationResponse['recommendations'][0],
+  t: (key: string, vars?: Record<string, string | number>) => string,
+  tCrop: (cropName: string) => string
+): string {
   const soilGood = rec.soil_suitability_pct >= 70;
   const weatherGood = rec.weather_suitability_pct >= 70;
   const waterGood = rec.water_suitability_pct >= 70;
 
-  const parts: string[] = [];
-  parts.push(
-    soilGood
-      ? `Your soil conditions are suitable for ${rec.crop_name}.`
-      : `Your soil partially matches ${rec.crop_name}; balanced fertilizer may improve yield.`
-  );
-  parts.push(
-    weatherGood
-      ? 'The local temperature and weather are also favourable'
-      : 'Weather is moderately suitable for this season'
-  );
-  if (waterGood) {
-    parts[1] += ' and available water meets crop needs.';
-  } else {
-    parts[1] += ', but additional irrigation may be required.';
+  const localizedCrop = tCrop(rec.crop_name);
+  const soilSentence = t(soilGood ? 'whySoilGood' : 'whySoilPartial', { crop: localizedCrop });
+
+  let weatherWaterKey = 'whyWeatherModWaterLow';
+  if (weatherGood && waterGood) weatherWaterKey = 'whyWeatherGoodWaterGood';
+  else if (weatherGood && !waterGood) weatherWaterKey = 'whyWeatherGoodWaterLow';
+  else if (!weatherGood && waterGood) weatherWaterKey = 'whyWeatherModWaterGood';
+
+  return `${soilSentence} ${t(weatherWaterKey)}`;
+}
+
+function formatGrowingCondition(
+  gc: string,
+  t: (key: string, vars?: Record<string, string | number>) => string,
+  tSeason: (season: string) => string
+): string {
+  const colonIdx = gc.indexOf(':');
+  if (colonIdx === -1) return gc;
+  const rawLabel = gc.slice(0, colonIdx).trim();
+  const rawValue = gc.slice(colonIdx + 1).trim();
+
+  if (rawLabel === 'Optimal Temp') return `${t('optimalTemp')}: ${rawValue}`;
+  if (rawLabel === 'Soil pH') return `${t('soilPh')}: ${rawValue}`;
+  if (rawLabel === 'Water Demand') return `${t('waterDemand')}: ${rawValue}`;
+  if (rawLabel === 'Duration') {
+    const localizedValue = rawValue.replace(/\bdays\b/i, t('daysUnit'));
+    return `${t('durationLabel')}: ${localizedValue}`;
   }
-  return parts.join(' ');
+  if (rawLabel === 'Seasons') {
+    const localizedSeasons = rawValue
+      .split(',')
+      .map((s) => tSeason(s.trim()))
+      .join(', ');
+    return `${t('seasonsLabel')}: ${localizedSeasons}`;
+  }
+  return gc;
 }
 
 export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
   selectedState,
   selectedDistrict,
   selectedSeason,
-  language,
 }) => {
+  const { language, t, tCrop, tCropCategory, tSeason } = useLanguage();
   const [result, setResult] = useState<RecommendationResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [locLoading, setLocLoading] = useState(false);
@@ -143,12 +166,12 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
         rainfall: wxRes.summary?.total_rainfall_mm !== null && wxRes.summary?.total_rainfall_mm !== undefined ? String(wxRes.summary.total_rainfall_mm) : inputs.rainfall,
       };
       setInputs(updated);
-      setLocationMessage(
-        `Loaded verified ${selectedDistrict ? `${selectedDistrict}, ` : ''}${selectedState} soil (${soilRes.data_available ? 'Soil Health Card' : 'baseline'}) & NASA POWER climate data.`
-      );
+      const locText = `${selectedDistrict ? `${selectedDistrict}, ` : ''}${selectedState}`;
+      const sourceText = soilRes.data_available ? t('soilHealthCardSource') : t('baselineSource');
+      setLocationMessage(t('locationDataLoaded', { location: locText, source: sourceText }));
       runRecommendation(updated, modelChoice);
     } catch (e: any) {
-      setLocationMessage(`Could not retrieve full location data: ${e.message}`);
+      setLocationMessage(t('locationDataError', { error: e.message }));
     } finally {
       setLocLoading(false);
     }
@@ -174,7 +197,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
     runRecommendation(clean, modelChoice);
   };
 
-  const rankLabels = ['BEST MATCH', '2ND BEST MATCH', '3RD BEST MATCH'];
+  const rankLabels = [t('bestMatch'), t('secondBestMatch'), t('thirdBestMatch')];
 
   return (
     <div className="space-y-6">
@@ -185,11 +208,11 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
             <div className="flex items-center gap-2">
               <SlidersHorizontal className="w-4 h-4 text-[#237A4B]" />
               <h2 className="text-base font-bold uppercase tracking-wide text-[#164B35]">
-                YOUR FARM CONDITIONS
+                {t('yourFarmConditions')}
               </h2>
             </div>
             <p className="text-xs text-[#68766B] mt-0.5">
-              Enter your soil card readings or pull district averages for{' '}
+              {t('farmConditionsSub')}{' '}
               <span className="font-semibold text-[#243329]">
                 {selectedDistrict ? `${selectedDistrict}, ${selectedState}` : selectedState}
               </span>
@@ -205,7 +228,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
               className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-xl bg-[#3186C8]/10 text-[#1D5E94] border border-[#3186C8]/25 hover:bg-[#3186C8]/15 transition disabled:opacity-60"
             >
               <MapPin className="w-3.5 h-3.5" />
-              {locLoading ? 'LOADING...' : 'USE LOCATION DATA'}
+              {locLoading ? '...' : t('useLocationData')}
             </button>
             <button
               type="button"
@@ -213,7 +236,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
               className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-xl border border-[#E4EAE2] text-[#68766B] hover:bg-[#F5F8F2]"
             >
               <RotateCcw className="w-3.5 h-3.5" />
-              Reset
+              {t('reset')}
             </button>
           </div>
         </div>
@@ -227,14 +250,14 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
 
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
           {[
-            { key: 'nitrogen', label: 'Nitrogen (kg/ha)', placeholder: result?.input_profile.nitrogen },
-            { key: 'phosphorus', label: 'Phosphorus (kg/ha)', placeholder: result?.input_profile.phosphorus },
-            { key: 'potassium', label: 'Potassium (kg/ha)', placeholder: result?.input_profile.potassium },
-            { key: 'ph', label: 'Soil pH', placeholder: result?.input_profile.ph },
-            { key: 'organic_carbon', label: 'Organic Carbon (%)', placeholder: result?.input_profile.organic_carbon },
-            { key: 'temperature', label: 'Temperature (°C)', placeholder: result?.input_profile.temperature },
-            { key: 'humidity', label: 'Humidity (%)', placeholder: result?.input_profile.humidity },
-            { key: 'rainfall', label: 'Rainfall (mm)', placeholder: result?.input_profile.rainfall },
+            { key: 'nitrogen', label: t('nitrogenLabel'), placeholder: result?.input_profile.nitrogen },
+            { key: 'phosphorus', label: t('phosphorusLabel'), placeholder: result?.input_profile.phosphorus },
+            { key: 'potassium', label: t('potassiumLabel'), placeholder: result?.input_profile.potassium },
+            { key: 'ph', label: t('phLabel'), placeholder: result?.input_profile.ph },
+            { key: 'organic_carbon', label: t('ocLabel'), placeholder: result?.input_profile.organic_carbon },
+            { key: 'temperature', label: t('tempLabel'), placeholder: result?.input_profile.temperature },
+            { key: 'humidity', label: t('humidityLabel'), placeholder: result?.input_profile.humidity },
+            { key: 'rainfall', label: t('rainfallLabel'), placeholder: result?.input_profile.rainfall },
           ].map((f) => (
             <div key={f.key}>
               <label className="block text-[11px] font-semibold text-[#68766B] mb-1 truncate">
@@ -244,7 +267,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                 type="number"
                 step="any"
                 value={(inputs as any)[f.key]}
-                placeholder={f.placeholder !== undefined ? String(f.placeholder) : 'Auto'}
+                placeholder={f.placeholder !== undefined ? String(f.placeholder) : t('autoPlaceholder')}
                 onChange={(e) => setInputs((p) => ({ ...p, [f.key]: e.target.value }))}
                 className="w-full px-2.5 py-2 text-xs bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg text-[#243329] focus:outline-none focus:ring-2 focus:ring-[#237A4B]/30 focus:bg-white"
               />
@@ -256,13 +279,13 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
           <div className="flex flex-wrap items-center gap-4">
             <span className="text-xs font-semibold text-[#243329] flex items-center gap-1.5">
               <Droplets className="w-4 h-4 text-[#3186C8]" />
-              Available Irrigation Sources (Optional):
+              {t('irrigationSources')}
             </span>
             {[
-              { key: 'farm_pond_available', label: 'Farm Pond' },
-              { key: 'canal_available', label: 'Canal' },
-              { key: 'borewell_available', label: 'Borewell' },
-              { key: 'open_well_available', label: 'Open Well' },
+              { key: 'farm_pond_available', label: t('farmPond') },
+              { key: 'canal_available', label: t('canal') },
+              { key: 'borewell_available', label: t('borewell') },
+              { key: 'open_well_available', label: t('openWell') },
             ].map((w) => (
               <label
                 key={w.key}
@@ -285,14 +308,14 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#237A4B] to-[#164B35] text-white text-xs font-bold tracking-wide uppercase hover:shadow-[0_6px_20px_rgba(35,122,75,0.35)] transition-all"
           >
             <Sparkles className="w-4 h-4" />
-            FIND BEST CROPS
+            {t('findBestCrops')}
           </button>
         </div>
       </div>
 
       {loading && <LoadingSkeleton rows={2} />}
       {error && !loading && (
-        <EmptyStateCard title="Could not calculate crop recommendations" message={error} icon="alert" />
+        <EmptyStateCard title={t('recommendationErrorTitle')} message={error} icon="alert" />
       )}
 
       {result && !loading && (
@@ -301,13 +324,13 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
           <div>
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div>
-                <h2 className="text-lg font-bold text-[#164B35]">TOP 3 CROP RECOMMENDATIONS</h2>
+                <h2 className="text-lg font-bold text-[#164B35]">{t('top3Header')}</h2>
                 <p className="text-xs text-[#68766B]">
-                  Ranked using Soil Match, Weather Match, Water Match, and AI Prediction Confidence
+                  {t('top3Sub')}
                 </p>
               </div>
               <span className="text-xs font-medium text-[#3186C8] bg-[#3186C8]/10 px-3 py-1 rounded-full border border-[#3186C8]/20">
-                Estimated Water Available: {result.input_profile.water_available_mm} mm
+                {t('estimatedWaterAvailable')}: {result.input_profile.water_available_mm} mm
               </span>
             </div>
 
@@ -329,10 +352,11 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                             : 'bg-[#F5F8F2] text-[#164B35] border border-[#E4EAE2]'
                         }`}
                       >
-                        {rankLabels[idx] || `RANK #${rec.rank}`} — {rec.crop_name.toUpperCase()}
+                        {rankLabels[idx] || t('rankLabel', { rank: rec.rank })} —{' '}
+                        {language === 'en' ? tCrop(rec.crop_name).toUpperCase() : tCrop(rec.crop_name)}
                       </span>
                       <span className="text-[11px] text-[#68766B] font-medium">
-                        {rec.category}
+                        {tCropCategory(rec.category)}
                       </span>
                     </div>
 
@@ -340,18 +364,18 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                     <div className="flex items-center gap-4">
                       <img
                         src={rec.image_url}
-                        alt={rec.crop_name}
+                        alt={tCrop(rec.crop_name)}
                         className="w-16 h-16 rounded-2xl border border-[#E4EAE2] bg-[#F5F8F2] shrink-0"
                       />
                       <div className="min-w-0 flex-1">
                         <h3 className="text-lg font-bold text-[#164B35] truncate">
-                          {rec.crop_name}
+                          {tCrop(rec.crop_name)}
                         </h3>
                         <div className="text-sm font-bold text-[#237A4B] tabular-nums">
-                          {t(language, 'suitabilityScore')}: {rec.suitability_score_pct}%
+                          {t('cropSuitability')}: {rec.suitability_score_pct}%
                         </div>
                         <div className="text-[11px] text-[#68766B] mt-0.5">
-                          {t(language, 'modelProbability')}:{' '}
+                          {t('aiConfidence')}:{' '}
                           <strong className="text-[#243329]">{rec.model_probability_pct}%</strong>
                         </div>
                       </div>
@@ -360,10 +384,10 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                     {/* Simple Progress Bars */}
                     <div className="mt-4 space-y-2.5">
                       {[
-                        { label: t(language, 'suitabilityScore'), val: rec.suitability_score_pct, color: '#237A4B' },
-                        { label: t(language, 'soilSuitability'), val: rec.soil_suitability_pct, color: '#A8794F' },
-                        { label: t(language, 'weatherSuitability'), val: rec.weather_suitability_pct, color: '#55A9D6' },
-                        { label: t(language, 'waterSuitability'), val: rec.water_suitability_pct, color: '#3186C8' },
+                        { label: t('cropSuitability'), val: rec.suitability_score_pct, color: '#237A4B' },
+                        { label: t('soilMatch'), val: rec.soil_suitability_pct, color: '#A8794F' },
+                        { label: t('weatherMatch'), val: rec.weather_suitability_pct, color: '#55A9D6' },
+                        { label: t('waterMatch'), val: rec.water_suitability_pct, color: '#3186C8' },
                       ].map((bar) => (
                         <div key={bar.label}>
                           <div className="flex justify-between text-xs font-medium mb-1">
@@ -383,10 +407,10 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                     {/* Farmer-friendly Why this crop? */}
                     <div className="mt-4 p-3.5 rounded-xl bg-[#F5F8F2] border border-[#E4EAE2]">
                       <div className="text-[11px] font-bold uppercase tracking-wide text-[#164B35] mb-1">
-                        Why this crop?
+                        {t('whyThisCropLabel')}
                       </div>
                       <p className="text-xs text-[#243329] leading-relaxed">
-                        {buildFarmerWhyText(rec)}
+                        {buildFarmerWhyText(rec, t, tCrop)}
                       </p>
                     </div>
                   </div>
@@ -397,7 +421,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                         key={gc}
                         className="px-2 py-0.5 rounded-md bg-white border border-[#E4EAE2] text-[11px] text-[#68766B]"
                       >
-                        {gc}
+                        {formatGrowingCondition(gc, t, tSeason)}
                       </span>
                     ))}
                   </div>
@@ -409,16 +433,16 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
           {/* Clean Comparison Chart */}
           <div className="agri-card p-5">
             <h3 className="text-sm font-semibold text-[#164B35]">
-              How the Top 3 Crops Compare
+              {t('compareTop3Title')}
             </h3>
             <p className="text-xs text-[#68766B] mb-3">
-              Soil Match, Weather Match, Water Match, and AI Prediction Confidence side by side
+              {t('compareTop3Sub')}
             </p>
             <div className="h-64">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={result.recommendations}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#E4EAE2" />
-                  <XAxis dataKey="crop_name" tick={{ fontSize: 11, fill: '#243329' }} />
+                  <XAxis dataKey="crop_name" tickFormatter={(val) => tCrop(val)} tick={{ fontSize: 11, fill: '#243329' }} />
                   <YAxis domain={[0, 100]} unit="%" tick={{ fontSize: 11, fill: '#68766B' }} />
                   <Tooltip
                     contentStyle={{
@@ -429,10 +453,10 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                     }}
                   />
                   <Legend wrapperStyle={{ fontSize: '11px' }} />
-                  <Bar dataKey="soil_suitability_pct" name="Soil Match %" fill="#A8794F" radius={[4, 4, 0, 0]} />
-                  <Bar dataKey="weather_suitability_pct" name="Weather Match %" fill="#55A9D6" radius={[4, 4, 0, 0]} />
-                  <Bar dataKey="water_suitability_pct" name="Water Match %" fill="#3186C8" radius={[4, 4, 0, 0]} />
-                  <Bar dataKey="model_probability_pct" name="AI Prediction Confidence %" fill="#237A4B" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="soil_suitability_pct" name={t('soilMatch')} fill="#A8794F" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="weather_suitability_pct" name={t('weatherMatch')} fill="#55A9D6" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="water_suitability_pct" name={t('waterMatch')} fill="#3186C8" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="model_probability_pct" name={t('aiConfidence')} fill="#237A4B" radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -446,16 +470,16 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                 <span>{result.methodology_note}</span>
               </div>
               <div className="flex items-center gap-2">
-                <label className="text-xs font-medium text-[#243329]">Classifier:</label>
+                <label className="text-xs font-medium text-[#243329]">{t('classifierLabel')}:</label>
                 <select
                   aria-label="ML Model Selection"
                   value={modelChoice}
                   onChange={(e) => setModelChoice(e.target.value as any)}
                   className="px-3 py-1.5 text-xs font-medium bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg text-[#243329]"
                 >
-                  <option value="ensemble">Ensemble (Random Forest + XGBoost)</option>
-                  <option value="random_forest">Random Forest Classifier</option>
-                  <option value="xgboost">XGBoost Classifier</option>
+                  <option value="ensemble">{t('modelEnsemble')}</option>
+                  <option value="random_forest">{t('modelRandomForest')}</option>
+                  <option value="xgboost">{t('modelXgboost')}</option>
                 </select>
               </div>
             </div>
@@ -464,7 +488,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
               <div>
                 <div className="flex items-center justify-between mb-2">
                   <h4 className="text-xs font-semibold text-[#164B35]">
-                    SHAP Feature Contributions for #{1} ({result.recommendations[0].crop_name})
+                    {t('shapTitleForTop', { crop: tCrop(result.recommendations[0].crop_name) })}
                   </h4>
                   <StatusBadge status={result.model_used} tone="green" />
                 </div>
@@ -479,7 +503,7 @@ export const CropRecommendationPage: React.FC<CropRecommendationPageProps> = ({
                       <XAxis type="number" tick={{ fontSize: 11, fill: '#68766B' }} />
                       <YAxis type="category" dataKey="label" width={115} tick={{ fontSize: 11, fill: '#243329' }} />
                       <Tooltip
-                        formatter={(v: number) => [v.toFixed(4), 'SHAP Contribution']}
+                        formatter={(v: number) => [v.toFixed(4), t('shapContribution')]}
                         contentStyle={{ backgroundColor: '#fff', borderColor: '#E4EAE2', borderRadius: '10px', fontSize: '12px' }}
                       />
                       <Bar dataKey="shap_value" radius={[4, 4, 4, 4]}>

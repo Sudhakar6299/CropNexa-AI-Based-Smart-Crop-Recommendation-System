@@ -2,8 +2,10 @@ import React, { useEffect, useState } from 'react';
 import { Database, ExternalLink, CheckCircle2, Sprout, Cpu } from 'lucide-react';
 import { api } from '../api/client';
 import { LoadingSkeleton, StatusBadge } from '../components/common/StateViews';
+import { useLanguage } from '../i18n/LanguageContext';
 
 export const AboutProjectPage: React.FC = () => {
+  const { t } = useLanguage();
   const [coverage, setCoverage] = useState<any>(null);
   const [search, setSearch] = useState('');
   const [loading, setLoading] = useState(true);
@@ -56,11 +58,11 @@ export const AboutProjectPage: React.FC = () => {
           <div className="flex items-center gap-2 mb-3">
             <Sprout className="w-5 h-5 text-[#237A4B]" />
             <h2 className="text-base font-semibold text-[#164B35]">
-              KrishiDrishti AI — Architecture & Design Principles
+              {t('archTitle')}
             </h2>
           </div>
           <p className="text-xs text-[#243329] leading-relaxed">
-            KrishiDrishti AI is an all-India agricultural decision-support platform built for B.Tech mini-project evaluation and practical demonstration. It unifies Soil Health Card laboratory sample distributions, Ministry of Agriculture crop production histories, CGWB quality-controlled groundwater levels, and live NASA POWER meteorological observations across all 28 States and 8 Union Territories.
+            CropNexa is an all-India agricultural decision-support platform built for B.Tech mini-project evaluation and practical demonstration. It unifies Soil Health Card laboratory sample distributions, Ministry of Agriculture crop production histories, CGWB quality-controlled groundwater levels, and live NASA POWER meteorological observations across all 28 States and 8 Union Territories.
           </p>
           <div className="mt-4 grid grid-cols-2 gap-3 text-xs">
             <div className="p-3 rounded-xl bg-[#F5F8F2] border border-[#E4EAE2]">
@@ -78,7 +80,7 @@ export const AboutProjectPage: React.FC = () => {
           <div className="flex items-center gap-2 mb-3">
             <Database className="w-5 h-5 text-[#3186C8]" />
             <h2 className="text-base font-semibold text-[#164B35]">
-              Authentic Data Sources & Attribution
+              {t('dataSourcesTitle')}
             </h2>
           </div>
           <div className="space-y-2.5">
@@ -108,7 +110,7 @@ export const AboutProjectPage: React.FC = () => {
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
           <div>
             <h3 className="text-base font-semibold text-[#164B35]">
-              All-India Geographical Coverage Audit (28 States + 8 Union Territories)
+              {t('coverageAuditTitle')}
             </h3>
             <p className="text-xs text-[#68766B]">
               Honest district-level source completeness—missing records are flagged transparently without fabrication
@@ -116,7 +118,7 @@ export const AboutProjectPage: React.FC = () => {
           </div>
           <input
             type="text"
-            placeholder="Filter state or UT..."
+            placeholder={t('filterStatePlaceholder')}
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             className="px-3 py-1.5 text-xs bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#237A4B]/30"

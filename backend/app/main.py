@@ -6,7 +6,7 @@ from fastapi.staticfiles import StaticFiles
 from .routers import crops, locations, overview, recommend, soil, water, weather
 
 app = FastAPI(
-    title="KrishiDrishti AI — India-Wide Crop Recommendation & Agricultural Intelligence API",
+    title="CropNexa — India-Wide Crop Recommendation & Agricultural Intelligence API",
     version="1.0.0",
     description="All-India decision-support API integrating Soil Health Card, MoAFW APY/UPAG, CGWB Groundwater, NASA POWER Weather, and SHAP Explainable ML.",
 )
@@ -34,4 +34,4 @@ app.include_router(recommend.router)
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "service": "KrishiDrishti AI Backend"}
+    return {"status": "ok", "service": "CropNexa Backend"}

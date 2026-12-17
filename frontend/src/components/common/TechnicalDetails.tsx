@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown, ChevronUp, GraduationCap } from 'lucide-react';
+import { useLanguage } from '../../i18n/LanguageContext';
 
 interface TechnicalDetailsProps {
   title?: string;
@@ -7,10 +8,11 @@ interface TechnicalDetailsProps {
 }
 
 export const TechnicalDetails: React.FC<TechnicalDetailsProps> = ({
-  title = 'Technical Details (For Evaluators & Faculty)',
+  title,
   children,
 }) => {
   const [open, setOpen] = useState(false);
+  const { t } = useLanguage();
 
   return (
     <div className="agri-card overflow-hidden">
@@ -22,10 +24,10 @@ export const TechnicalDetails: React.FC<TechnicalDetailsProps> = ({
       >
         <span className="flex items-center gap-2 text-xs font-semibold text-[#164B35]">
           <GraduationCap className="w-4 h-4 text-[#237A4B]" />
-          {title}
+          {title || t('techDetailsTitle')}
         </span>
         <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#68766B]">
-          {open ? 'Hide' : 'Show'}
+          {open ? t('hide') : t('show')}
           {open ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
         </span>
       </button>

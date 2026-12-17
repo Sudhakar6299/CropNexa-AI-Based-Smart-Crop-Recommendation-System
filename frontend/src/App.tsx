@@ -2,8 +2,8 @@ import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { api } from './api/client';
 import { Layout } from './components/layout/Layout';
 import { LoadingSkeleton } from './components/common/StateViews';
-import type { DistrictSummary, LanguageCode, PageId, StateSummary } from './types';
-import { t } from './i18n/translations';
+import { LanguageProvider, useLanguage } from './i18n/LanguageContext';
+import type { DistrictSummary, PageId, StateSummary } from './types';
 
 const DashboardPage = lazy(() =>
   import('./pages/DashboardPage').then((m) => ({ default: m.DashboardPage }))
@@ -30,14 +30,14 @@ const AboutProjectPage = lazy(() =>
   import('./pages/AboutProjectPage').then((m) => ({ default: m.AboutProjectPage }))
 );
 
-export function App() {
+function AppContent() {
   const [activePage, setActivePage] = useState<PageId>('dashboard');
   const [states, setStates] = useState<StateSummary[]>([]);
   const [districts, setDistricts] = useState<DistrictSummary[]>([]);
   const [selectedState, setSelectedState] = useState<string>('All India');
   const [selectedDistrict, setSelectedDistrict] = useState<string | null>(null);
   const [selectedSeason, setSelectedSeason] = useState<string>('Kharif');
-  const [language, setLanguage] = useState<LanguageCode>('en');
+  const { language, setLanguage, t } = useLanguage();
 
   useEffect(() => {
     api.getStates().then((res) => setStates(res.states)).catch(() => setStates([]));
@@ -56,38 +56,14 @@ export function App() {
   };
 
   const pageMeta: Record<PageId, { title: string; desc: string }> = {
-    dashboard: {
-      title: t(language, 'navDashboard'),
-      desc: 'All-India agricultural overview combining Soil Health Card, NASA POWER weather, CGWB groundwater, and AI crop suitability.',
-    },
-    recommendation: {
-      title: t(language, 'navRecommendation'),
-      desc: 'Top 3 water-aware crop recommendations comparing agronomic suitability against Random Forest & XGBoost model confidence.',
-    },
-    soil: {
-      title: t(language, 'navSoil'),
-      desc: 'Macro & micronutrient breakdowns, soil pH gauge, organic carbon, and salinity grounded in ICAR Soil Health Card norms.',
-    },
-    weather: {
-      title: t(language, 'navWeather'),
-      desc: 'Verified daily and seasonal temperature, rainfall, relative humidity, and solar irradiance from NASA POWER.',
-    },
-    water: {
-      title: t(language, 'navWater'),
-      desc: 'Five-source agricultural water assessment (Rainfall, Farm Pond, Canal, Borewell, Open Well) and CGWB aquifer context.',
-    },
-    historical: {
-      title: t(language, 'navHistorical'),
-      desc: 'Multi-decade district, state, and seasonal crop area, production, and yield trends from MoAFW APY & UPAG.',
-    },
-    explainable: {
-      title: t(language, 'navExplainable'),
-      desc: 'SHAP TreeExplainer global importance, beeswarm summary, and local feature attribution for transparent AI decisions.',
-    },
-    about: {
-      title: t(language, 'navAbout'),
-      desc: 'System architecture, dataset attribution, ML validation methodology, and all-India geographical coverage report.',
-    },
+    dashboard: { title: t('navDashboard'), desc: t('descDashboard') },
+    recommendation: { title: t('navRecommendation'), desc: t('descRecommendation') },
+    soil: { title: t('navSoil'), desc: t('descSoil') },
+    weather: { title: t('navWeather'), desc: t('descWeather') },
+    water: { title: t('navWater'), desc: t('descWater') },
+    historical: { title: t('navHistorical'), desc: t('descHistorical') },
+    explainable: { title: t('navExplainable'), desc: t('descExplainable') },
+    about: { title: t('navAbout'), desc: t('descAbout') },
   };
 
   const meta = pageMeta[activePage];
@@ -160,6 +136,14 @@ export function App() {
         {activePage === 'about' && <AboutProjectPage />}
       </Suspense>
     </Layout>
+  );
+}
+
+export function App() {
+  return (
+    <LanguageProvider>
+      <AppContent />
+    </LanguageProvider>
   );
 }
 

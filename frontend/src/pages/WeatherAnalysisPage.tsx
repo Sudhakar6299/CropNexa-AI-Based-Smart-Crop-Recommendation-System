@@ -16,6 +16,7 @@ import {
 } from 'recharts';
 import { api } from '../api/client';
 import { KpiCard, LoadingSkeleton, EmptyStateCard, StatusBadge } from '../components/common/StateViews';
+import { useLanguage } from '../i18n/LanguageContext';
 import type { WeatherResponse } from '../types';
 
 interface WeatherAnalysisPageProps {
@@ -27,6 +28,7 @@ export const WeatherAnalysisPage: React.FC<WeatherAnalysisPageProps> = ({
   selectedState,
   selectedDistrict,
 }) => {
+  const { t } = useLanguage();
   const [data, setData] = useState<WeatherResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [daysRange, setDaysRange] = useState<number>(365);
@@ -96,7 +98,7 @@ export const WeatherAnalysisPage: React.FC<WeatherAnalysisPageProps> = ({
       {/* Header Controls */}
       <div className="agri-card p-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2 text-xs text-[#243329]">
-          <StatusBadge status="NASA POWER Historical Satellite Climatology (Not Live Forecast)" tone="blue" />
+          <StatusBadge status={t('weatherSourceBadge')} tone="blue" />
           <span className="text-[#68766B]">
             Coords: {data.latitude?.toFixed(2)}°N, {data.longitude?.toFixed(2)}°E
           </span>
@@ -111,9 +113,9 @@ export const WeatherAnalysisPage: React.FC<WeatherAnalysisPageProps> = ({
             onChange={(e) => setDaysRange(Number(e.target.value))}
             className="px-3 py-1.5 text-xs font-medium bg-[#F5F8F2] border border-[#E4EAE2] rounded-lg"
           >
-            <option value={90}>Last 90 Days</option>
-            <option value={180}>Last 180 Days</option>
-            <option value={365}>Last 365 Days (Full Year)</option>
+            <option value={90}>{t('last90Days')}</option>
+            <option value={180}>{t('last180Days')}</option>
+            <option value={365}>{t('last365Days')}</option>
           </select>
         </div>
       </div>
@@ -121,31 +123,31 @@ export const WeatherAnalysisPage: React.FC<WeatherAnalysisPageProps> = ({
       {/* KPI Row */}
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
         <KpiCard
-          title="Mean Temperature"
+          title={t('meanTemp')}
           value={s.avg_temp_c ?? 'N/A'}
           unit="°C"
-          description={`Range: ${s.min_temp_c ?? '-'} °C to ${s.max_temp_c ?? '-'} °C`}
+          description={`${s.min_temp_c ?? '-'} °C – ${s.max_temp_c ?? '-'} °C`}
           icon={Thermometer}
           accent="blue"
         />
         <KpiCard
-          title="Cumulative Rainfall"
+          title={t('cumRainfall')}
           value={s.total_rainfall_mm ?? 'N/A'}
           unit="mm"
-          description={`${s.rainy_days ?? 0} rainy days (>=2.5 mm/day) over ${s.period_days} days`}
+          description={`${s.rainy_days ?? 0} d (>=2.5 mm)`}
           icon={CloudRain}
           accent="blue"
         />
         <KpiCard
-          title="Relative Humidity"
+          title={t('relHumidity')}
           value={s.avg_humidity_pct ?? 'N/A'}
           unit="%"
-          description="Daily 2-meter atmospheric relative humidity (RH2M)"
+          description="RH2M"
           icon={Droplets}
           accent="blue"
         />
         <KpiCard
-          title="Solar Irradiance"
+          title={t('solarIrradiance')}
           value={s.avg_solar_kwh_m2 ?? 'N/A'}
           unit="kWh/m²/day"
           description="All-sky surface shortwave downward solar radiation"
